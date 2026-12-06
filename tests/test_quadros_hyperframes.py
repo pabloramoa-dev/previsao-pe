@@ -11,7 +11,7 @@ def test_quadros_hyperframes_usam_todos_os_indicadores():
     c = dict(id="quadro", tipo="quadro", ini=0, batidas=[0])
     b = [dict(dados=dict(cidades=cidades, titulo="HOJE NA REGIÃO"))]
     html = cena_quadro(p, c, b)
-    for value in ("NITERÓI", "BAIXADA", "21°", "29°", "65%", "2,5 mm", "33 km/h", "CHUVA", "VOLUME", "RAJADAS"):
+    for value in ("NITERÓI", "BAIXADA", "21°", "29°", "65%", "2,5<small> mm", "33 km/h", "CHUVA", "RAJADAS", "qd-colchuva"):
         assert value in html
     assert html.count("—") == 3
     assert "None" not in html and "nan" not in html

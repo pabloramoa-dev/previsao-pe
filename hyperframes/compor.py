@@ -424,20 +424,22 @@ def cena_quadro(p, cena, bat):
     so_volume = not tem("prob_chuva") and not tem("vento_kmh")
 
     def metricas(c):
+        # A chuva do dia está na coluna CHUVA; aqui fica o complemento.
         if so_volume:
-            return (f'<span>CHUVA <b>{metric(c, "chuva_mm", " mm", 1)}</b></span>'
-                    f'<span>VENTO <b>{metric(c, "vento_medio_kmh", " km/h")}</b></span>')
+            return f'<span>VENTO <b>{metric(c, "vento_medio_kmh", " km/h")}</b></span>'
         return (f'<span>CHUVA <b>{metric(c, "prob_chuva", "%")}</b></span>'
-                f'<span>VOLUME <b>{metric(c, "chuva_mm", " mm", 1)}</b></span>'
                 f'<span>RAJADAS <b>{metric(c, "vento_kmh", " km/h")}</b></span>')
     def metricas_regiao(c):
         # Rodízio: a linha mostra a cidade; a região de desenvolvimento vem
-        # embaixo, à esquerda, e os números à direita.
+        # embaixo, à esquerda, e o vento (ou a probabilidade) à direita.
         if so_volume:
-            nums = f'<b>{metric(c, "chuva_mm", " mm", 1)}</b> · <b>{metric(c, "vento_medio_kmh", " km/h")}</b>'
+            nums = f'VENTO <b>{metric(c, "vento_medio_kmh", " km/h")}</b>'
         else:
-            nums = f'<b>{metric(c, "prob_chuva", "%")}</b> · <b>{metric(c, "chuva_mm", " mm", 1)}</b>'
+            nums = f'<b>{metric(c, "prob_chuva", "%")}</b> · <b>{metric(c, "vento_kmh", " km/h")}</b>'
         return f'<span class="qd-reg">{esc(str(c["regiao"]).upper())}</span><span>{nums}</span>'
+    def chuva_cel(c):
+        v = metric(c, "chuva_mm", "", 1)
+        return f'<span class="qd-colchuva">{v}<small>{" mm" if v != "—" else ""}</small></span>'
     linhas = []
     for c in cidades:
         com_regiao = bool(c.get("regiao")) and c.get("regiao") != c.get("nome")
@@ -445,15 +447,15 @@ def cena_quadro(p, cena, bat):
   <div class="qd-linha">
    <div class="qd-barra"></div>
    <div class="qd-main"><div class="qd-cidade">{icone_local(c)} {esc(c["nome"].upper())}</div>
-   <div class="qd-cels"><span class="qd-min">{metric(c, "min", "°")}</span><span class="qd-max">{metric(c, "max", "°")}</span></div></div>
+   <div class="qd-cels"><span class="qd-min">{metric(c, "min", "°")}</span><span class="qd-max">{metric(c, "max", "°")}</span>{chuva_cel(c)}</div></div>
    <div class="qd-metrics">{metricas_regiao(c) if com_regiao else metricas(c)}</div>
   </div>''')
     compacto = " qd-compacto" if len(cidades) > 6 else ""
     miolo = f'''{paisagem(p["ceu"], "qd")}
  <div class="qd-veu"></div>
- <div class="qd-topo"><span class="qd-check">✓</span><span class="qd-titulo">{esc(res["dados"].get("titulo", "NA REGIÃO"))}</span></div>
+ <div class="qd-topo{compacto}"><span class="qd-check">✓</span><span class="qd-titulo">{esc(res["dados"].get("titulo", "NA REGIÃO"))}</span></div>
  <div class="qd-painel{compacto}">
-  <div class="qd-head"><span>AS {len(cidades)} REGIÕES</span><span class="qd-cols"><b>MÍN</b><b>MÁX</b></span></div>
+  <div class="qd-head"><span>AS {len(cidades)} REGIÕES</span><span class="qd-cols"><b>MÍN</b><b>MÁX</b><b class="qd-hcolchuva">CHUVA</b></span></div>
   {"".join(linhas)}
   <div class="qd-dicas" data-qa-bounds="true">{esc(" · ".join(p.get("dicas_praticas", [])))}</div>
  </div>'''
@@ -616,8 +618,9 @@ html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: {NAVY
 .qd-titulo {{ font-family: "BarlowC", sans-serif; font-size: 66px; color: #ffffff; text-shadow: 0 5px 0 {PT}; }}
 .qd-painel {{ position: absolute; top: 350px; left: 44px; right: 44px; padding: 20px 28px 22px; background-color: #0e1d2c; border: 6px solid {PT}; border-radius: 26px; box-shadow: 0 16px 0 {PT}; }}
 .qd-head {{ display: flex; justify-content: space-between; align-items: center; font-family: "BarlowCB", sans-serif; font-size: 36px; color: {YEL}; letter-spacing: 3px; margin-bottom: 8px; }}
-.qd-cols {{ display: flex; gap: 62px; padding-right: 22px; }}
-.qd-cols b {{ font-weight: 700; }}
+.qd-cols {{ display: flex; gap: 30px; font-size: 30px; letter-spacing: 1px; }}
+.qd-cols b {{ font-weight: 700; width: 82px; text-align: center; }}
+.qd-cols b.qd-hcolchuva {{ width: 118px; color: #8ccfff; }}
 .qd-linha {{ position: relative; height: 104px; padding: 8px 0 8px 22px; border-top: 3px solid #22364a; }}
 .qd-barra {{ position:absolute;left:0;top:14px;width:8px;height:76px;background:{YEL};border-radius:5px; }}
 .qd-main {{ display:flex;align-items:center;justify-content:space-between;height:48px; }}
@@ -626,16 +629,27 @@ html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: {NAVY
 .qd-cels span {{ width:82px;text-align:center; }}
 .qd-min {{ color:#9fd8ff; }}
 .qd-max {{ color:{YEL}; }}
+.qd-cels span.qd-colchuva {{ width:118px;color:#8ccfff;white-space:nowrap; }}
+.qd-colchuva small {{ font-size:0.55em;margin-left:2px; }}
 .qd-metrics {{ display:flex;justify-content:space-between;gap:10px;font-family:"BarlowCB",sans-serif;font-size:30px;color:#b9ccdd;line-height:30px; }}
 .qd-metrics b {{ color:white;font-weight:700; }}
 .qd-dicas {{ font-family:"BarlowCB",sans-serif;font-size:26px;color:{YEL};margin-top:12px;text-align:center;line-height:1.25; }}
 .qd-reg {{ color:{YEL};letter-spacing:1px; }}
-.qd-compacto .qd-linha {{ height:92px;padding:5px 0 5px 22px; }}
-.qd-compacto .qd-barra {{ top:12px;height:66px; }}
-.qd-compacto .qd-main {{ height:44px; }}
-.qd-compacto .qd-cidade {{ font-size:39px; }}
-.qd-compacto .qd-cels {{ font-size:41px; }}
-.qd-compacto .qd-metrics {{ font-size:27px;line-height:28px; }}
+.qd-topo.qd-compacto {{ top: 212px; }}
+.qd-painel.qd-compacto {{ top: 296px; padding: 12px 24px 12px; }}
+.qd-compacto .qd-head {{ font-size: 30px; margin-bottom: 4px; }}
+.qd-compacto .qd-cols {{ gap: 16px; font-size: 26px; }}
+.qd-compacto .qd-cols b {{ width: 74px; }}
+.qd-compacto .qd-cols b.qd-hcolchuva {{ width: 104px; }}
+.qd-compacto .qd-linha {{ height:76px;padding:4px 0 4px 22px; }}
+.qd-compacto .qd-barra {{ top:9px;height:58px; }}
+.qd-compacto .qd-main {{ height:42px; }}
+.qd-compacto .qd-cidade {{ font-size:36px; }}
+.qd-compacto .qd-cels {{ font-size:38px;gap:16px; }}
+.qd-compacto .qd-cels span {{ width:74px; }}
+.qd-compacto .qd-cels span.qd-colchuva {{ width:104px; }}
+.qd-compacto .qd-dicas {{ font-size:22px;margin-top:6px; }}
+.qd-compacto .qd-metrics {{ font-size:23px;line-height:26px; }}
 /* ---------- alerta ---------- */
 .al-fundo {{ position: absolute; inset: 0; background-color: {RED}; background-image: repeating-linear-gradient(135deg, rgba(0,0,0,0.18) 0 44px, rgba(0,0,0,0) 44px 88px); }}
 .al-icone {{ position: absolute; top: 250px; left: 0; right: 0; display: flex; justify-content: center; }}
