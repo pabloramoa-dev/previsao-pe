@@ -50,7 +50,7 @@ ROTULO_SEMPRE = {'Recife', 'Caruaru', 'Garanhuns', 'Serra Talhada', 'Salgueiro',
                  'Arcoverde', 'Palmares', 'Goiana', 'Floresta'}
 # Extensão geográfica do mapa continental (com folga) e área útil na tela.
 LON0, LON1 = -41.55, -34.55
-MAP_Y0, MW, MH = 205, 1080, 775
+MAP_Y0, MW, MH = 205, 1080, 900
 LAT_C = -8.35
 LAT_SPAN = (LON1 - LON0) * MH / MW
 LAT0, LAT1 = LAT_C + LAT_SPAN / 2, LAT_C - LAT_SPAN / 2
@@ -332,7 +332,7 @@ def elenco() -> dict:
             esc = 0.06 + 0.23 * k
             svg = fonte_svg.replace('id="ap-boca-abre"', f'id="ap-boca-abre" transform="scale(1,{esc})"')
             out[nome, k] = Image.open(io.BytesIO(cairosvg.svg2png(
-                bytestring=svg.encode(), output_width=150, output_height=202))).convert('RGBA')
+                bytestring=svg.encode(), output_width=200, output_height=270))).convert('RGBA')
     return out
 
 

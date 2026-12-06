@@ -238,7 +238,8 @@ def desenhar_fn(dados, malha, cenas, limites, audio, base_cache, elenco, modo):
             rot = p['nome'] if p['nome'] != 'Jaboatão dos Guararapes' else 'Jaboatão'
             temp = f'{dj["max"]}°' if dj else '—'
             caixa_w = 12 * len(rot) + 64
-            bx = (x + 10, y - 16, x + 10 + caixa_w, y + 14)
+            esquerda = x + 12 + caixa_w > C.W - 16   # perto da borda: rótulo à esquerda do ponto
+            bx = (x - 12 - caixa_w, y - 16, x - 10, y + 14) if esquerda else (x + 10, y - 16, x + 10 + caixa_w, y + 14)
             if any(not (bx[2] < o[0] or bx[0] > o[2] or bx[3] < o[1] or bx[1] > o[3]) for o in ocupado) and not focado:
                 d.ellipse((x - 4, y - 4, x + 4, y + 4), fill='#f5f9ff'); continue
             ocupado.append(bx)
@@ -246,7 +247,8 @@ def desenhar_fn(dados, malha, cenas, limites, audio, base_cache, elenco, modo):
                 r = 16 + 8 * (1 + math.sin(t * 5))
                 d.ellipse((x - r, y - r, x + r, y + r), outline='#ffd17c', width=4)
             d.ellipse((x - 6, y - 6, x + 6, y + 6), fill='#ffdb81' if focado else '#f5f9ff')
-            C.txt(d, (x + 12, y - 15), f'{rot} {temp}', 24 if focado else 21, '#ffffff', contorno=3)
+            C.txt(d, (x - 12 if esquerda else x + 12, y - 15), f'{rot} {temp}', 24 if focado else 21, '#ffffff',
+                  contorno=3, anchor='ra' if esquerda else None)
         fn = por_nome['Fernando de Noronha']['dias'][j]
         C.quadro_noronha(im, malha, (f'{fn["min"]}°/{fn["max"]}° · {C.mm(fn["chuva"])}' if fn else 'sem dado'),
                          no_fn, t)
@@ -260,10 +262,10 @@ def desenhar_fn(dados, malha, cenas, limites, audio, base_cache, elenco, modo):
         # legenda da chuva
         y0 = C.MAP_Y0 + C.MH + 8
         d.rectangle((0, y0 - 8, C.W, C.H), fill='#0d1d2a')
-        C.txt(d, (40, y0 + 4), 'CHUVA PREVISTA NO DIA (mm)', 22)
+        C.txt(d, (40, y0 + 4), 'CHUVA NO DIA (mm)', 22)
         for k, (v, cor) in enumerate(zip([1, 5, 10, 20, 35, 50], ['#2878aa', '#24aac4', '#2ab472', '#c6cf3e', '#ffaa34', '#e44344'])):
-            x = 420 + k * 104
-            d.rectangle((x, y0 + 6, x + 86, y0 + 22), fill=cor); C.txt(d, (x + 43, y0 + 26), str(v), 18, anchor='mt')
+            x = 330 + k * 120
+            d.rectangle((x, y0 + 6, x + 104, y0 + 22), fill=cor); C.txt(d, (x + 52, y0 + 26), str(v), 18, anchor='mt')
         # faixa: períodos (fim de semana) ou dias (semana) do ponto em foco
         y1 = y0 + 60
         alvo = foco or por_nome['Recife']
@@ -305,13 +307,13 @@ def desenhar_fn(dados, malha, cenas, limites, audio, base_cache, elenco, modo):
             C.txt(d, (42, y3 + 50), 'Siga @previsaope', 40)
             C.txt(d, (42, y3 + 104), 'Comente sua cidade!', 34, '#ffdc85')
         a = audio[max(0, int(t * C.SR) - 550): int(t * C.SR) + 550]
-        for nome, x in (('bia', 760), ('bira', 910)):
+        for nome, x in (('bia', 650), ('bira', 860)):
             falando = quem == nome
             boca = min(4, int(np.sqrt(np.mean(a * a)) * 28)) if falando and len(a) else 0
             img = elenco[nome, boca]
             y = y3 + 10 + (int(3 * math.sin(t * 4)) if falando else 0)
             im.paste(img, (x, y), img)
-            C.txt(d, (x + 75, y3 + 218), nome.upper(), 20, '#81d9ef' if falando else '#a0b0bb', anchor='mt')
+            C.txt(d, (x + 100, y3 + 286), nome.upper(), 20, '#81d9ef' if falando else '#a0b0bb', anchor='mt')
         C.txt(d, (42, C.H - 96), 'MET Norway (CC BY 4.0) • limites IBGE', 22, '#a9c2cf', negrito=False)
         C.txt(d, (42, C.H - 64), 'Previsão sujeita a atualização • avisos oficiais: APAC, INMET, Defesa Civil', 20,
               '#a9c2cf', negrito=False)
