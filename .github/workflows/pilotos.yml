@@ -70,7 +70,7 @@ jobs:
       - name: Dependências
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q ffmpeg espeak-ng libcairo2-dev fonts-dejavu-core
+          sudo apt-get install -y -q ffmpeg espeak-ng libcairo2-dev libpango1.0-dev pkg-config fonts-dejavu-core
           pip install -r requirements/test.txt -r requirements/characters.txt cairosvg shapely scipy pillow requests
       - run: test -f assets/pe/malha.json || python -m scripts.pe.malha_ibge
       - run: python -m scripts.pe.especial ${{ matrix.modo }}
