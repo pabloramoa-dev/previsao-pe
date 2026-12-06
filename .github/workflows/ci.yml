@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements/test.txt shapely pillow
+      - run: python scripts/isolation_guard.py
+      - run: python -m scripts.validar_estado
+      - run: python -m scripts.sincronizar_marca --check
+      - name: Cobertura territorial (185 localidades, 12 RDs + Noronha)
+        run: python -m scripts.pe.gerar_territorio --check
+      - name: Malha do IBGE (se já baixada)
+        run: test ! -f assets/pe/malha.json || python -m scripts.pe.malha_ibge --check
+      - name: Plantão de alertas
+        run: python -m compileall -q plantao_pe scripts/pe
+      - run: python -m pytest -q

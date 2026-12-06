@@ -1,0 +1,2455 @@
+# Gerado por scripts/pe/gerar_territorio.py — nao editar a mao.
+fontes:
+  municipios: IBGE — cadastro de municípios (sede, código e fuso), scripts/pe/municipios_ibge_pe.csv
+  regioes: LC estadual 388/2018 (alterada pelas LC 397/2018 e LC 426/2020) — https://legis.alepe.pe.gov.br/texto.aspx?id=37664
+  litoral: IBGE — Municípios Defrontantes com o Mar 2024
+  praias: OpenStreetMap (Nominatim), consulta de 06/12/2026
+totais:
+  localidades: 185
+  municipios: 184
+  distrito_estadual: 1
+  regioes_desenvolvimento: 12
+regioes:
+- rd: RD12
+  nome_legal: Metropolitana
+  rotulo: Grande Recife
+  municipios: 14
+  geografia: Planície costeira e tabuleiros, com morros de encosta ocupados; rios Capibaribe, Beberibe, Jaboatão e Pirapama.
+  clima: Tropical úmido. Quadra chuvosa de abril a julho, com chuva forte em poucas horas trazida por ondas de leste.
+  periodo_chuvoso: abril a julho
+  riscos:
+  - chuva intensa
+  - alagamento
+  - deslizamento de barreira
+  - inundação
+  - impacto no trânsito
+  - ressaca
+- rd: RD11
+  nome_legal: Mata Norte
+  rotulo: Mata Norte
+  municipios: 19
+  geografia: Zona da Mata norte, relevo de colinas e várzeas; rios Goiana, Capibaribe-Mirim, Tracunhaém e Siriji.
+  clima: Úmido a subúmido. Chuvas concentradas de abril a julho; cheias rápidas nos rios em episódios intensos.
+  periodo_chuvoso: abril a julho
+  riscos:
+  - chuva intensa
+  - transbordamento de rios
+  - inundação
+  - deslizamento
+  - agricultura (cana)
+- rd: RD10
+  nome_legal: Mata Sul
+  rotulo: Mata Sul
+  municipios: 23
+  geografia: Zona da Mata sul, colinas e vales estreitos; rios Una, Sirinhaém, Ipojuca e Formoso; litoral sul com praias e
+    estuários.
+  clima: Uma das faixas mais chuvosas do estado. Quadra chuvosa de abril a julho, com histórico de cheias nos vales.
+  periodo_chuvoso: abril a julho
+  riscos:
+  - chuva intensa
+  - transbordamento de rios
+  - inundação
+  - deslizamento
+  - agricultura (cana)
+- rd: RD09
+  nome_legal: Agreste Setentrional
+  rotulo: Agreste Setentrional
+  municipios: 19
+  geografia: Vertente norte do Planalto da Borborema; alto Capibaribe; polo de confecções.
+  clima: Transição entre Mata e Sertão. Chuvas irregulares de março a julho; madrugadas mais amenas.
+  periodo_chuvoso: março a julho
+  riscos:
+  - chuva localizada
+  - variação de temperatura
+  - estiagem
+  - agricultura
+- rd: RD08
+  nome_legal: Agreste Central
+  rotulo: Agreste Central
+  municipios: 27
+  geografia: Planalto da Borborema, com serras e brejos de altitude; vale do Ipojuca.
+  clima: Transição. Chuvas de março a julho; neblina e temperaturas mais baixas nas serras no inverno.
+  periodo_chuvoso: março a julho
+  riscos:
+  - chuva localizada
+  - neblina
+  - frio em altitude
+  - estiagem
+  - agricultura
+- rd: RD07
+  nome_legal: Agreste Meridional
+  rotulo: Agreste Meridional
+  municipios: 26
+  geografia: Planalto de Garanhuns e bacia leiteira, nas maiores altitudes do Agreste.
+  clima: Madrugadas mais frias do estado no inverno, com neblina. Chuvas de abril a julho.
+  periodo_chuvoso: abril a julho
+  riscos:
+  - frio em altitude
+  - neblina
+  - chuva localizada
+  - estiagem
+  - pecuária
+- rd: RD06
+  nome_legal: Sertão do Moxotó
+  rotulo: Sertão do Moxotó
+  municipios: 7
+  geografia: Transição Agreste–Sertão, vale do rio Moxotó; Arcoverde é a porta do Sertão.
+  clima: Semiárido. Quadra chuvosa de fevereiro a maio, irregular; calor e ar seco no segundo semestre.
+  periodo_chuvoso: fevereiro a maio
+  riscos:
+  - calor intenso
+  - baixa umidade
+  - estiagem
+  - chuva forte localizada
+  - agricultura e pecuária
+- rd: RD05
+  nome_legal: Sertão do Pajeú
+  rotulo: Sertão do Pajeú
+  municipios: 17
+  geografia: Vale do rio Pajeú; Triunfo e Santa Cruz da Baixa Verde ficam em serra, mais amenas.
+  clima: Semiárido. Quadra chuvosa de janeiro/fevereiro a abril/maio; calor forte e umidade baixa na estiagem.
+  periodo_chuvoso: fevereiro a maio
+  riscos:
+  - calor intenso
+  - baixa umidade
+  - estiagem
+  - chuva forte localizada
+  - agricultura e pecuária
+- rd: RD01
+  nome_legal: Sertão de Itaparica
+  rotulo: Sertão de Itaparica
+  municipios: 7
+  geografia: Margens do lago de Itaparica, no rio São Francisco.
+  clima: Semiárido, entre as áreas mais secas do estado. Chuva curta no início do ano; calor e ar seco.
+  periodo_chuvoso: janeiro a abril
+  riscos:
+  - calor intenso
+  - baixa umidade
+  - estiagem
+  - vento
+  - agricultura e pecuária
+- rd: RD04
+  nome_legal: Sertão Central
+  rotulo: Sertão Central
+  municipios: 8
+  geografia: Centro do Sertão; Salgueiro é entroncamento das BRs 116 e 232.
+  clima: Semiárido. Chuvas concentradas de janeiro a abril; calor forte e baixa umidade no resto do ano.
+  periodo_chuvoso: janeiro a abril
+  riscos:
+  - calor intenso
+  - baixa umidade
+  - estiagem
+  - chuva forte localizada
+  - agricultura e pecuária
+- rd: RD03
+  nome_legal: Sertão do Araripe
+  rotulo: Sertão do Araripe
+  municipios: 10
+  geografia: Chapada do Araripe, divisa com Ceará e Piauí; polo gesseiro.
+  clima: Semiárido. Quadra chuvosa de janeiro a abril; a chapada é um pouco mais amena.
+  periodo_chuvoso: janeiro a abril
+  riscos:
+  - calor intenso
+  - baixa umidade
+  - estiagem
+  - chuva forte localizada
+  - agricultura e pecuária
+- rd: RD02
+  nome_legal: Sertão do São Francisco
+  rotulo: São Francisco
+  municipios: 7
+  geografia: Vale do São Francisco, fruticultura irrigada; Petrolina na divisa com Juazeiro (BA).
+  clima: Semiárido quente o ano todo. Chuva concentrada de janeiro a abril; umidade baixa e vento à tarde.
+  periodo_chuvoso: janeiro a abril
+  riscos:
+  - temperatura elevada
+  - baixa umidade
+  - vento
+  - agricultura irrigada
+  - comunicados hidrológicos do rio São Francisco
+- rd: FN
+  nome_legal: Distrito Estadual de Fernando de Noronha (área adicional)
+  rotulo: Fernando de Noronha
+  municipios: 1
+  fuso: America/Noronha (UTC-2, uma hora à frente de Brasília)
+  geografia: Arquipélago oceânico, Distrito Estadual; parque nacional marinho.
+  clima: Tropical oceânico. Período chuvoso de março a julho, sob a Zona de Convergência Intertropical; swell de norte no
+    verão.
+  periodo_chuvoso: março a julho
+  riscos:
+  - condições do mar
+  - ondas
+  - vento
+  - chuva
+  - passeios turísticos
+praias:
+- id: porto_de_galinhas
+  name: Porto de Galinhas
+  municipio: Ipojuca
+  latitude: -8.5008
+  longitude: -35.003
+  aliases:
+  - porto de galinhas
+  - porto galinhas
+  - galinhas
+- id: maracaipe
+  name: Maracaípe
+  municipio: Ipojuca
+  latitude: -8.5258
+  longitude: -35.0071
+  aliases:
+  - maracaipe
+  - maracaípe
+  - praia de maracaipe
+- id: praia_dos_carneiros
+  name: Praia dos Carneiros
+  municipio: Tamandaré
+  latitude: -8.7062
+  longitude: -35.0799
+  aliases:
+  - carneiros
+  - praia dos carneiros
+- id: boa_viagem
+  name: Boa Viagem
+  municipio: Recife
+  latitude: -8.1276
+  longitude: -34.8977
+  aliases:
+  - boa viagem
+  - praia de boa viagem
+- id: forte_orange
+  name: Forte Orange (Itamaracá)
+  municipio: Ilha de Itamaracá
+  latitude: -7.8104
+  longitude: -34.8387
+  aliases:
+  - forte orange
+  - praia do forte
+- id: maria_farinha
+  name: Maria Farinha
+  municipio: Paulista
+  latitude: -7.855
+  longitude: -34.8395
+  aliases:
+  - maria farinha
+localidades:
+- id: abreu_e_lima
+  nome: Abreu e Lima
+  ibge: 2600054
+  tipo: municipio
+  latitude: -7.9007
+  longitude: -34.8984
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: interior
+  macro: litoral
+- id: afogados_da_ingazeira
+  nome: Afogados da Ingazeira
+  ibge: 2600104
+  tipo: municipio
+  latitude: -7.7431
+  longitude: -37.631
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: afranio
+  nome: Afrânio
+  ibge: 2600203
+  tipo: municipio
+  latitude: -8.5114
+  longitude: -41.0095
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  area_editorial: São Francisco
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: agrestina
+  nome: Agrestina
+  ibge: 2600302
+  tipo: municipio
+  latitude: -8.4597
+  longitude: -35.9447
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: agua_preta
+  nome: Água Preta
+  ibge: 2600401
+  tipo: municipio
+  latitude: -8.7061
+  longitude: -35.5263
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: aguas_belas
+  nome: Águas Belas
+  ibge: 2600500
+  tipo: municipio
+  latitude: -9.1113
+  longitude: -37.1226
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: alagoinha
+  nome: Alagoinha
+  ibge: 2600609
+  tipo: municipio
+  latitude: -8.4665
+  longitude: -36.7788
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: alianca
+  nome: Aliança
+  ibge: 2600708
+  tipo: municipio
+  latitude: -7.604
+  longitude: -35.2227
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: altinho
+  nome: Altinho
+  ibge: 2600807
+  tipo: municipio
+  latitude: -8.4848
+  longitude: -36.0644
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: amaraji
+  nome: Amaraji
+  ibge: 2600906
+  tipo: municipio
+  latitude: -8.3769
+  longitude: -35.4501
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: angelim
+  nome: Angelim
+  ibge: 2601003
+  tipo: municipio
+  latitude: -8.8843
+  longitude: -36.2902
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: aracoiaba
+  nome: Araçoiaba
+  ibge: 2601052
+  tipo: municipio
+  latitude: -7.7839
+  longitude: -35.0809
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: interior
+  macro: litoral
+- id: araripina
+  nome: Araripina
+  ibge: 2601102
+  tipo: municipio
+  latitude: -7.5707
+  longitude: -40.494
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  area_editorial: Sertão do Araripe
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: arcoverde
+  nome: Arcoverde
+  ibge: 2601201
+  tipo: municipio
+  latitude: -8.4152
+  longitude: -37.0577
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  area_editorial: Sertão do Moxotó
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: barra_de_guabiraba
+  nome: Barra de Guabiraba
+  ibge: 2601300
+  tipo: municipio
+  latitude: -8.4207
+  longitude: -35.6585
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: barreiros
+  nome: Barreiros
+  ibge: 2601409
+  tipo: municipio
+  latitude: -8.8161
+  longitude: -35.1832
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: mata
+- id: belem_de_maria
+  nome: Belém de Maria
+  ibge: 2601508
+  tipo: municipio
+  latitude: -8.625
+  longitude: -35.8335
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: belem_do_sao_francisco
+  nome: Belém do São Francisco
+  ibge: 2601607
+  tipo: municipio
+  latitude: -8.7505
+  longitude: -38.9623
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  area_editorial: Sertão de Itaparica
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: belo_jardim
+  nome: Belo Jardim
+  ibge: 2601706
+  tipo: municipio
+  latitude: -8.3313
+  longitude: -36.4258
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: betania
+  nome: Betânia
+  ibge: 2601805
+  tipo: municipio
+  latitude: -8.2679
+  longitude: -38.0345
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  area_editorial: Sertão do Moxotó
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: bezerros
+  nome: Bezerros
+  ibge: 2601904
+  tipo: municipio
+  latitude: -8.2328
+  longitude: -35.796
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: bodoco
+  nome: Bodocó
+  ibge: 2602001
+  tipo: municipio
+  latitude: -7.7776
+  longitude: -39.9338
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  area_editorial: Sertão do Araripe
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: bom_conselho
+  nome: Bom Conselho
+  ibge: 2602100
+  tipo: municipio
+  latitude: -9.1692
+  longitude: -36.6857
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: bom_jardim
+  nome: Bom Jardim
+  ibge: 2602209
+  tipo: municipio
+  latitude: -7.7969
+  longitude: -35.5784
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: bonito
+  nome: Bonito
+  ibge: 2602308
+  tipo: municipio
+  latitude: -8.4716
+  longitude: -35.7292
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: brejao
+  nome: Brejão
+  ibge: 2602407
+  tipo: municipio
+  latitude: -9.0291
+  longitude: -36.566
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: brejinho
+  nome: Brejinho
+  ibge: 2602506
+  tipo: municipio
+  latitude: -7.3469
+  longitude: -37.2865
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: brejo_da_madre_de_deus
+  nome: Brejo da Madre de Deus
+  ibge: 2602605
+  tipo: municipio
+  latitude: -8.1493
+  longitude: -36.3741
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: buenos_aires
+  nome: Buenos Aires
+  ibge: 2602704
+  tipo: municipio
+  latitude: -7.7245
+  longitude: -35.3182
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: buique
+  nome: Buíque
+  ibge: 2602803
+  tipo: municipio
+  latitude: -8.6195
+  longitude: -37.1606
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: cabo_de_santo_agostinho
+  nome: Cabo de Santo Agostinho
+  ibge: 2602902
+  tipo: municipio
+  latitude: -8.2822
+  longitude: -35.0253
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: cabrobo
+  nome: Cabrobó
+  ibge: 2603009
+  tipo: municipio
+  latitude: -8.5055
+  longitude: -39.3094
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  area_editorial: São Francisco
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: cachoeirinha
+  nome: Cachoeirinha
+  ibge: 2603108
+  tipo: municipio
+  latitude: -8.4867
+  longitude: -36.2402
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: caetes
+  nome: Caetés
+  ibge: 2603207
+  tipo: municipio
+  latitude: -8.7803
+  longitude: -36.6268
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: calcado
+  nome: Calçado
+  ibge: 2603306
+  tipo: municipio
+  latitude: -8.7311
+  longitude: -36.3366
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: calumbi
+  nome: Calumbi
+  ibge: 2603405
+  tipo: municipio
+  latitude: -7.9355
+  longitude: -38.1482
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: camaragibe
+  nome: Camaragibe
+  ibge: 2603454
+  tipo: municipio
+  latitude: -8.0235
+  longitude: -34.9782
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: interior
+  macro: litoral
+- id: camocim_de_sao_felix
+  nome: Camocim de São Félix
+  ibge: 2603504
+  tipo: municipio
+  latitude: -8.3587
+  longitude: -35.7653
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: camutanga
+  nome: Camutanga
+  ibge: 2603603
+  tipo: municipio
+  latitude: -7.4055
+  longitude: -35.2664
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: canhotinho
+  nome: Canhotinho
+  ibge: 2603702
+  tipo: municipio
+  latitude: -8.8765
+  longitude: -36.1979
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: capoeiras
+  nome: Capoeiras
+  ibge: 2603801
+  tipo: municipio
+  latitude: -8.7342
+  longitude: -36.6306
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: carnaiba
+  nome: Carnaíba
+  ibge: 2603900
+  tipo: municipio
+  latitude: -7.7934
+  longitude: -37.7946
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: carnaubeira_da_penha
+  nome: Carnaubeira da Penha
+  ibge: 2603926
+  tipo: municipio
+  latitude: -8.318
+  longitude: -38.7512
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  area_editorial: Sertão de Itaparica
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: carpina
+  nome: Carpina
+  ibge: 2604007
+  tipo: municipio
+  latitude: -7.8457
+  longitude: -35.2514
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: caruaru
+  nome: Caruaru
+  ibge: 2604106
+  tipo: municipio
+  latitude: -8.2845
+  longitude: -35.9699
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: casinhas
+  nome: Casinhas
+  ibge: 2604155
+  tipo: municipio
+  latitude: -7.7408
+  longitude: -35.7206
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: catende
+  nome: Catende
+  ibge: 2604205
+  tipo: municipio
+  latitude: -8.6751
+  longitude: -35.7024
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: cedro
+  nome: Cedro
+  ibge: 2604304
+  tipo: municipio
+  latitude: -7.7118
+  longitude: -39.2367
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  area_editorial: Sertão Central
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: cha_de_alegria
+  nome: Chã de Alegria
+  ibge: 2604403
+  tipo: municipio
+  latitude: -8.0068
+  longitude: -35.204
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: cha_grande
+  nome: Chã Grande
+  ibge: 2604502
+  tipo: municipio
+  latitude: -8.2383
+  longitude: -35.4571
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: condado
+  nome: Condado
+  ibge: 2604601
+  tipo: municipio
+  latitude: -7.5879
+  longitude: -35.0999
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: correntes
+  nome: Correntes
+  ibge: 2604700
+  tipo: municipio
+  latitude: -9.1212
+  longitude: -36.3244
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: cortes
+  nome: Cortês
+  ibge: 2604809
+  tipo: municipio
+  latitude: -8.4744
+  longitude: -35.5468
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: cumaru
+  nome: Cumaru
+  ibge: 2604908
+  tipo: municipio
+  latitude: -8.0083
+  longitude: -35.6957
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: cupira
+  nome: Cupira
+  ibge: 2605004
+  tipo: municipio
+  latitude: -8.6243
+  longitude: -35.9518
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: custodia
+  nome: Custódia
+  ibge: 2605103
+  tipo: municipio
+  latitude: -8.0855
+  longitude: -37.6443
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  area_editorial: Sertão do Moxotó
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: dormentes
+  nome: Dormentes
+  ibge: 2605152
+  tipo: municipio
+  latitude: -8.4412
+  longitude: -40.7662
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  area_editorial: São Francisco
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: escada
+  nome: Escada
+  ibge: 2605202
+  tipo: municipio
+  latitude: -8.3567
+  longitude: -35.2241
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: exu
+  nome: Exu
+  ibge: 2605301
+  tipo: municipio
+  latitude: -7.5036
+  longitude: -39.7238
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  area_editorial: Sertão do Araripe
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: feira_nova
+  nome: Feira Nova
+  ibge: 2605400
+  tipo: municipio
+  latitude: -7.947
+  longitude: -35.3801
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: fernando_de_noronha
+  nome: Fernando de Noronha
+  ibge: 2605459
+  tipo: distrito_estadual
+  latitude: -3.8396
+  longitude: -32.4107
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Fernando de Noronha
+  fuso: America/Noronha
+  litoral: defrontante_mar
+  macro: noronha
+- id: ferreiros
+  nome: Ferreiros
+  ibge: 2605509
+  tipo: municipio
+  latitude: -7.4467
+  longitude: -35.2373
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: flores
+  nome: Flores
+  ibge: 2605608
+  tipo: municipio
+  latitude: -7.8584
+  longitude: -37.9715
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: floresta
+  nome: Floresta
+  ibge: 2605707
+  tipo: municipio
+  latitude: -8.6031
+  longitude: -38.5687
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  area_editorial: Sertão de Itaparica
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: frei_miguelinho
+  nome: Frei Miguelinho
+  ibge: 2605806
+  tipo: municipio
+  latitude: -7.9392
+  longitude: -35.9113
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: gameleira
+  nome: Gameleira
+  ibge: 2605905
+  tipo: municipio
+  latitude: -8.5798
+  longitude: -35.3846
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: garanhuns
+  nome: Garanhuns
+  ibge: 2606002
+  tipo: municipio
+  latitude: -8.8824
+  longitude: -36.4966
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: gloria_do_goita
+  nome: Glória do Goitá
+  ibge: 2606101
+  tipo: municipio
+  latitude: -8.0057
+  longitude: -35.2904
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: goiana
+  nome: Goiana
+  ibge: 2606200
+  tipo: municipio
+  latitude: -7.5606
+  longitude: -34.9959
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: mata
+- id: granito
+  nome: Granito
+  ibge: 2606309
+  tipo: municipio
+  latitude: -7.7071
+  longitude: -39.615
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  area_editorial: Sertão do Araripe
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: gravata
+  nome: Gravatá
+  ibge: 2606408
+  tipo: municipio
+  latitude: -8.2112
+  longitude: -35.5675
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: iati
+  nome: Iati
+  ibge: 2606507
+  tipo: municipio
+  latitude: -9.0456
+  longitude: -36.8498
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: ibimirim
+  nome: Ibimirim
+  ibge: 2606606
+  tipo: municipio
+  latitude: -8.5403
+  longitude: -37.7032
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  area_editorial: Sertão do Moxotó
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: ibirajuba
+  nome: Ibirajuba
+  ibge: 2606705
+  tipo: municipio
+  latitude: -8.5763
+  longitude: -36.1812
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: igarassu
+  nome: Igarassu
+  ibge: 2606804
+  tipo: municipio
+  latitude: -7.8288
+  longitude: -34.9013
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: iguaracy
+  nome: Iguaracy
+  ibge: 2606903
+  tipo: municipio
+  latitude: -7.8322
+  longitude: -37.5082
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: inaja
+  nome: Inajá
+  ibge: 2607000
+  tipo: municipio
+  latitude: -8.9021
+  longitude: -37.8351
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  area_editorial: Sertão do Moxotó
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: ingazeira
+  nome: Ingazeira
+  ibge: 2607109
+  tipo: municipio
+  latitude: -7.6691
+  longitude: -37.4576
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: ipojuca
+  nome: Ipojuca
+  ibge: 2607208
+  tipo: municipio
+  latitude: -8.393
+  longitude: -35.0609
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: ipubi
+  nome: Ipubi
+  ibge: 2607307
+  tipo: municipio
+  latitude: -7.6451
+  longitude: -40.1476
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  area_editorial: Sertão do Araripe
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: itacuruba
+  nome: Itacuruba
+  ibge: 2607406
+  tipo: municipio
+  latitude: -8.8223
+  longitude: -38.6975
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  area_editorial: Sertão de Itaparica
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: itaiba
+  nome: Itaíba
+  ibge: 2607505
+  tipo: municipio
+  latitude: -8.9457
+  longitude: -37.4173
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: ilha_de_itamaraca
+  nome: Ilha de Itamaracá
+  ibge: 2607604
+  tipo: municipio
+  latitude: -7.7477
+  longitude: -34.8303
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: itambe
+  nome: Itambé
+  ibge: 2607653
+  tipo: municipio
+  latitude: -7.414
+  longitude: -35.0963
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: itapetim
+  nome: Itapetim
+  ibge: 2607703
+  tipo: municipio
+  latitude: -7.3718
+  longitude: -37.1863
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: itapissuma
+  nome: Itapissuma
+  ibge: 2607752
+  tipo: municipio
+  latitude: -7.768
+  longitude: -34.8971
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: estuarino
+  macro: litoral
+- id: itaquitinga
+  nome: Itaquitinga
+  ibge: 2607802
+  tipo: municipio
+  latitude: -7.6637
+  longitude: -35.1002
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: jaboatao_dos_guararapes
+  nome: Jaboatão dos Guararapes
+  ibge: 2607901
+  tipo: municipio
+  latitude: -8.113
+  longitude: -35.015
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: jaqueira
+  nome: Jaqueira
+  ibge: 2607950
+  tipo: municipio
+  latitude: -8.7262
+  longitude: -35.7942
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: jatauba
+  nome: Jataúba
+  ibge: 2608008
+  tipo: municipio
+  latitude: -7.9767
+  longitude: -36.4943
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: jatoba
+  nome: Jatobá
+  ibge: 2608057
+  tipo: municipio
+  latitude: -9.1748
+  longitude: -38.2607
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  area_editorial: Sertão de Itaparica
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: joao_alfredo
+  nome: João Alfredo
+  ibge: 2608107
+  tipo: municipio
+  latitude: -7.8656
+  longitude: -35.5787
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: joaquim_nabuco
+  nome: Joaquim Nabuco
+  ibge: 2608206
+  tipo: municipio
+  latitude: -8.6228
+  longitude: -35.5288
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: jucati
+  nome: Jucati
+  ibge: 2608255
+  tipo: municipio
+  latitude: -8.702
+  longitude: -36.4871
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: jupi
+  nome: Jupi
+  ibge: 2608305
+  tipo: municipio
+  latitude: -8.709
+  longitude: -36.4126
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: jurema
+  nome: Jurema
+  ibge: 2608404
+  tipo: municipio
+  latitude: -8.7071
+  longitude: -36.1347
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: lagoa_do_carro
+  nome: Lagoa do Carro
+  ibge: 2608453
+  tipo: municipio
+  latitude: -7.8438
+  longitude: -35.3108
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: lagoa_de_itaenga
+  nome: Lagoa de Itaenga
+  ibge: 2608503
+  tipo: municipio
+  latitude: -7.93
+  longitude: -35.2874
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: lagoa_do_ouro
+  nome: Lagoa do Ouro
+  ibge: 2608602
+  tipo: municipio
+  latitude: -9.1257
+  longitude: -36.4584
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: lagoa_dos_gatos
+  nome: Lagoa dos Gatos
+  ibge: 2608701
+  tipo: municipio
+  latitude: -8.6602
+  longitude: -35.904
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: lagoa_grande
+  nome: Lagoa Grande
+  ibge: 2608750
+  tipo: municipio
+  latitude: -8.9945
+  longitude: -40.2767
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  area_editorial: São Francisco
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: lajedo
+  nome: Lajedo
+  ibge: 2608800
+  tipo: municipio
+  latitude: -8.6579
+  longitude: -36.3293
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: limoeiro
+  nome: Limoeiro
+  ibge: 2608909
+  tipo: municipio
+  latitude: -7.8726
+  longitude: -35.4402
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: macaparana
+  nome: Macaparana
+  ibge: 2609006
+  tipo: municipio
+  latitude: -7.5556
+  longitude: -35.4425
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: machados
+  nome: Machados
+  ibge: 2609105
+  tipo: municipio
+  latitude: -7.6883
+  longitude: -35.5114
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: manari
+  nome: Manari
+  ibge: 2609154
+  tipo: municipio
+  latitude: -8.9649
+  longitude: -37.6313
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  area_editorial: Sertão do Moxotó
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: maraial
+  nome: Maraial
+  ibge: 2609204
+  tipo: municipio
+  latitude: -8.7906
+  longitude: -35.8266
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: mirandiba
+  nome: Mirandiba
+  ibge: 2609303
+  tipo: municipio
+  latitude: -8.1211
+  longitude: -38.7388
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  area_editorial: Sertão Central
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: moreno
+  nome: Moreno
+  ibge: 2609402
+  tipo: municipio
+  latitude: -8.1087
+  longitude: -35.0835
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: interior
+  macro: litoral
+- id: nazare_da_mata
+  nome: Nazaré da Mata
+  ibge: 2609501
+  tipo: municipio
+  latitude: -7.7415
+  longitude: -35.2193
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: olinda
+  nome: Olinda
+  ibge: 2609600
+  tipo: municipio
+  latitude: -8.0102
+  longitude: -34.8545
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: orobo
+  nome: Orobó
+  ibge: 2609709
+  tipo: municipio
+  latitude: -7.7455
+  longitude: -35.5956
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: oroco
+  nome: Orocó
+  ibge: 2609808
+  tipo: municipio
+  latitude: -8.6103
+  longitude: -39.6026
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  area_editorial: São Francisco
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: ouricuri
+  nome: Ouricuri
+  ibge: 2609907
+  tipo: municipio
+  latitude: -7.8792
+  longitude: -40.08
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  area_editorial: Sertão do Araripe
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: palmares
+  nome: Palmares
+  ibge: 2610004
+  tipo: municipio
+  latitude: -8.6842
+  longitude: -35.589
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: palmeirina
+  nome: Palmeirina
+  ibge: 2610103
+  tipo: municipio
+  latitude: -9.0109
+  longitude: -36.3242
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: panelas
+  nome: Panelas
+  ibge: 2610202
+  tipo: municipio
+  latitude: -8.6612
+  longitude: -36.0125
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: paranatama
+  nome: Paranatama
+  ibge: 2610301
+  tipo: municipio
+  latitude: -8.9187
+  longitude: -36.6549
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: parnamirim
+  nome: Parnamirim
+  ibge: 2610400
+  tipo: municipio
+  latitude: -8.0873
+  longitude: -39.5795
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  area_editorial: Sertão Central
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: passira
+  nome: Passira
+  ibge: 2610509
+  tipo: municipio
+  latitude: -7.9971
+  longitude: -35.5813
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: paudalho
+  nome: Paudalho
+  ibge: 2610608
+  tipo: municipio
+  latitude: -7.9029
+  longitude: -35.1716
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: paulista
+  nome: Paulista
+  ibge: 2610707
+  tipo: municipio
+  latitude: -7.934
+  longitude: -34.8684
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: pedra
+  nome: Pedra
+  ibge: 2610806
+  tipo: municipio
+  latitude: -8.4964
+  longitude: -36.94
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: pesqueira
+  nome: Pesqueira
+  ibge: 2610905
+  tipo: municipio
+  latitude: -8.358
+  longitude: -36.6978
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: petrolandia
+  nome: Petrolândia
+  ibge: 2611002
+  tipo: municipio
+  latitude: -9.0686
+  longitude: -38.3027
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  area_editorial: Sertão de Itaparica
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: petrolina
+  nome: Petrolina
+  ibge: 2611101
+  tipo: municipio
+  latitude: -9.3887
+  longitude: -40.5027
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  area_editorial: São Francisco
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: pocao
+  nome: Poção
+  ibge: 2611200
+  tipo: municipio
+  latitude: -8.1873
+  longitude: -36.7111
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: pombos
+  nome: Pombos
+  ibge: 2611309
+  tipo: municipio
+  latitude: -8.1398
+  longitude: -35.3967
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: primavera
+  nome: Primavera
+  ibge: 2611408
+  tipo: municipio
+  latitude: -8.33
+  longitude: -35.3544
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: quipapa
+  nome: Quipapá
+  ibge: 2611507
+  tipo: municipio
+  latitude: -8.8117
+  longitude: -36.0137
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: quixaba
+  nome: Quixaba
+  ibge: 2611533
+  tipo: municipio
+  latitude: -7.7073
+  longitude: -37.8446
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: recife
+  nome: Recife
+  ibge: 2611606
+  tipo: municipio
+  latitude: -8.0467
+  longitude: -34.8771
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: riacho_das_almas
+  nome: Riacho das Almas
+  ibge: 2611705
+  tipo: municipio
+  latitude: -8.1374
+  longitude: -35.8648
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: ribeirao
+  nome: Ribeirão
+  ibge: 2611804
+  tipo: municipio
+  latitude: -8.5096
+  longitude: -35.3698
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: rio_formoso
+  nome: Rio Formoso
+  ibge: 2611903
+  tipo: municipio
+  latitude: -8.6592
+  longitude: -35.1532
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: estuarino
+  macro: mata
+- id: saire
+  nome: Sairé
+  ibge: 2612000
+  tipo: municipio
+  latitude: -8.3286
+  longitude: -35.6967
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: salgadinho
+  nome: Salgadinho
+  ibge: 2612109
+  tipo: municipio
+  latitude: -7.9269
+  longitude: -35.6503
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: salgueiro
+  nome: Salgueiro
+  ibge: 2612208
+  tipo: municipio
+  latitude: -8.0737
+  longitude: -39.1247
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  area_editorial: Sertão Central
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: saloa
+  nome: Saloá
+  ibge: 2612307
+  tipo: municipio
+  latitude: -8.9723
+  longitude: -36.691
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sanharo
+  nome: Sanharó
+  ibge: 2612406
+  tipo: municipio
+  latitude: -8.361
+  longitude: -36.5696
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: santa_cruz
+  nome: Santa Cruz
+  ibge: 2612455
+  tipo: municipio
+  latitude: -8.2415
+  longitude: -40.3434
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  area_editorial: Sertão do Araripe
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: santa_cruz_da_baixa_verde
+  nome: Santa Cruz da Baixa Verde
+  ibge: 2612471
+  tipo: municipio
+  latitude: -7.8134
+  longitude: -38.1476
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: santa_cruz_do_capibaribe
+  nome: Santa Cruz do Capibaribe
+  ibge: 2612505
+  tipo: municipio
+  latitude: -7.948
+  longitude: -36.2061
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: santa_filomena
+  nome: Santa Filomena
+  ibge: 2612554
+  tipo: municipio
+  latitude: -8.1669
+  longitude: -40.6079
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  area_editorial: Sertão do Araripe
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: santa_maria_da_boa_vista
+  nome: Santa Maria da Boa Vista
+  ibge: 2612604
+  tipo: municipio
+  latitude: -8.7977
+  longitude: -39.8241
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  area_editorial: São Francisco
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: santa_maria_do_cambuca
+  nome: Santa Maria do Cambucá
+  ibge: 2612703
+  tipo: municipio
+  latitude: -7.8368
+  longitude: -35.8941
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: santa_terezinha
+  nome: Santa Terezinha
+  ibge: 2612802
+  tipo: municipio
+  latitude: -7.377
+  longitude: -37.4787
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: sao_benedito_do_sul
+  nome: São Benedito do Sul
+  ibge: 2612901
+  tipo: municipio
+  latitude: -8.8166
+  longitude: -35.9453
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: sao_bento_do_una
+  nome: São Bento do Una
+  ibge: 2613008
+  tipo: municipio
+  latitude: -8.5264
+  longitude: -36.4465
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sao_caetano
+  nome: São Caetano
+  ibge: 2613107
+  tipo: municipio
+  latitude: -8.3376
+  longitude: -36.2869
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sao_joao
+  nome: São João
+  ibge: 2613206
+  tipo: municipio
+  latitude: -8.8758
+  longitude: -36.3653
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sao_joaquim_do_monte
+  nome: São Joaquim do Monte
+  ibge: 2613305
+  tipo: municipio
+  latitude: -8.432
+  longitude: -35.8035
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sao_jose_da_coroa_grande
+  nome: São José da Coroa Grande
+  ibge: 2613404
+  tipo: municipio
+  latitude: -8.8894
+  longitude: -35.1515
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: mata
+- id: sao_jose_do_belmonte
+  nome: São José do Belmonte
+  ibge: 2613503
+  tipo: municipio
+  latitude: -7.8572
+  longitude: -38.7577
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  area_editorial: Sertão Central
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: sao_jose_do_egito
+  nome: São José do Egito
+  ibge: 2613602
+  tipo: municipio
+  latitude: -7.4695
+  longitude: -37.274
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: sao_lourenco_da_mata
+  nome: São Lourenço da Mata
+  ibge: 2613701
+  tipo: municipio
+  latitude: -8.0068
+  longitude: -35.0124
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  area_editorial: Grande Recife
+  fuso: America/Recife
+  litoral: interior
+  macro: litoral
+- id: sao_vicente_ferrer
+  nome: São Vicente Ferrer
+  ibge: 2613800
+  tipo: municipio
+  latitude: -7.5897
+  longitude: -35.4808
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: serra_talhada
+  nome: Serra Talhada
+  ibge: 2613909
+  tipo: municipio
+  latitude: -7.9818
+  longitude: -38.289
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: serrita
+  nome: Serrita
+  ibge: 2614006
+  tipo: municipio
+  latitude: -7.9404
+  longitude: -39.2951
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  area_editorial: Sertão Central
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: sertania
+  nome: Sertânia
+  ibge: 2614105
+  tipo: municipio
+  latitude: -8.0685
+  longitude: -37.2684
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  area_editorial: Sertão do Moxotó
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: sirinhaem
+  nome: Sirinhaém
+  ibge: 2614204
+  tipo: municipio
+  latitude: -8.5878
+  longitude: -35.1126
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: mata
+- id: moreilandia
+  nome: Moreilândia
+  ibge: 2614303
+  tipo: municipio
+  latitude: -7.6193
+  longitude: -39.546
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  area_editorial: Sertão do Araripe
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: solidao
+  nome: Solidão
+  ibge: 2614402
+  tipo: municipio
+  latitude: -7.5947
+  longitude: -37.6445
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: surubim
+  nome: Surubim
+  ibge: 2614501
+  tipo: municipio
+  latitude: -7.8475
+  longitude: -35.7481
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: tabira
+  nome: Tabira
+  ibge: 2614600
+  tipo: municipio
+  latitude: -7.5837
+  longitude: -37.5377
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: tacaimbo
+  nome: Tacaimbó
+  ibge: 2614709
+  tipo: municipio
+  latitude: -8.3087
+  longitude: -36.3
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  area_editorial: Agreste Central
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: tacaratu
+  nome: Tacaratu
+  ibge: 2614808
+  tipo: municipio
+  latitude: -9.098
+  longitude: -38.1504
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  area_editorial: Sertão de Itaparica
+  fuso: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: tamandare
+  nome: Tamandaré
+  ibge: 2614857
+  tipo: municipio
+  latitude: -8.7567
+  longitude: -35.1033
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: defrontante_mar
+  macro: mata
+- id: taquaritinga_do_norte
+  nome: Taquaritinga do Norte
+  ibge: 2615003
+  tipo: municipio
+  latitude: -7.8945
+  longitude: -36.0423
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: terezinha
+  nome: Terezinha
+  ibge: 2615102
+  tipo: municipio
+  latitude: -9.0562
+  longitude: -36.6272
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: terra_nova
+  nome: Terra Nova
+  ibge: 2615201
+  tipo: municipio
+  latitude: -8.2224
+  longitude: -39.3825
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  area_editorial: Sertão Central
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: timbauba
+  nome: Timbaúba
+  ibge: 2615300
+  tipo: municipio
+  latitude: -7.5048
+  longitude: -35.3119
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: toritama
+  nome: Toritama
+  ibge: 2615409
+  tipo: municipio
+  latitude: -8.0096
+  longitude: -36.0637
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: tracunhaem
+  nome: Tracunhaém
+  ibge: 2615508
+  tipo: municipio
+  latitude: -7.8023
+  longitude: -35.2314
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: trindade
+  nome: Trindade
+  ibge: 2615607
+  tipo: municipio
+  latitude: -7.759
+  longitude: -40.2647
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  area_editorial: Sertão do Araripe
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: triunfo
+  nome: Triunfo
+  ibge: 2615706
+  tipo: municipio
+  latitude: -7.8327
+  longitude: -38.0978
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: tupanatinga
+  nome: Tupanatinga
+  ibge: 2615805
+  tipo: municipio
+  latitude: -8.748
+  longitude: -37.3445
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: tuparetama
+  nome: Tuparetama
+  ibge: 2615904
+  tipo: municipio
+  latitude: -7.6003
+  longitude: -37.3165
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  area_editorial: Sertão do Pajeú
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: venturosa
+  nome: Venturosa
+  ibge: 2616001
+  tipo: municipio
+  latitude: -8.5788
+  longitude: -36.8742
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  area_editorial: Agreste Meridional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: verdejante
+  nome: Verdejante
+  ibge: 2616100
+  tipo: municipio
+  latitude: -7.9223
+  longitude: -38.9701
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  area_editorial: Sertão Central
+  fuso: America/Recife
+  litoral: interior
+  macro: sertao
+- id: vertente_do_lerio
+  nome: Vertente do Lério
+  ibge: 2616183
+  tipo: municipio
+  latitude: -7.7708
+  longitude: -35.8491
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: vertentes
+  nome: Vertentes
+  ibge: 2616209
+  tipo: municipio
+  latitude: -7.9016
+  longitude: -35.9681
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  area_editorial: Agreste Setentrional
+  fuso: America/Recife
+  litoral: interior
+  macro: agreste
+- id: vicencia
+  nome: Vicência
+  ibge: 2616308
+  tipo: municipio
+  latitude: -7.6566
+  longitude: -35.3139
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  area_editorial: Mata Norte
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: vitoria_de_santo_antao
+  nome: Vitória de Santo Antão
+  ibge: 2616407
+  tipo: municipio
+  latitude: -8.1282
+  longitude: -35.2976
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata
+- id: xexeu
+  nome: Xexéu
+  ibge: 2616506
+  tipo: municipio
+  latitude: -8.8046
+  longitude: -35.6212
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  area_editorial: Mata Sul
+  fuso: America/Recife
+  litoral: interior
+  macro: mata

@@ -1,0 +1,110 @@
+name: Pilotos (nunca publica)
+
+# Vídeos-piloto com o pipeline definitivo, dados reais e Bia/Bira originais:
+#   1. previsão diária (Bira, hoje)     2. previsão de amanhã (Bia)
+#   3. especial do fim de semana         4. especial da semana
+#   5. alerta: aviso oficial real vigente; sem aviso, SIMULAÇÃO marcada como teste
+# Todos ficam só como artifacts. Nenhum passo fala com a Meta.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  PREVISAO_SIMULACAO: "1"     # trava extra: nada daqui é publicável
+  TZ: America/Recife
+jobs:
+  reel:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {nome: 1-diaria-hoje, personagem: bira, formato: antes_de_sair, hora: "6"}
+          - {nome: 2-amanha, personagem: bia, formato: amanha_no_estado, hora: "18"}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PREVISAO_HORA_ALVO: ${{ matrix.hora }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Dependências
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg espeak-ng libpango1.0-dev libcairo2-dev pkg-config
+          pip install -r requirements/test.txt -r requirements/characters.txt
+      - uses: ./.github/actions/setup-hyperframes
+      - name: Coleta real (MET Norway)
+        run: python -m scripts.collect_live output/snapshot.json
+      - name: Render (${{ matrix.nome }})
+        run: |
+          python hyperframes/gerar_hf.py --snapshot output/snapshot.json --personagem ${{ matrix.personagem }} \
+            --format ${{ matrix.formato }} --out output/PILOTO_${{ matrix.nome }}.mp4
+          python -m scripts.build_caption output/snapshot.json output/LEGENDA_${{ matrix.nome }}.txt || true
+          python scripts/qa_video.py output/PILOTO_${{ matrix.nome }}.mp4
+          { echo "## ${{ matrix.nome }}"; echo '```'; cat output/work_*/roteiro.txt; echo '```';
+            echo 'Quadro:'; python3 -c "import json;print(json.load(open('output/PILOTO_${{ matrix.nome }}.json'))['municipios_quadro'])"; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: piloto-${{ matrix.nome }}
+          path: |
+            output/PILOTO_*.mp4
+            output/PILOTO_*.json
+            output/*.layout.json
+            output/*.quality.json
+            output/LEGENDA_*.txt
+            output/CAPA.jpg
+          retention-days: 14
+
+  especial:
+    strategy:
+      fail-fast: false
+      matrix:
+        modo: [fim_de_semana, semana]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Dependências
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg espeak-ng libcairo2-dev fonts-dejavu-core
+          pip install -r requirements/test.txt -r requirements/characters.txt cairosvg shapely scipy pillow requests
+      - run: test -f assets/pe/malha.json || python -m scripts.pe.malha_ibge
+      - run: python -m scripts.pe.especial ${{ matrix.modo }}
+      - run: QA_DUR_MAX=120 QA_DUR_MIN=20 python scripts/qa_video.py output/especial/*.mp4
+      - run: '{ echo "## especial ${{ matrix.modo }}"; echo "\`\`\`"; cat output/especial/roteiro.txt; echo "\`\`\`"; } >> "$GITHUB_STEP_SUMMARY"'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: piloto-${{ matrix.modo == 'fim_de_semana' && '3-fim-de-semana' || '4-semana' }}
+          path: output/especial/
+          retention-days: 14
+
+  alerta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install 'requests>=2.31,<3' 'PyYAML>=6,<7'
+      - name: Aviso oficial real? Senão, simulação marcada
+        run: |
+          python -m plantao_pe.coletar || true
+          REAL=$(python3 -c "import json;d=json.load(open('output/plantao_pe/consulta.json'));print(len(d.get('avisos_oficiais') or []))" 2>/dev/null || echo 0)
+          if [ "$REAL" = "0" ]; then python -m plantao_pe.simulacao; echo "### Alerta: SIMULAÇÃO (sem aviso real vigente)" >> "$GITHUB_STEP_SUMMARY";
+          else echo "### Alerta: aviso oficial real vigente ($REAL)" >> "$GITHUB_STEP_SUMMARY"; fi
+          python -m plantao_pe.renderizar
+      - name: Estúdio
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng
+          pip install -r requirements/test.txt -r requirements/comunicado.txt
+      - uses: ./.github/actions/setup-hyperframes
+      - run: QA_DUR_MAX=120 python hyperframes/comunicado_dupla.py output/plantao_pe/roteiro.yaml --out output/plantao_pe/PILOTO_5-alerta.mp4 && QA_DUR_MAX=120 python scripts/qa_video.py output/plantao_pe/PILOTO_5-alerta.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: piloto-5-alerta
+          path: output/plantao_pe/
+          retention-days: 14

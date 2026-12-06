@@ -1,0 +1,153 @@
+name: Especial da semana (domingo 19h)
+
+# Domingo: evolução do tempo de segunda a domingo, com as mudanças importantes.
+# Horário em America/Recife (UTC-3, sem horário de verão).
+#   gatilho principal: cron-job.org às 18:15 de domingo -> repository_dispatch "especial_semana"
+#   reserva: cron do GitHub logo depois (atrasos do agendador do GitHub)
+#   prepara: coleta MET Norway + render (~20 min) e espera até 19:00 para publicar
+#   recuperação: se o especial da semana não saiu até o prazo, a reserva publica
+# Publicação só com a janela de 96 h liberada e sem especial igual já publicado.
+
+on:
+  schedule:
+    - cron: "25 21 * * 0"   # 18:25 de domingo em Recife
+    - cron: "20 22 * * 0"   # 19:20 de domingo em Recife (recuperação)
+  repository_dispatch:
+    types: [especial_semana]
+  workflow_dispatch:
+    inputs:
+      publicar:
+        description: "Publicar no Instagram? Desmarcado = só artifact (piloto)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: canal-publicacao
+  cancel-in-progress: false
+
+env:
+  ALVO: "19:00"
+  PRAZO: "22:00"
+  TZ: America/Recife
+
+jobs:
+  especial:
+    if: vars.AUTOMATION_ENABLED == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Já publicado nesta semana? / dentro do prazo?
+        id: trava
+        env:
+          EVENTO: ${{ github.event_name }}
+          IN_PUBLICAR: ${{ inputs.publicar }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, os, pathlib
+          from zoneinfo import ZoneInfo
+          agora = dt.datetime.now(ZoneInfo('America/Recife'))
+          manual = os.environ['EVENTO'] == 'workflow_dispatch'
+          publicar = (os.environ.get('IN_PUBLICAR') == 'true') if manual else True
+          hh, mm = map(int, os.environ['PRAZO'].split(':'))
+          fora = (not manual) and agora > agora.replace(hour=hh, minute=mm, second=0, microsecond=0)
+          reg = pathlib.Path('data/especiais_publicados.json')
+          doc = json.loads(reg.read_text()) if reg.exists() else {}
+          semana = agora.date().isocalendar()
+          chave_semana = f"semana-{semana[0]}-W{semana[1]:02d}"
+          ja = bool((doc.get(chave_semana) or {}).get('media_id'))
+          pular = (ja and publicar) or fora
+          print(f'agora={agora:%a %H:%M} publicar={publicar} ja={ja} fora_do_prazo={fora}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f"pular={'sim' if pular else 'nao'}\npublicar={str(publicar).lower()}\nchave={chave_semana}\n")
+          PY
+      - name: Dependências
+        if: steps.trava.outputs.pular != 'sim'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg espeak-ng libcairo2-dev fonts-dejavu-core
+          pip install -r requirements/test.txt -r requirements/characters.txt cairosvg shapely scipy pillow requests
+      - name: Malha do IBGE (baixa se ainda não estiver no repositório)
+        if: steps.trava.outputs.pular != 'sim'
+        run: test -f assets/pe/malha.json || python -m scripts.pe.malha_ibge
+      - name: Coletar MET Norway, roteiro, vozes e render
+        if: steps.trava.outputs.pular != 'sim'
+        run: python -m scripts.pe.especial semana
+      - name: QA do vídeo
+        if: steps.trava.outputs.pular != 'sim'
+        env:
+          QA_DUR_MAX: "120"
+          QA_DUR_MIN: "20"
+        run: python scripts/qa_video.py output/especial/PREVISAO_PE_SEMANA.mp4
+      - name: Roteiro e legenda no resumo
+        if: steps.trava.outputs.pular != 'sim'
+        run: |
+          { echo '## Roteiro'; echo '```'; cat output/especial/roteiro.txt; echo '```';
+             echo '## Legenda'; echo '```'; cat output/especial/LEGENDA.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: steps.trava.outputs.pular != 'sim'
+        with:
+          name: especial-semana-${{ github.run_id }}
+          path: output/especial/
+          retention-days: 14
+      - name: Aguardar o horário (19:00)
+        if: ${{ steps.trava.outputs.pular != 'sim' && steps.trava.outputs.publicar == 'true' && github.event_name != 'workflow_dispatch' }}
+        run: python -m scripts.aguardar_horario publicar --alvo "$ALVO"
+      - name: Janela de publicação (pausa de 96 h)
+        id: janela
+        if: ${{ steps.trava.outputs.pular != 'sim' && steps.trava.outputs.publicar == 'true' }}
+        env:
+          IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
+          IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
+        run: python -m src.previsao.publish.janela
+      - name: Hospedar MP4 em Release temporário
+        id: media
+        if: ${{ steps.janela.outputs.liberada == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="reel-especial-semana-${{ github.run_id }}"
+          cp output/especial/PREVISAO_PE_SEMANA.mp4 output/especial/REEL.mp4
+          gh release create "$TAG" output/especial/REEL.mp4 output/especial/CAPA.jpg --title "$TAG" --notes "Especial semana"
+          echo "url=https://github.com/${{ github.repository }}/releases/download/$TAG/REEL.mp4" >> "$GITHUB_OUTPUT"
+          echo "capa=https://github.com/${{ github.repository }}/releases/download/$TAG/CAPA.jpg" >> "$GITHUB_OUTPUT"
+      - name: Publicar o especial
+        id: publicar
+        if: ${{ steps.janela.outputs.liberada == 'true' }}
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION || 'v26.0' }}
+          EXPECTED_IG_USERNAME: ${{ vars.EXPECTED_IG_USERNAME }}
+          IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
+          IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
+          PREVISAO_CAPA_URL: ${{ steps.media.outputs.capa }}
+        run: |
+          export PREVISAO_CAPA_MS=$(cat output/especial/capa_ms.txt 2>/dev/null || echo 0)
+          python -m src.previsao.publish.cli --video-url "${{ steps.media.outputs.url }}" \
+            --caption-file output/especial/LEGENDA.txt --publish | tee output/especial/publicacao.log
+      - name: Registrar o especial publicado
+        if: ${{ always() && steps.publicar.conclusion != 'skipped' && steps.janela.outputs.liberada == 'true' }}
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re, datetime as dt
+          log = pathlib.Path('output/especial/publicacao.log')
+          m = re.search(r'media_id=?\s*(\S+)', log.read_text()) if log.exists() else None
+          reg = pathlib.Path('data/especiais_publicados.json')
+          doc = json.loads(reg.read_text()) if reg.exists() else {}
+          doc['${{ steps.trava.outputs.chave }}'] = {'media_id': m.group(1) if m else None,
+              'status': 'published' if m else 'incerto', 'em': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
+          reg.write_text(json.dumps(doc, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
+          PY
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/especiais_publicados.json data/trava_meta.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Especial semana: registro ${{ github.run_id }}"
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"

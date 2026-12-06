@@ -1,0 +1,62 @@
+name: Monitor de falhas
+
+# Todo dia às 08h e 20h de Recife: confere se os turnos de hoje têm media_id,
+# lista execuções com falha nas últimas 24 h e abre (ou atualiza) um aviso
+# administrativo (issue). Não publica nem reenvia nada: o resgate é do
+# workflow "Resgate de publicação", que consulta o estado antes de agir.
+on:
+  schedule:
+    - cron: '0 11 * * *'   # 08:00 em Recife
+    - cron: '0 23 * * *'   # 20:00 em Recife
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  issues: write
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir turnos e falhas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTOMACAO: ${{ vars.AUTOMATION_ENABLED }}
+          IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
+        run: |
+          python3 - <<'PY' > relatorio.md
+          import json, os, subprocess, datetime as dt
+          from zoneinfo import ZoneInfo
+          agora = dt.datetime.now(ZoneInfo('America/Recife')); hoje = agora.date().isoformat()
+          fila = json.load(open('data/editorial_queue.json')) if os.path.exists('data/editorial_queue.json') else []
+          pub = [i for i in fila if i.get('status') == 'published' and str(i.get('published_at', ''))[:10] == hoje]
+          manha = [i for i in pub if i.get('format') != 'amanha_no_estado']
+          noite = [i for i in pub if i.get('format') == 'amanha_no_estado']
+          incertos = [i for i in fila if i.get('status') in ('publishing', 'unknown')]
+          desde = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)).isoformat()
+          runs = json.loads(subprocess.check_output(['gh', 'run', 'list', '--limit', '80', '--json',
+                 'name,conclusion,createdAt,url,event']))
+          falhas = [r for r in runs if r['conclusion'] == 'failure' and r['createdAt'] >= desde]
+          print(f'## Monitor de falhas — {agora:%d/%m %H:%M}')
+          print(f'- automação ligada: `{os.environ.get("AUTOMACAO") or "não"}`; conexão IG: `{os.environ.get("IG_CONNECTED_AT") or "não confirmada"}`')
+          print(f'- turno da manhã publicado hoje: {"sim" if manha else "não"}')
+          if agora.hour >= 19: print(f'- turno da noite publicado hoje: {"sim" if noite else "não"}')
+          print(f'- itens em estado incerto (conferir no perfil antes de qualquer reenvio): {len(incertos)}')
+          print(f'- execuções com falha nas últimas 24 h: {len(falhas)}')
+          for r in falhas[:15]: print(f'  - {r["name"]} ({r["event"]}): {r["url"]}')
+          trava = os.path.exists('data/trava_meta.json')
+          if trava: print('- **trava da Meta ativa** (data/trava_meta.json): rode "Health — conexão com a Meta"')
+          grave = bool(falhas or incertos or trava)
+          open(os.environ['GITHUB_ENV'], 'a').write(f'GRAVE={"1" if grave else "0"}\n')
+          PY
+          cat relatorio.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Abrir ou atualizar aviso
+        if: env.GRAVE == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$(gh issue list --label monitor-falhas --state open --json number -q '.[0].number' || true)
+          gh label create monitor-falhas --color B60205 --force >/dev/null 2>&1 || true
+          if [ -n "$N" ]; then gh issue comment "$N" --body-file relatorio.md
+          else gh issue create --title "Monitor de falhas — Previsão PE" --label monitor-falhas --body-file relatorio.md; fi

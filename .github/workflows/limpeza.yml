@@ -1,0 +1,38 @@
+name: Limpeza periódica
+
+# Domingo 03h de Recife: apaga Releases de mídia (reel-*) com mais de 7 dias,
+# artifacts com mais de 5 dias e caches antigos do Actions. Os vídeos já
+# publicados ficam no Instagram; o repositório não guarda mídia.
+on:
+  schedule:
+    - cron: '0 6 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  limpar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Releases de mídia com mais de 7 dias
+        run: |
+          LIMITE=$(date -u -d '7 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh release list --repo "$REPO" --limit 200 --json tagName,createdAt \
+            --jq ".[] | select(.createdAt < \"$LIMITE\") | select(.tagName | test(\"^(reel|pilot)-\")) | .tagName" \
+          | while read -r T; do [ -n "$T" ] && gh release delete "$T" --repo "$REPO" --cleanup-tag --yes; done
+      - name: Artifacts com mais de 5 dias
+        run: |
+          LIMITE=$(date -u -d '5 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh api --paginate "repos/$REPO/actions/artifacts?per_page=100" \
+            --jq ".artifacts[] | select(.created_at < \"$LIMITE\") | .id" \
+          | while read -r A; do [ -n "$A" ] && gh api -X DELETE "repos/$REPO/actions/artifacts/$A"; done
+      - name: Caches com mais de 7 dias
+        run: |
+          LIMITE=$(date -u -d '7 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh api --paginate "repos/$REPO/actions/caches?per_page=100" \
+            --jq ".actions_caches[] | select(.last_accessed_at < \"$LIMITE\") | .id" \
+          | while read -r C; do [ -n "$C" ] && gh api -X DELETE "repos/$REPO/actions/caches/$C"; done

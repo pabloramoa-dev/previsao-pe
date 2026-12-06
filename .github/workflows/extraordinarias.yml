@@ -1,0 +1,139 @@
+name: Edições extraordinárias — 7h e 19h
+
+# Monitor de ocorrências meteorológicas CONFIRMADAS por fonte oficial nas
+# últimas 24 h (scripts/pe/extraordinarias.py). Modo padrão: simulação (vídeo
+# só no artifact) até a variável EXTRA_MODO=publicar. Não usa o grupo de
+# concorrência dos boletins de 6h e 18h, que nunca esperam por ela.
+# Edição extraordinária manual: workflow "Comunicado em dupla".
+on:
+  schedule:
+    - cron: '0 10 * * *'   # 07:00 em Recife
+    - cron: '0 22 * * *'   # 19:00 em Recife
+  repository_dispatch:
+    types: [extraordinaria]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: extraordinarias-pe
+  cancel-in-progress: false
+jobs:
+  extra:
+    if: vars.AUTOMATION_ENABLED == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TZ: America/Recife
+      EXTRA_MODO: ${{ vars.EXTRA_MODO || 'simulacao' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.31,<3' 'PyYAML>=6,<7'
+      - name: Procurar ocorrências confirmadas
+        id: consulta
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: |
+          python -m scripts.pe.extraordinarias
+          echo "### Extraordinárias" >> "$GITHUB_STEP_SUMMARY"
+          python3 -c "import json;d=json.load(open('output/extra/relatorio.json'));print('Decisão:',d['decisao'],'| simulação:',d['simulacao'])" >> "$GITHUB_STEP_SUMMARY"
+      - name: Marcar simulação
+        if: steps.consulta.outputs.simulacao == 'true'
+        run: echo "PREVISAO_SIMULACAO=1" >> "$GITHUB_ENV"
+      - name: Instalar estúdio
+        if: steps.consulta.outputs.gerar == 'true'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg espeak-ng
+          pip install -r requirements/test.txt -r requirements/comunicado.txt
+      - name: Preparar HyperFrames
+        if: steps.consulta.outputs.gerar == 'true'
+        uses: ./.github/actions/setup-hyperframes
+      - name: Gerar vídeo com Bia e Bira
+        if: steps.consulta.outputs.gerar == 'true'
+        env:
+          QA_DUR_MAX: "120"
+        run: |
+          python hyperframes/comunicado_dupla.py output/extra/roteiro.yaml --out output/extra/REEL.mp4
+          python scripts/qa_video.py output/extra/REEL.mp4
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: extra-pe-${{ github.run_id }}
+          path: output/extra/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Já publicado? (duplicidade)
+        id: dup
+        if: ${{ steps.consulta.outputs.gerar == 'true' && steps.consulta.outputs.simulacao != 'true' }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib
+          chave = pathlib.Path('output/extra/chave.txt').read_text().strip()
+          reg = pathlib.Path('data/extraordinarias.json')
+          doc = json.loads(reg.read_text()) if reg.exists() else {}
+          ja = chave in doc
+          print('chave', chave, 'ja_publicado', ja)
+          open(os.environ['GITHUB_OUTPUT'], 'a').write(f"seguir={'nao' if ja else 'sim'}\nchave={chave}\n")
+          PY
+      - name: Janela de publicação (pausa de 96 h)
+        id: janela
+        if: ${{ steps.dup.outputs.seguir == 'sim' && true }}
+        env:
+          IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
+          IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
+        run: python -m src.previsao.publish.janela
+      - name: Hospedar MP4
+        id: media
+        if: steps.janela.outputs.liberada == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="reel-extra-pe-${{ github.run_id }}"
+          gh release create "$TAG" output/extra/REEL.mp4 --title "$TAG" --notes "extra-pe"
+          echo "url=https://github.com/${{ github.repository }}/releases/download/$TAG/REEL.mp4" >> "$GITHUB_OUTPUT"
+      - name: Publicar Reel
+        id: publicar
+        if: steps.janela.outputs.liberada == 'true'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION || 'v26.0' }}
+          EXPECTED_IG_USERNAME: ${{ vars.EXPECTED_IG_USERNAME }}
+          IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
+          IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
+        run: |
+          python -m src.previsao.publish.cli --video-url "${{ steps.media.outputs.url }}" \
+            --caption-file output/extra/LEGENDA.txt --publish | tee output/extra/publicacao.log
+      - name: Story do mesmo vídeo
+        if: ${{ success() && steps.janela.outputs.liberada == 'true' }}
+        continue-on-error: true
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION || 'v26.0' }}
+          EXPECTED_IG_USERNAME: ${{ vars.EXPECTED_IG_USERNAME }}
+          IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
+          IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
+        run: python -m scripts.publicar_story --video-url "${{ steps.media.outputs.url }}" --chave "extra-pe-${{ steps.dup.outputs.chave }}"
+      - name: Registrar publicação
+        if: ${{ always() && steps.publicar.conclusion != 'skipped' && steps.janela.outputs.liberada == 'true' }}
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re, datetime as dt
+          log = pathlib.Path('output/extra/publicacao.log')
+          m = re.search(r'media_id=?\s*(\S+)', log.read_text()) if log.exists() else None
+          reg = pathlib.Path('data/extraordinarias.json'); doc = json.loads(reg.read_text()) if reg.exists() else {}
+          doc['${{ steps.dup.outputs.chave }}'] = {'media_id': m.group(1) if m else None,
+              'status': 'published' if m else 'incerto', 'em': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
+          reg.write_text(json.dumps(doc, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
+          PY
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/extraordinarias.json data/stories_publicados.json data/trava_meta.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "extra-pe: registro ${{ github.run_id }}"
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"

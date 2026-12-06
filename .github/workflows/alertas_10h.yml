@@ -1,0 +1,164 @@
+name: Alertas meteorológicos — 10h
+
+# Monitoramento diário às 10h (America/Recife): avisos OFICIAIS vigentes do
+# INMET e da Defesa Civil (IDAP/CAP, que traz os avisos estaduais da Defesa
+# Civil de PE e da APAC). Só o nível mais grave vai ao vídeo, com até dez
+# municípios, validade em linguagem natural, fonte e 199/193. Sinais de
+# modelo ficam só no relatório. Sem aviso: nada é publicado.
+# Os antigos alertas das 11h e 14h NÃO existem neste canal.
+on:
+  schedule:
+    - cron: '0 13 * * *'   # 10:00 em Recife
+  repository_dispatch:
+    types: [alertas]
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: "Piloto de teste com aviso FICTÍCIO (nunca publica)"
+        type: boolean
+        default: false
+      publicar:
+        description: "Publicar se houver aviso real?"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: alertas-pe
+  cancel-in-progress: false
+jobs:
+  alerta:
+    if: vars.AUTOMATION_ENABLED == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TZ: America/Recife
+      PYTHONUNBUFFERED: '1'
+      PREVISAO_SIMULACAO: ${{ inputs.simular && '1' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.31,<3' 'PyYAML>=6,<7' pytest
+      - name: Consultar avisos oficiais (ou simular)
+        id: consulta
+        run: |
+          if [ "${{ inputs.simular }}" = "true" ]; then
+            python -m plantao_pe.simulacao
+            echo "publicar=true" >> "$GITHUB_OUTPUT"; echo "simulacao=true" >> "$GITHUB_OUTPUT"
+          else
+            python -m plantao_pe.coletar || (sleep 30 && python -m plantao_pe.coletar)
+            echo "simulacao=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Decisão no resumo
+        if: always()
+        run: |
+          test -s output/plantao_pe/consulta.json && python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          d = json.load(open('output/plantao_pe/consulta.json'))
+          print('### Alertas PE — 10h'); print('Decisão:', d['decisao'])
+          print('Avisos oficiais:', len(d.get('avisos_oficiais') or []))
+          for n, v in (d.get('fontes') or {}).items(): print('-', n, v.get('status'))
+          print('Sinais de modelo (não publicados):', len(d.get('sinais_modelos') or []))
+          PY
+      - name: Roteiro (só aviso oficial vigente)
+        if: steps.consulta.outputs.publicar == 'true'
+        run: |
+          python -m plantao_pe.renderizar
+          python3 -c "import json,hashlib;d=json.load(open('output/plantao_pe/consulta.json'));k='|'.join(sorted(f\"{a['aviso_id']}:{a['severidade']}\" for a in d['avisos_oficiais']));open('output/plantao_pe/chave.txt','w').write(hashlib.sha256(k.encode()).hexdigest()[:16])"
+      - name: Instalar estúdio
+        if: steps.consulta.outputs.publicar == 'true'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg espeak-ng
+          pip install -r requirements/test.txt -r requirements/comunicado.txt
+      - name: Preparar HyperFrames
+        if: steps.consulta.outputs.publicar == 'true'
+        uses: ./.github/actions/setup-hyperframes
+      - name: Gerar vídeo com Bia e Bira
+        if: steps.consulta.outputs.publicar == 'true'
+        env:
+          QA_DUR_MAX: "120"
+        run: |
+          python hyperframes/comunicado_dupla.py output/plantao_pe/roteiro.yaml --out output/plantao_pe/REEL.mp4
+          python scripts/qa_video.py output/plantao_pe/REEL.mp4
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alerta-pe-${{ github.run_id }}
+          path: output/plantao_pe/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Já publicado? (duplicidade)
+        id: dup
+        if: ${{ steps.consulta.outputs.publicar == 'true' && steps.consulta.outputs.simulacao != 'true' }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib
+          chave = pathlib.Path('output/plantao_pe/chave.txt').read_text().strip()
+          reg = pathlib.Path('data/alertas_publicados.json')
+          doc = json.loads(reg.read_text()) if reg.exists() else {}
+          ja = chave in doc
+          print('chave', chave, 'ja_publicado', ja)
+          open(os.environ['GITHUB_OUTPUT'], 'a').write(f"seguir={'nao' if ja else 'sim'}\nchave={chave}\n")
+          PY
+      - name: Janela de publicação (pausa de 96 h)
+        id: janela
+        if: ${{ steps.dup.outputs.seguir == 'sim' && (github.event_name != 'workflow_dispatch' || inputs.publicar) }}
+        env:
+          IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
+          IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
+        run: python -m src.previsao.publish.janela
+      - name: Hospedar MP4
+        id: media
+        if: steps.janela.outputs.liberada == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="reel-alerta-pe-${{ github.run_id }}"
+          gh release create "$TAG" output/plantao_pe/REEL.mp4 --title "$TAG" --notes "alerta-pe"
+          echo "url=https://github.com/${{ github.repository }}/releases/download/$TAG/REEL.mp4" >> "$GITHUB_OUTPUT"
+      - name: Publicar Reel
+        id: publicar
+        if: steps.janela.outputs.liberada == 'true'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION || 'v26.0' }}
+          EXPECTED_IG_USERNAME: ${{ vars.EXPECTED_IG_USERNAME }}
+          IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
+          IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
+        run: |
+          python -m src.previsao.publish.cli --video-url "${{ steps.media.outputs.url }}" \
+            --caption-file output/plantao_pe/LEGENDA.txt --publish | tee output/plantao_pe/publicacao.log
+      - name: Story do mesmo vídeo
+        if: ${{ success() && steps.janela.outputs.liberada == 'true' }}
+        continue-on-error: true
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION || 'v26.0' }}
+          EXPECTED_IG_USERNAME: ${{ vars.EXPECTED_IG_USERNAME }}
+          IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
+          IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
+        run: python -m scripts.publicar_story --video-url "${{ steps.media.outputs.url }}" --chave "alerta-pe-${{ steps.dup.outputs.chave }}"
+      - name: Registrar publicação
+        if: ${{ always() && steps.publicar.conclusion != 'skipped' && steps.janela.outputs.liberada == 'true' }}
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re, datetime as dt
+          log = pathlib.Path('output/plantao_pe/publicacao.log')
+          m = re.search(r'media_id=?\s*(\S+)', log.read_text()) if log.exists() else None
+          reg = pathlib.Path('data/alertas_publicados.json'); doc = json.loads(reg.read_text()) if reg.exists() else {}
+          doc['${{ steps.dup.outputs.chave }}'] = {'media_id': m.group(1) if m else None,
+              'status': 'published' if m else 'incerto', 'em': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
+          reg.write_text(json.dumps(doc, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
+          PY
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/alertas_publicados.json data/stories_publicados.json data/trava_meta.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "alerta-pe: registro ${{ github.run_id }}"
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"

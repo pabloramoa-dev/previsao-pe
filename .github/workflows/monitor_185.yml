@@ -1,0 +1,62 @@
+name: Monitoramento diário — 185 localidades
+
+# Coleta MET Norway de TODAS as 185 localidades (184 municípios + Noronha),
+# todo dia às 05h e 17h de Recife, independentemente de quais cidades vão ao
+# Reel. Não publica nada. Guarda o resumo (maior chuva, maior/menor
+# temperatura, pontos sem dado) em data/monitor/ultimo.json.
+on:
+  schedule:
+    - cron: '0 8 * * *'    # 05:00 em Recife
+    - cron: '0 20 * * *'   # 17:00 em Recife
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: monitor-185
+  cancel-in-progress: true
+jobs:
+  monitorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements/test.txt
+      - name: Coletar as 185 localidades
+        run: python -m scripts.collect_live output/monitor_185.json --tier 2
+      - name: Resumo e registro
+        run: |
+          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import json, pathlib, datetime as dt
+          s = json.load(open('output/monitor_185.json'))
+          locs = (s.get('forecast', {}).get('today') or {}).get('locations') or []
+          ok = [l for l in locs if isinstance(l.get('max_c'), (int, float))]
+          sem = sorted({l.get('name') for l in locs} - {l.get('name') for l in ok})
+          def top(k, rev=True):
+              v = [l for l in ok if isinstance(l.get(k), (int, float))]
+              return max(v, key=lambda l: l[k]) if rev else min(v, key=lambda l: l[k]) if v else None
+          chuva, quente, frio = top('rain_mm'), top('max_c'), top('min_c', False)
+          res = {'coletado_em': s.get('generated_at'), 'localidades_com_dado': len(ok), 'total': len(locs),
+                 'sem_dado': sem,
+                 'maior_chuva': chuva and {'nome': chuva['name'], 'mm': chuva['rain_mm']},
+                 'maior_maxima': quente and {'nome': quente['name'], 'c': quente['max_c']},
+                 'menor_minima': frio and {'nome': frio['name'], 'c': frio['min_c']}}
+          p = pathlib.Path('data/monitor/ultimo.json'); p.parent.mkdir(parents=True, exist_ok=True)
+          p.write_text(json.dumps(res, ensure_ascii=False, indent=1) + '\n')
+          print('### Monitoramento 185'); print('```'); print(json.dumps(res, ensure_ascii=False, indent=1)); print('```')
+          PY
+      - name: Rodízio — quem está há mais tempo fora do Reel
+        run: python3 -c "from src.previsao import rodizio;import json;print(json.dumps(rodizio.relatorio(),ensure_ascii=False)[:1500])" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: monitor-185-${{ github.run_id }}
+          path: output/monitor_185.json
+          retention-days: 3
+      - name: Gravar resumo
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/monitor/ultimo.json
+          git diff --cached --quiet || git commit -m "Monitor 185: ${{ github.run_id }}"
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"

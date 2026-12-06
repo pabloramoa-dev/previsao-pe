@@ -1,0 +1,603 @@
+# Identidade do canal @previsaope. Gerado do previsao-modelo e ajustado para PE.
+# Rode `python -m scripts.validar_estado` depois de editar.
+versao: 1
+uf: PE
+nome: Pernambuco
+curto: Pernambuco
+artigo: ''
+regiao_id: estado_pe
+marca: PREVISÃO PERNAMBUCO
+marca_falada: Previsão Pernambuco
+handle: previsaope
+slogan: O tempo de Pernambuco, de Noronha ao São Francisco.
+repo: pabloramoa-dev/previsao-pe
+fuso_utc: -3
+timezone: America/Recife
+recorte:
+  lat_min: -9.69
+  lat_max: -3.54
+  lon_min: -41.31
+  lon_max: -32.11
+litoral: true
+cenario: litoral
+ticker: PE
+titulos:
+  antes_de_sair: PERNAMBUCO ANTES DE SAIR
+  amanha_no_estado: AMANHÃ EM PERNAMBUCO
+apresentadores:
+  bira:
+    cargo: TEMPO EM PERNAMBUCO
+  bia:
+    cargo: O TEMPO DE AMANHÃ · PE
+hashtags:
+  padrao: '#PrevisaoPE #Pernambuco #PrevisaoDoTempo #TempoPE #Recife'
+  antes_de_sair: '#PrevisaoPE #Pernambuco #PrevisaoDoTempo #TempoPE #Recife'
+  chove_onde: '#PrevisaoPE #Pernambuco #PrevisaoDoTempo #TempoPE #ChuvaPE'
+  fim_de_semana: '#PrevisaoPE #Pernambuco #PrevisaoDoTempo #TempoPE #FimDeSemana'
+  vai_dar_praia: '#PrevisaoPE #Pernambuco #PrevisaoDoTempo #TempoPE #PraiaPE'
+  vai_ao_jogo: '#PrevisaoPE #Pernambuco #PrevisaoDoTempo #TempoPE'
+  amanha_no_estado: '#PrevisaoPE #Pernambuco #PrevisaoDoTempo #TempoPE #TempoAmanha'
+legenda:
+  abrangencia: em Pernambuco
+  unidade: cidade
+formatos_desligados:
+- vai_ao_jogo
+regioes:
+- rotulo: Recife
+  ids:
+  - recife
+  zonas: &id001
+  - z_grande_recife
+- rotulo: Região Metropolitana
+  ids:
+  - olinda
+  - abreu_e_lima
+  - aracoiaba
+  - cabo_de_santo_agostinho
+  - camaragibe
+  - igarassu
+  - ipojuca
+  - ilha_de_itamaraca
+  - itapissuma
+  - jaboatao_dos_guararapes
+  - moreno
+  - paulista
+  - sao_lourenco_da_mata
+  zonas: *id001
+- rotulo: Mata Norte
+  ids:
+  - goiana
+  - alianca
+  - buenos_aires
+  - camutanga
+  - carpina
+  - cha_de_alegria
+  - condado
+  - ferreiros
+  - gloria_do_goita
+  - itaquitinga
+  - itambe
+  - lagoa_do_carro
+  - lagoa_de_itaenga
+  - macaparana
+  - nazare_da_mata
+  - paudalho
+  - timbauba
+  - tracunhaem
+  - vicencia
+  zonas:
+  - z_mata_norte
+- rotulo: Mata Sul
+  ids:
+  - palmares
+  - agua_preta
+  - amaraji
+  - barreiros
+  - belem_de_maria
+  - catende
+  - cha_grande
+  - cortes
+  - escada
+  - gameleira
+  - jaqueira
+  - joaquim_nabuco
+  - maraial
+  - primavera
+  - quipapa
+  - ribeirao
+  - rio_formoso
+  - sao_benedito_do_sul
+  - sao_jose_da_coroa_grande
+  - sirinhaem
+  - tamandare
+  - vitoria_de_santo_antao
+  - xexeu
+  zonas:
+  - z_mata_sul
+- rotulo: Agreste Setentrional
+  ids:
+  - santa_cruz_do_capibaribe
+  - bom_jardim
+  - casinhas
+  - cumaru
+  - feira_nova
+  - frei_miguelinho
+  - joao_alfredo
+  - limoeiro
+  - machados
+  - orobo
+  - passira
+  - salgadinho
+  - sao_vicente_ferrer
+  - santa_maria_do_cambuca
+  - surubim
+  - taquaritinga_do_norte
+  - toritama
+  - vertente_do_lerio
+  - vertentes
+  zonas:
+  - z_agreste_setentrional
+- rotulo: Agreste Central
+  ids:
+  - caruaru
+  - agrestina
+  - alagoinha
+  - altinho
+  - barra_de_guabiraba
+  - belo_jardim
+  - bezerros
+  - bonito
+  - brejo_da_madre_de_deus
+  - cachoeirinha
+  - camocim_de_sao_felix
+  - cupira
+  - gravata
+  - ibirajuba
+  - jatauba
+  - lagoa_dos_gatos
+  - panelas
+  - pesqueira
+  - pocao
+  - pombos
+  - riacho_das_almas
+  - saire
+  - sanharo
+  - sao_bento_do_una
+  - sao_caetano
+  - sao_joaquim_do_monte
+  - tacaimbo
+  zonas:
+  - z_agreste_central
+- rotulo: Agreste Meridional
+  ids:
+  - garanhuns
+  - aguas_belas
+  - angelim
+  - bom_conselho
+  - brejao
+  - buique
+  - caetes
+  - calcado
+  - canhotinho
+  - capoeiras
+  - correntes
+  - iati
+  - itaiba
+  - jucati
+  - jupi
+  - jurema
+  - lagoa_do_ouro
+  - lajedo
+  - palmeirina
+  - paranatama
+  - pedra
+  - saloa
+  - sao_joao
+  - terezinha
+  - tupanatinga
+  - venturosa
+  zonas:
+  - z_agreste_meridional
+- rotulo: Sertão do Moxotó
+  ids:
+  - arcoverde
+  - betania
+  - custodia
+  - ibimirim
+  - inaja
+  - manari
+  - sertania
+  zonas:
+  - z_sertao_do_moxoto
+- rotulo: Sertão do Pajeú
+  ids:
+  - serra_talhada
+  - afogados_da_ingazeira
+  - brejinho
+  - calumbi
+  - carnaiba
+  - flores
+  - iguaracy
+  - ingazeira
+  - itapetim
+  - quixaba
+  - santa_cruz_da_baixa_verde
+  - santa_terezinha
+  - sao_jose_do_egito
+  - solidao
+  - tabira
+  - triunfo
+  - tuparetama
+  zonas:
+  - z_sertao_do_pajeu
+- rotulo: Sertão de Itaparica
+  ids:
+  - floresta
+  - belem_do_sao_francisco
+  - carnaubeira_da_penha
+  - itacuruba
+  - jatoba
+  - petrolandia
+  - tacaratu
+  zonas:
+  - z_sertao_de_itaparica
+- rotulo: Sertão Central
+  ids:
+  - salgueiro
+  - cedro
+  - mirandiba
+  - parnamirim
+  - sao_jose_do_belmonte
+  - serrita
+  - terra_nova
+  - verdejante
+  zonas:
+  - z_sertao_central
+- rotulo: Sertão do Araripe
+  ids:
+  - araripina
+  - bodoco
+  - exu
+  - granito
+  - ipubi
+  - moreilandia
+  - ouricuri
+  - santa_cruz
+  - santa_filomena
+  - trindade
+  zonas:
+  - z_sertao_do_araripe
+- rotulo: São Francisco
+  ids:
+  - petrolina
+  - afranio
+  - cabrobo
+  - dormentes
+  - oroco
+  - santa_maria_da_boa_vista
+  - lagoa_grande
+  zonas:
+  - z_sao_francisco
+- rotulo: Fernando de Noronha
+  ids:
+  - fernando_de_noronha
+  zonas:
+  - z_fernando_de_noronha
+falado:
+  Fernando de Noronha: Noronha
+  Jaboatão dos Guararapes: Jaboatão
+  Cabo de Santo Agostinho: Cabo de Santo Agostinho
+preposicoes:
+  na:
+  - Ilha de Itamaracá
+  - Mata Norte
+  - Mata Sul
+  - Região Metropolitana
+  - Zona da Mata
+  'no':
+  - Recife
+  - Cabo de Santo Agostinho
+  - Agreste
+  - Sertão
+  - Sertão do Pajeú
+  - Sertão do Moxotó
+  - Sertão do Araripe
+  - Sertão Central
+  - Sertão de Itaparica
+  - São Francisco
+  - Grande Recife
+  - Vale do São Francisco
+  nas: []
+  nos: []
+destaques_semana: []
+rotacao_territorial: true
+territorios:
+- nome: Metropolitana
+  ids:
+  - abreu_e_lima
+  - aracoiaba
+  - cabo_de_santo_agostinho
+  - camaragibe
+  - igarassu
+  - ipojuca
+  - ilha_de_itamaraca
+  - itapissuma
+  - jaboatao_dos_guararapes
+  - moreno
+  - olinda
+  - paulista
+  - recife
+  - sao_lourenco_da_mata
+- nome: Mata Norte
+  ids:
+  - alianca
+  - buenos_aires
+  - camutanga
+  - carpina
+  - cha_de_alegria
+  - condado
+  - ferreiros
+  - gloria_do_goita
+  - goiana
+  - itaquitinga
+  - itambe
+  - lagoa_do_carro
+  - lagoa_de_itaenga
+  - macaparana
+  - nazare_da_mata
+  - paudalho
+  - timbauba
+  - tracunhaem
+  - vicencia
+- nome: Mata Sul
+  ids:
+  - agua_preta
+  - amaraji
+  - barreiros
+  - belem_de_maria
+  - catende
+  - cha_grande
+  - cortes
+  - escada
+  - gameleira
+  - jaqueira
+  - joaquim_nabuco
+  - maraial
+  - palmares
+  - primavera
+  - quipapa
+  - ribeirao
+  - rio_formoso
+  - sao_benedito_do_sul
+  - sao_jose_da_coroa_grande
+  - sirinhaem
+  - tamandare
+  - vitoria_de_santo_antao
+  - xexeu
+- nome: Agreste Setentrional
+  ids:
+  - bom_jardim
+  - casinhas
+  - cumaru
+  - feira_nova
+  - frei_miguelinho
+  - joao_alfredo
+  - limoeiro
+  - machados
+  - orobo
+  - passira
+  - salgadinho
+  - sao_vicente_ferrer
+  - santa_cruz_do_capibaribe
+  - santa_maria_do_cambuca
+  - surubim
+  - taquaritinga_do_norte
+  - toritama
+  - vertente_do_lerio
+  - vertentes
+- nome: Agreste Central
+  ids:
+  - agrestina
+  - alagoinha
+  - altinho
+  - barra_de_guabiraba
+  - belo_jardim
+  - bezerros
+  - bonito
+  - brejo_da_madre_de_deus
+  - cachoeirinha
+  - camocim_de_sao_felix
+  - caruaru
+  - cupira
+  - gravata
+  - ibirajuba
+  - jatauba
+  - lagoa_dos_gatos
+  - panelas
+  - pesqueira
+  - pocao
+  - pombos
+  - riacho_das_almas
+  - saire
+  - sanharo
+  - sao_bento_do_una
+  - sao_caetano
+  - sao_joaquim_do_monte
+  - tacaimbo
+- nome: Agreste Meridional
+  ids:
+  - aguas_belas
+  - angelim
+  - bom_conselho
+  - brejao
+  - buique
+  - caetes
+  - calcado
+  - canhotinho
+  - capoeiras
+  - correntes
+  - garanhuns
+  - iati
+  - itaiba
+  - jucati
+  - jupi
+  - jurema
+  - lagoa_do_ouro
+  - lajedo
+  - palmeirina
+  - paranatama
+  - pedra
+  - saloa
+  - sao_joao
+  - terezinha
+  - tupanatinga
+  - venturosa
+- nome: Sertão do Moxotó
+  ids:
+  - arcoverde
+  - betania
+  - custodia
+  - ibimirim
+  - inaja
+  - manari
+  - sertania
+- nome: Sertão do Pajeú
+  ids:
+  - afogados_da_ingazeira
+  - brejinho
+  - calumbi
+  - carnaiba
+  - flores
+  - iguaracy
+  - ingazeira
+  - itapetim
+  - quixaba
+  - santa_cruz_da_baixa_verde
+  - santa_terezinha
+  - sao_jose_do_egito
+  - serra_talhada
+  - solidao
+  - tabira
+  - triunfo
+  - tuparetama
+- nome: Sertão de Itaparica
+  ids:
+  - belem_do_sao_francisco
+  - carnaubeira_da_penha
+  - floresta
+  - itacuruba
+  - jatoba
+  - petrolandia
+  - tacaratu
+- nome: Sertão Central
+  ids:
+  - cedro
+  - mirandiba
+  - parnamirim
+  - salgueiro
+  - sao_jose_do_belmonte
+  - serrita
+  - terra_nova
+  - verdejante
+- nome: Sertão do Araripe
+  ids:
+  - araripina
+  - bodoco
+  - exu
+  - granito
+  - ipubi
+  - moreilandia
+  - ouricuri
+  - santa_cruz
+  - santa_filomena
+  - trindade
+- nome: Sertão do São Francisco
+  ids:
+  - afranio
+  - cabrobo
+  - dormentes
+  - oroco
+  - petrolina
+  - santa_maria_da_boa_vista
+  - lagoa_grande
+- nome: Fernando de Noronha
+  ids:
+  - fernando_de_noronha
+regioes_editoriais:
+- nome: Metropolitana
+  territorios:
+  - Metropolitana
+- nome: Mata Norte
+  territorios:
+  - Mata Norte
+- nome: Mata Sul
+  territorios:
+  - Mata Sul
+- nome: Agreste Setentrional
+  territorios:
+  - Agreste Setentrional
+- nome: Agreste Central
+  territorios:
+  - Agreste Central
+- nome: Agreste Meridional
+  territorios:
+  - Agreste Meridional
+- nome: Sertão do Moxotó
+  territorios:
+  - Sertão do Moxotó
+- nome: Sertão do Pajeú
+  territorios:
+  - Sertão do Pajeú
+- nome: Sertão de Itaparica
+  territorios:
+  - Sertão de Itaparica
+- nome: Sertão Central
+  territorios:
+  - Sertão Central
+- nome: Sertão do Araripe
+  territorios:
+  - Sertão do Araripe
+- nome: Sertão do São Francisco
+  territorios:
+  - Sertão do São Francisco
+- nome: Fernando de Noronha
+  territorios:
+  - Fernando de Noronha
+quadro_por_turno:
+  manha:
+  - Recife
+  - Região Metropolitana
+  - Mata Norte
+  - Mata Sul
+  - Agreste Setentrional
+  - Agreste Central
+  - Agreste Meridional
+  noite:
+  - Sertão do Moxotó
+  - Sertão do Pajeú
+  - Sertão de Itaparica
+  - Sertão Central
+  - Sertão do Araripe
+  - São Francisco
+  - Fernando de Noronha
+rodizio_persistente: true
+destaques:
+  olinda: 5
+  jaboatao_dos_guararapes: 5
+  paulista: 6
+  cabo_de_santo_agostinho: 6
+  ipojuca: 6
+  goiana: 3
+  palmares: 3
+  caruaru: 3
+  gravata: 4
+  garanhuns: 3
+  arcoverde: 3
+  serra_talhada: 3
+  salgueiro: 3
+  araripina: 3
+  petrolina: 2
+  recife: 1
+  fernando_de_noronha: 1
+fuso_noronha: America/Noronha
+duracao_max_s: 55   # quadro de 7 regiões + convite final; QA aceita até 60 s

@@ -1,0 +1,3999 @@
+# Pontos do canal: sedes municipais (IBGE). sample_tier 1 = ancora; 2 = rodizio.
+# Enriquecido por scripts/pe/gerar_territorio.py.
+meta:
+  version: 1
+  region: estado_pe
+  timezone: America/Recife
+  updated_at: null
+  source_note: Sedes municipais do cadastro do IBGE (184 municipios + Distrito Estadual de Fernando de Noronha). RDs pela
+    LC estadual 388/2018 (alteracoes 2018 e 2020). Previsao por ponto; nunca afirmar diferenca dentro do municipio.
+municipalities:
+  recife:
+    name: Recife
+    uf: PE
+  abreu_e_lima:
+    name: Abreu e Lima
+    uf: PE
+  aracoiaba:
+    name: Araçoiaba
+    uf: PE
+  cabo_de_santo_agostinho:
+    name: Cabo de Santo Agostinho
+    uf: PE
+  camaragibe:
+    name: Camaragibe
+    uf: PE
+  igarassu:
+    name: Igarassu
+    uf: PE
+  ipojuca:
+    name: Ipojuca
+    uf: PE
+  ilha_de_itamaraca:
+    name: Ilha de Itamaracá
+    uf: PE
+  itapissuma:
+    name: Itapissuma
+    uf: PE
+  jaboatao_dos_guararapes:
+    name: Jaboatão dos Guararapes
+    uf: PE
+  moreno:
+    name: Moreno
+    uf: PE
+  olinda:
+    name: Olinda
+    uf: PE
+  paulista:
+    name: Paulista
+    uf: PE
+  sao_lourenco_da_mata:
+    name: São Lourenço da Mata
+    uf: PE
+  goiana:
+    name: Goiana
+    uf: PE
+  alianca:
+    name: Aliança
+    uf: PE
+  buenos_aires:
+    name: Buenos Aires
+    uf: PE
+  camutanga:
+    name: Camutanga
+    uf: PE
+  carpina:
+    name: Carpina
+    uf: PE
+  cha_de_alegria:
+    name: Chã de Alegria
+    uf: PE
+  condado:
+    name: Condado
+    uf: PE
+  ferreiros:
+    name: Ferreiros
+    uf: PE
+  gloria_do_goita:
+    name: Glória do Goitá
+    uf: PE
+  itaquitinga:
+    name: Itaquitinga
+    uf: PE
+  itambe:
+    name: Itambé
+    uf: PE
+  lagoa_do_carro:
+    name: Lagoa do Carro
+    uf: PE
+  lagoa_de_itaenga:
+    name: Lagoa de Itaenga
+    uf: PE
+  macaparana:
+    name: Macaparana
+    uf: PE
+  nazare_da_mata:
+    name: Nazaré da Mata
+    uf: PE
+  paudalho:
+    name: Paudalho
+    uf: PE
+  timbauba:
+    name: Timbaúba
+    uf: PE
+  tracunhaem:
+    name: Tracunhaém
+    uf: PE
+  vicencia:
+    name: Vicência
+    uf: PE
+  palmares:
+    name: Palmares
+    uf: PE
+  agua_preta:
+    name: Água Preta
+    uf: PE
+  amaraji:
+    name: Amaraji
+    uf: PE
+  barreiros:
+    name: Barreiros
+    uf: PE
+  belem_de_maria:
+    name: Belém de Maria
+    uf: PE
+  catende:
+    name: Catende
+    uf: PE
+  cha_grande:
+    name: Chã Grande
+    uf: PE
+  cortes:
+    name: Cortês
+    uf: PE
+  escada:
+    name: Escada
+    uf: PE
+  gameleira:
+    name: Gameleira
+    uf: PE
+  jaqueira:
+    name: Jaqueira
+    uf: PE
+  joaquim_nabuco:
+    name: Joaquim Nabuco
+    uf: PE
+  maraial:
+    name: Maraial
+    uf: PE
+  primavera:
+    name: Primavera
+    uf: PE
+  quipapa:
+    name: Quipapá
+    uf: PE
+  ribeirao:
+    name: Ribeirão
+    uf: PE
+  rio_formoso:
+    name: Rio Formoso
+    uf: PE
+  sao_benedito_do_sul:
+    name: São Benedito do Sul
+    uf: PE
+  sao_jose_da_coroa_grande:
+    name: São José da Coroa Grande
+    uf: PE
+  sirinhaem:
+    name: Sirinhaém
+    uf: PE
+  tamandare:
+    name: Tamandaré
+    uf: PE
+  vitoria_de_santo_antao:
+    name: Vitória de Santo Antão
+    uf: PE
+  xexeu:
+    name: Xexéu
+    uf: PE
+  santa_cruz_do_capibaribe:
+    name: Santa Cruz do Capibaribe
+    uf: PE
+  bom_jardim:
+    name: Bom Jardim
+    uf: PE
+  casinhas:
+    name: Casinhas
+    uf: PE
+  cumaru:
+    name: Cumaru
+    uf: PE
+  feira_nova:
+    name: Feira Nova
+    uf: PE
+  frei_miguelinho:
+    name: Frei Miguelinho
+    uf: PE
+  joao_alfredo:
+    name: João Alfredo
+    uf: PE
+  limoeiro:
+    name: Limoeiro
+    uf: PE
+  machados:
+    name: Machados
+    uf: PE
+  orobo:
+    name: Orobó
+    uf: PE
+  passira:
+    name: Passira
+    uf: PE
+  salgadinho:
+    name: Salgadinho
+    uf: PE
+  sao_vicente_ferrer:
+    name: São Vicente Ferrer
+    uf: PE
+  santa_maria_do_cambuca:
+    name: Santa Maria do Cambucá
+    uf: PE
+  surubim:
+    name: Surubim
+    uf: PE
+  taquaritinga_do_norte:
+    name: Taquaritinga do Norte
+    uf: PE
+  toritama:
+    name: Toritama
+    uf: PE
+  vertente_do_lerio:
+    name: Vertente do Lério
+    uf: PE
+  vertentes:
+    name: Vertentes
+    uf: PE
+  caruaru:
+    name: Caruaru
+    uf: PE
+  agrestina:
+    name: Agrestina
+    uf: PE
+  alagoinha:
+    name: Alagoinha
+    uf: PE
+  altinho:
+    name: Altinho
+    uf: PE
+  barra_de_guabiraba:
+    name: Barra de Guabiraba
+    uf: PE
+  belo_jardim:
+    name: Belo Jardim
+    uf: PE
+  bezerros:
+    name: Bezerros
+    uf: PE
+  bonito:
+    name: Bonito
+    uf: PE
+  brejo_da_madre_de_deus:
+    name: Brejo da Madre de Deus
+    uf: PE
+  cachoeirinha:
+    name: Cachoeirinha
+    uf: PE
+  camocim_de_sao_felix:
+    name: Camocim de São Félix
+    uf: PE
+  cupira:
+    name: Cupira
+    uf: PE
+  gravata:
+    name: Gravatá
+    uf: PE
+  ibirajuba:
+    name: Ibirajuba
+    uf: PE
+  jatauba:
+    name: Jataúba
+    uf: PE
+  lagoa_dos_gatos:
+    name: Lagoa dos Gatos
+    uf: PE
+  panelas:
+    name: Panelas
+    uf: PE
+  pesqueira:
+    name: Pesqueira
+    uf: PE
+  pocao:
+    name: Poção
+    uf: PE
+  pombos:
+    name: Pombos
+    uf: PE
+  riacho_das_almas:
+    name: Riacho das Almas
+    uf: PE
+  saire:
+    name: Sairé
+    uf: PE
+  sanharo:
+    name: Sanharó
+    uf: PE
+  sao_bento_do_una:
+    name: São Bento do Una
+    uf: PE
+  sao_caetano:
+    name: São Caetano
+    uf: PE
+  sao_joaquim_do_monte:
+    name: São Joaquim do Monte
+    uf: PE
+  tacaimbo:
+    name: Tacaimbó
+    uf: PE
+  garanhuns:
+    name: Garanhuns
+    uf: PE
+  aguas_belas:
+    name: Águas Belas
+    uf: PE
+  angelim:
+    name: Angelim
+    uf: PE
+  bom_conselho:
+    name: Bom Conselho
+    uf: PE
+  brejao:
+    name: Brejão
+    uf: PE
+  buique:
+    name: Buíque
+    uf: PE
+  caetes:
+    name: Caetés
+    uf: PE
+  calcado:
+    name: Calçado
+    uf: PE
+  canhotinho:
+    name: Canhotinho
+    uf: PE
+  capoeiras:
+    name: Capoeiras
+    uf: PE
+  correntes:
+    name: Correntes
+    uf: PE
+  iati:
+    name: Iati
+    uf: PE
+  itaiba:
+    name: Itaíba
+    uf: PE
+  jucati:
+    name: Jucati
+    uf: PE
+  jupi:
+    name: Jupi
+    uf: PE
+  jurema:
+    name: Jurema
+    uf: PE
+  lagoa_do_ouro:
+    name: Lagoa do Ouro
+    uf: PE
+  lajedo:
+    name: Lajedo
+    uf: PE
+  palmeirina:
+    name: Palmeirina
+    uf: PE
+  paranatama:
+    name: Paranatama
+    uf: PE
+  pedra:
+    name: Pedra
+    uf: PE
+  saloa:
+    name: Saloá
+    uf: PE
+  sao_joao:
+    name: São João
+    uf: PE
+  terezinha:
+    name: Terezinha
+    uf: PE
+  tupanatinga:
+    name: Tupanatinga
+    uf: PE
+  venturosa:
+    name: Venturosa
+    uf: PE
+  arcoverde:
+    name: Arcoverde
+    uf: PE
+  betania:
+    name: Betânia
+    uf: PE
+  custodia:
+    name: Custódia
+    uf: PE
+  ibimirim:
+    name: Ibimirim
+    uf: PE
+  inaja:
+    name: Inajá
+    uf: PE
+  manari:
+    name: Manari
+    uf: PE
+  sertania:
+    name: Sertânia
+    uf: PE
+  serra_talhada:
+    name: Serra Talhada
+    uf: PE
+  afogados_da_ingazeira:
+    name: Afogados da Ingazeira
+    uf: PE
+  brejinho:
+    name: Brejinho
+    uf: PE
+  calumbi:
+    name: Calumbi
+    uf: PE
+  carnaiba:
+    name: Carnaíba
+    uf: PE
+  flores:
+    name: Flores
+    uf: PE
+  iguaracy:
+    name: Iguaracy
+    uf: PE
+  ingazeira:
+    name: Ingazeira
+    uf: PE
+  itapetim:
+    name: Itapetim
+    uf: PE
+  quixaba:
+    name: Quixaba
+    uf: PE
+  santa_cruz_da_baixa_verde:
+    name: Santa Cruz da Baixa Verde
+    uf: PE
+  santa_terezinha:
+    name: Santa Terezinha
+    uf: PE
+  sao_jose_do_egito:
+    name: São José do Egito
+    uf: PE
+  solidao:
+    name: Solidão
+    uf: PE
+  tabira:
+    name: Tabira
+    uf: PE
+  triunfo:
+    name: Triunfo
+    uf: PE
+  tuparetama:
+    name: Tuparetama
+    uf: PE
+  floresta:
+    name: Floresta
+    uf: PE
+  belem_do_sao_francisco:
+    name: Belém do São Francisco
+    uf: PE
+  carnaubeira_da_penha:
+    name: Carnaubeira da Penha
+    uf: PE
+  itacuruba:
+    name: Itacuruba
+    uf: PE
+  jatoba:
+    name: Jatobá
+    uf: PE
+  petrolandia:
+    name: Petrolândia
+    uf: PE
+  tacaratu:
+    name: Tacaratu
+    uf: PE
+  salgueiro:
+    name: Salgueiro
+    uf: PE
+  cedro:
+    name: Cedro
+    uf: PE
+  mirandiba:
+    name: Mirandiba
+    uf: PE
+  parnamirim:
+    name: Parnamirim
+    uf: PE
+  sao_jose_do_belmonte:
+    name: São José do Belmonte
+    uf: PE
+  serrita:
+    name: Serrita
+    uf: PE
+  terra_nova:
+    name: Terra Nova
+    uf: PE
+  verdejante:
+    name: Verdejante
+    uf: PE
+  araripina:
+    name: Araripina
+    uf: PE
+  bodoco:
+    name: Bodocó
+    uf: PE
+  exu:
+    name: Exu
+    uf: PE
+  granito:
+    name: Granito
+    uf: PE
+  ipubi:
+    name: Ipubi
+    uf: PE
+  moreilandia:
+    name: Moreilândia
+    uf: PE
+  ouricuri:
+    name: Ouricuri
+    uf: PE
+  santa_cruz:
+    name: Santa Cruz
+    uf: PE
+  santa_filomena:
+    name: Santa Filomena
+    uf: PE
+  trindade:
+    name: Trindade
+    uf: PE
+  petrolina:
+    name: Petrolina
+    uf: PE
+  afranio:
+    name: Afrânio
+    uf: PE
+  cabrobo:
+    name: Cabrobó
+    uf: PE
+  dormentes:
+    name: Dormentes
+    uf: PE
+  oroco:
+    name: Orocó
+    uf: PE
+  santa_maria_da_boa_vista:
+    name: Santa Maria da Boa Vista
+    uf: PE
+  lagoa_grande:
+    name: Lagoa Grande
+    uf: PE
+  fernando_de_noronha:
+    name: Fernando de Noronha
+    uf: PE
+zones:
+  z_grande_recife:
+    name: Grande Recife
+    municipality: null
+    coastal: true
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_mata_norte:
+    name: Mata Norte
+    municipality: null
+    coastal: true
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_mata_sul:
+    name: Mata Sul
+    municipality: null
+    coastal: true
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_agreste_setentrional:
+    name: Agreste Setentrional
+    municipality: null
+    coastal: false
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_agreste_central:
+    name: Agreste Central
+    municipality: null
+    coastal: false
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_agreste_meridional:
+    name: Agreste Meridional
+    municipality: null
+    coastal: false
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_sertao_do_moxoto:
+    name: Sertão do Moxotó
+    municipality: null
+    coastal: false
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_sertao_do_pajeu:
+    name: Sertão do Pajeú
+    municipality: null
+    coastal: false
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_sertao_de_itaparica:
+    name: Sertão de Itaparica
+    municipality: null
+    coastal: false
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_sertao_central:
+    name: Sertão Central
+    municipality: null
+    coastal: false
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_sertao_do_araripe:
+    name: Sertão do Araripe
+    municipality: null
+    coastal: false
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_sao_francisco:
+    name: São Francisco
+    municipality: null
+    coastal: false
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+  z_fernando_de_noronha:
+    name: Fernando de Noronha
+    municipality: null
+    coastal: true
+    decisions:
+    - calor
+    - chuva
+    - deslocamento
+locations:
+- id: recife
+  name: Recife
+  zone: z_grande_recife
+  municipality: recife
+  type: city
+  latitude: -8.0467
+  longitude: -34.8771
+  aliases:
+  - recife
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2611606
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: abreu_e_lima
+  name: Abreu e Lima
+  zone: z_grande_recife
+  municipality: abreu_e_lima
+  type: city
+  latitude: -7.9007
+  longitude: -34.8984
+  aliases:
+  - abreu e lima
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2600054
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: interior
+  macro: litoral
+- id: aracoiaba
+  name: Araçoiaba
+  zone: z_grande_recife
+  municipality: aracoiaba
+  type: city
+  latitude: -7.7839
+  longitude: -35.0809
+  aliases:
+  - aracoiaba
+  - araçoiaba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2601052
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: interior
+  macro: litoral
+- id: cabo_de_santo_agostinho
+  name: Cabo de Santo Agostinho
+  zone: z_grande_recife
+  municipality: cabo_de_santo_agostinho
+  type: city
+  latitude: -8.2822
+  longitude: -35.0253
+  aliases:
+  - cabo
+  - cabo de santo agostinho
+  - cabo santo agostinho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2602902
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: camaragibe
+  name: Camaragibe
+  zone: z_grande_recife
+  municipality: camaragibe
+  type: city
+  latitude: -8.0235
+  longitude: -34.9782
+  aliases:
+  - camaragibe
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603454
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: interior
+  macro: litoral
+- id: igarassu
+  name: Igarassu
+  zone: z_grande_recife
+  municipality: igarassu
+  type: city
+  latitude: -7.8288
+  longitude: -34.9013
+  aliases:
+  - igarassu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2606804
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: ipojuca
+  name: Ipojuca
+  zone: z_grande_recife
+  municipality: ipojuca
+  type: city
+  latitude: -8.393
+  longitude: -35.0609
+  aliases:
+  - ipojuca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607208
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: ilha_de_itamaraca
+  name: Ilha de Itamaracá
+  zone: z_grande_recife
+  municipality: ilha_de_itamaraca
+  type: city
+  latitude: -7.7477
+  longitude: -34.8303
+  aliases:
+  - ilha de itamaraca
+  - ilha de itamaracá
+  - itamaraca
+  - itamaracá
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607604
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: itapissuma
+  name: Itapissuma
+  zone: z_grande_recife
+  municipality: itapissuma
+  type: city
+  latitude: -7.768
+  longitude: -34.8971
+  aliases:
+  - itapissuma
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607752
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: estuarino
+  macro: litoral
+- id: jaboatao_dos_guararapes
+  name: Jaboatão dos Guararapes
+  zone: z_grande_recife
+  municipality: jaboatao_dos_guararapes
+  type: city
+  latitude: -8.113
+  longitude: -35.015
+  aliases:
+  - jaboatao
+  - jaboatao dos guararapes
+  - jaboatao guararapes
+  - jaboatão
+  - jaboatão dos guararapes
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607901
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: moreno
+  name: Moreno
+  zone: z_grande_recife
+  municipality: moreno
+  type: city
+  latitude: -8.1087
+  longitude: -35.0835
+  aliases:
+  - moreno
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2609402
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: interior
+  macro: litoral
+- id: olinda
+  name: Olinda
+  zone: z_grande_recife
+  municipality: olinda
+  type: city
+  latitude: -8.0102
+  longitude: -34.8545
+  aliases:
+  - olinda
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2609600
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: paulista
+  name: Paulista
+  zone: z_grande_recife
+  municipality: paulista
+  type: city
+  latitude: -7.934
+  longitude: -34.8684
+  aliases:
+  - paulista
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2610707
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: litoral
+- id: sao_lourenco_da_mata
+  name: São Lourenço da Mata
+  zone: z_grande_recife
+  municipality: sao_lourenco_da_mata
+  type: city
+  latitude: -8.0068
+  longitude: -35.0124
+  aliases:
+  - sao lourenco
+  - sao lourenco da mata
+  - são lourenço
+  - são lourenço da mata
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2613701
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Recife
+  litoral: interior
+  macro: litoral
+- id: goiana
+  name: Goiana
+  zone: z_mata_norte
+  municipality: goiana
+  type: city
+  latitude: -7.5606
+  longitude: -34.9959
+  aliases:
+  - goiana
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2606200
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: mata
+- id: alianca
+  name: Aliança
+  zone: z_mata_norte
+  municipality: alianca
+  type: city
+  latitude: -7.604
+  longitude: -35.2227
+  aliases:
+  - alianca
+  - aliança
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2600708
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: buenos_aires
+  name: Buenos Aires
+  zone: z_mata_norte
+  municipality: buenos_aires
+  type: city
+  latitude: -7.7245
+  longitude: -35.3182
+  aliases:
+  - buenos aires
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2602704
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: camutanga
+  name: Camutanga
+  zone: z_mata_norte
+  municipality: camutanga
+  type: city
+  latitude: -7.4055
+  longitude: -35.2664
+  aliases:
+  - camutanga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603603
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: carpina
+  name: Carpina
+  zone: z_mata_norte
+  municipality: carpina
+  type: city
+  latitude: -7.8457
+  longitude: -35.2514
+  aliases:
+  - carpina
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2604007
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: cha_de_alegria
+  name: Chã de Alegria
+  zone: z_mata_norte
+  municipality: cha_de_alegria
+  type: city
+  latitude: -8.0068
+  longitude: -35.204
+  aliases:
+  - cha de alegria
+  - chã de alegria
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2604403
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: condado
+  name: Condado
+  zone: z_mata_norte
+  municipality: condado
+  type: city
+  latitude: -7.5879
+  longitude: -35.0999
+  aliases:
+  - condado
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2604601
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: ferreiros
+  name: Ferreiros
+  zone: z_mata_norte
+  municipality: ferreiros
+  type: city
+  latitude: -7.4467
+  longitude: -35.2373
+  aliases:
+  - ferreiros
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2605509
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: gloria_do_goita
+  name: Glória do Goitá
+  zone: z_mata_norte
+  municipality: gloria_do_goita
+  type: city
+  latitude: -8.0057
+  longitude: -35.2904
+  aliases:
+  - gloria de goita
+  - gloria do goita
+  - glória de goitá
+  - glória do goitá
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2606101
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: itaquitinga
+  name: Itaquitinga
+  zone: z_mata_norte
+  municipality: itaquitinga
+  type: city
+  latitude: -7.6637
+  longitude: -35.1002
+  aliases:
+  - itaquitinga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607802
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: itambe
+  name: Itambé
+  zone: z_mata_norte
+  municipality: itambe
+  type: city
+  latitude: -7.414
+  longitude: -35.0963
+  aliases:
+  - itambe
+  - itambé
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607653
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: lagoa_do_carro
+  name: Lagoa do Carro
+  zone: z_mata_norte
+  municipality: lagoa_do_carro
+  type: city
+  latitude: -7.8438
+  longitude: -35.3108
+  aliases:
+  - lagoa do carro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608453
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: lagoa_de_itaenga
+  name: Lagoa de Itaenga
+  zone: z_mata_norte
+  municipality: lagoa_de_itaenga
+  type: city
+  latitude: -7.93
+  longitude: -35.2874
+  aliases:
+  - lagoa de itaenga
+  - lagoa do itaenga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608503
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: macaparana
+  name: Macaparana
+  zone: z_mata_norte
+  municipality: macaparana
+  type: city
+  latitude: -7.5556
+  longitude: -35.4425
+  aliases:
+  - macaparana
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2609006
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: nazare_da_mata
+  name: Nazaré da Mata
+  zone: z_mata_norte
+  municipality: nazare_da_mata
+  type: city
+  latitude: -7.7415
+  longitude: -35.2193
+  aliases:
+  - nazare
+  - nazare da mata
+  - nazaré da mata
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2609501
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: paudalho
+  name: Paudalho
+  zone: z_mata_norte
+  municipality: paudalho
+  type: city
+  latitude: -7.9029
+  longitude: -35.1716
+  aliases:
+  - paudalho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2610608
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: timbauba
+  name: Timbaúba
+  zone: z_mata_norte
+  municipality: timbauba
+  type: city
+  latitude: -7.5048
+  longitude: -35.3119
+  aliases:
+  - timbauba
+  - timbaúba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2615300
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: tracunhaem
+  name: Tracunhaém
+  zone: z_mata_norte
+  municipality: tracunhaem
+  type: city
+  latitude: -7.8023
+  longitude: -35.2314
+  aliases:
+  - tracunhaem
+  - tracunhaém
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2615508
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: vicencia
+  name: Vicência
+  zone: z_mata_norte
+  municipality: vicencia
+  type: city
+  latitude: -7.6566
+  longitude: -35.3139
+  aliases:
+  - vicencia
+  - vicência
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2616308
+  rd: RD11
+  regiao_desenvolvimento: Mata Norte
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: palmares
+  name: Palmares
+  zone: z_mata_sul
+  municipality: palmares
+  type: city
+  latitude: -8.6842
+  longitude: -35.589
+  aliases:
+  - palmares
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2610004
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: agua_preta
+  name: Água Preta
+  zone: z_mata_sul
+  municipality: agua_preta
+  type: city
+  latitude: -8.7061
+  longitude: -35.5263
+  aliases:
+  - água preta
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2600401
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: amaraji
+  name: Amaraji
+  zone: z_mata_sul
+  municipality: amaraji
+  type: city
+  latitude: -8.3769
+  longitude: -35.4501
+  aliases:
+  - amaraji
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2600906
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: barreiros
+  name: Barreiros
+  zone: z_mata_sul
+  municipality: barreiros
+  type: city
+  latitude: -8.8161
+  longitude: -35.1832
+  aliases:
+  - barreiros
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2601409
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: mata
+- id: belem_de_maria
+  name: Belém de Maria
+  zone: z_mata_sul
+  municipality: belem_de_maria
+  type: city
+  latitude: -8.625
+  longitude: -35.8335
+  aliases:
+  - belem de maria
+  - belém de maria
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2601508
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: catende
+  name: Catende
+  zone: z_mata_sul
+  municipality: catende
+  type: city
+  latitude: -8.6751
+  longitude: -35.7024
+  aliases:
+  - catende
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2604205
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: cha_grande
+  name: Chã Grande
+  zone: z_mata_sul
+  municipality: cha_grande
+  type: city
+  latitude: -8.2383
+  longitude: -35.4571
+  aliases:
+  - cha grande
+  - chã grande
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2604502
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: cortes
+  name: Cortês
+  zone: z_mata_sul
+  municipality: cortes
+  type: city
+  latitude: -8.4744
+  longitude: -35.5468
+  aliases:
+  - cortes
+  - cortês
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2604809
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: escada
+  name: Escada
+  zone: z_mata_sul
+  municipality: escada
+  type: city
+  latitude: -8.3567
+  longitude: -35.2241
+  aliases:
+  - escada
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2605202
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: gameleira
+  name: Gameleira
+  zone: z_mata_sul
+  municipality: gameleira
+  type: city
+  latitude: -8.5798
+  longitude: -35.3846
+  aliases:
+  - gameleira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2605905
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: jaqueira
+  name: Jaqueira
+  zone: z_mata_sul
+  municipality: jaqueira
+  type: city
+  latitude: -8.7262
+  longitude: -35.7942
+  aliases:
+  - jaqueira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607950
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: joaquim_nabuco
+  name: Joaquim Nabuco
+  zone: z_mata_sul
+  municipality: joaquim_nabuco
+  type: city
+  latitude: -8.6228
+  longitude: -35.5288
+  aliases:
+  - joaquim nabuco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608206
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: maraial
+  name: Maraial
+  zone: z_mata_sul
+  municipality: maraial
+  type: city
+  latitude: -8.7906
+  longitude: -35.8266
+  aliases:
+  - maraial
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2609204
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: primavera
+  name: Primavera
+  zone: z_mata_sul
+  municipality: primavera
+  type: city
+  latitude: -8.33
+  longitude: -35.3544
+  aliases:
+  - primavera
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2611408
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: quipapa
+  name: Quipapá
+  zone: z_mata_sul
+  municipality: quipapa
+  type: city
+  latitude: -8.8117
+  longitude: -36.0137
+  aliases:
+  - quipapa
+  - quipapá
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2611507
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: ribeirao
+  name: Ribeirão
+  zone: z_mata_sul
+  municipality: ribeirao
+  type: city
+  latitude: -8.5096
+  longitude: -35.3698
+  aliases:
+  - ribeirao
+  - ribeirão
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2611804
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: rio_formoso
+  name: Rio Formoso
+  zone: z_mata_sul
+  municipality: rio_formoso
+  type: city
+  latitude: -8.6592
+  longitude: -35.1532
+  aliases:
+  - rio formoso
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2611903
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: estuarino
+  macro: mata
+- id: sao_benedito_do_sul
+  name: São Benedito do Sul
+  zone: z_mata_sul
+  municipality: sao_benedito_do_sul
+  type: city
+  latitude: -8.8166
+  longitude: -35.9453
+  aliases:
+  - sao benedito do sul
+  - são benedito do sul
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612901
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: sao_jose_da_coroa_grande
+  name: São José da Coroa Grande
+  zone: z_mata_sul
+  municipality: sao_jose_da_coroa_grande
+  type: city
+  latitude: -8.8894
+  longitude: -35.1515
+  aliases:
+  - sao jose da coroa grande
+  - são josé da coroa grande
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2613404
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: mata
+- id: sirinhaem
+  name: Sirinhaém
+  zone: z_mata_sul
+  municipality: sirinhaem
+  type: city
+  latitude: -8.5878
+  longitude: -35.1126
+  aliases:
+  - sirinhaem
+  - sirinhaém
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2614204
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: mata
+- id: tamandare
+  name: Tamandaré
+  zone: z_mata_sul
+  municipality: tamandare
+  type: city
+  latitude: -8.7567
+  longitude: -35.1033
+  aliases:
+  - tamandare
+  - tamandaré
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2614857
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: defrontante_mar
+  macro: mata
+- id: vitoria_de_santo_antao
+  name: Vitória de Santo Antão
+  zone: z_mata_sul
+  municipality: vitoria_de_santo_antao
+  type: city
+  latitude: -8.1282
+  longitude: -35.2976
+  aliases:
+  - vitoria
+  - vitoria de santo antao
+  - vitoria santo antao
+  - vitória
+  - vitória de santo antão
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2616407
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: xexeu
+  name: Xexéu
+  zone: z_mata_sul
+  municipality: xexeu
+  type: city
+  latitude: -8.8046
+  longitude: -35.6212
+  aliases:
+  - xexeu
+  - xexéu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2616506
+  rd: RD10
+  regiao_desenvolvimento: Mata Sul
+  timezone: America/Recife
+  litoral: interior
+  macro: mata
+- id: santa_cruz_do_capibaribe
+  name: Santa Cruz do Capibaribe
+  zone: z_agreste_setentrional
+  municipality: santa_cruz_do_capibaribe
+  type: city
+  latitude: -7.948
+  longitude: -36.2061
+  aliases:
+  - santa cruz capibaribe
+  - santa cruz do capibaribe
+  - scc
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2612505
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: bom_jardim
+  name: Bom Jardim
+  zone: z_agreste_setentrional
+  municipality: bom_jardim
+  type: city
+  latitude: -7.7969
+  longitude: -35.5784
+  aliases: []
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2602209
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: casinhas
+  name: Casinhas
+  zone: z_agreste_setentrional
+  municipality: casinhas
+  type: city
+  latitude: -7.7408
+  longitude: -35.7206
+  aliases:
+  - casinhas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2604155
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: cumaru
+  name: Cumaru
+  zone: z_agreste_setentrional
+  municipality: cumaru
+  type: city
+  latitude: -8.0083
+  longitude: -35.6957
+  aliases:
+  - cumaru
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2604908
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: feira_nova
+  name: Feira Nova
+  zone: z_agreste_setentrional
+  municipality: feira_nova
+  type: city
+  latitude: -7.947
+  longitude: -35.3801
+  aliases:
+  - feira nova
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2605400
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: frei_miguelinho
+  name: Frei Miguelinho
+  zone: z_agreste_setentrional
+  municipality: frei_miguelinho
+  type: city
+  latitude: -7.9392
+  longitude: -35.9113
+  aliases:
+  - frei miguelinho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2605806
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: joao_alfredo
+  name: João Alfredo
+  zone: z_agreste_setentrional
+  municipality: joao_alfredo
+  type: city
+  latitude: -7.8656
+  longitude: -35.5787
+  aliases:
+  - joao alfredo
+  - joão alfredo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608107
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: limoeiro
+  name: Limoeiro
+  zone: z_agreste_setentrional
+  municipality: limoeiro
+  type: city
+  latitude: -7.8726
+  longitude: -35.4402
+  aliases:
+  - limoeiro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608909
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: machados
+  name: Machados
+  zone: z_agreste_setentrional
+  municipality: machados
+  type: city
+  latitude: -7.6883
+  longitude: -35.5114
+  aliases:
+  - machados
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2609105
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: orobo
+  name: Orobó
+  zone: z_agreste_setentrional
+  municipality: orobo
+  type: city
+  latitude: -7.7455
+  longitude: -35.5956
+  aliases:
+  - orobo
+  - orobó
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2609709
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: passira
+  name: Passira
+  zone: z_agreste_setentrional
+  municipality: passira
+  type: city
+  latitude: -7.9971
+  longitude: -35.5813
+  aliases:
+  - passira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2610509
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: salgadinho
+  name: Salgadinho
+  zone: z_agreste_setentrional
+  municipality: salgadinho
+  type: city
+  latitude: -7.9269
+  longitude: -35.6503
+  aliases:
+  - salgadinho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612109
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sao_vicente_ferrer
+  name: São Vicente Ferrer
+  zone: z_agreste_setentrional
+  municipality: sao_vicente_ferrer
+  type: city
+  latitude: -7.5897
+  longitude: -35.4808
+  aliases:
+  - sao vicente ferrer
+  - são vicente ferrer
+  - são vicente férrer
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2613800
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: santa_maria_do_cambuca
+  name: Santa Maria do Cambucá
+  zone: z_agreste_setentrional
+  municipality: santa_maria_do_cambuca
+  type: city
+  latitude: -7.8368
+  longitude: -35.8941
+  aliases:
+  - santa maria do cambuca
+  - santa maria do cambucá
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612703
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: surubim
+  name: Surubim
+  zone: z_agreste_setentrional
+  municipality: surubim
+  type: city
+  latitude: -7.8475
+  longitude: -35.7481
+  aliases:
+  - surubim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2614501
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: taquaritinga_do_norte
+  name: Taquaritinga do Norte
+  zone: z_agreste_setentrional
+  municipality: taquaritinga_do_norte
+  type: city
+  latitude: -7.8945
+  longitude: -36.0423
+  aliases:
+  - taquaritinga do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2615003
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: toritama
+  name: Toritama
+  zone: z_agreste_setentrional
+  municipality: toritama
+  type: city
+  latitude: -8.0096
+  longitude: -36.0637
+  aliases:
+  - toritama
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2615409
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: vertente_do_lerio
+  name: Vertente do Lério
+  zone: z_agreste_setentrional
+  municipality: vertente_do_lerio
+  type: city
+  latitude: -7.7708
+  longitude: -35.8491
+  aliases:
+  - vertente do lerio
+  - vertente do lério
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2616183
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: vertentes
+  name: Vertentes
+  zone: z_agreste_setentrional
+  municipality: vertentes
+  type: city
+  latitude: -7.9016
+  longitude: -35.9681
+  aliases: []
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2616209
+  rd: RD09
+  regiao_desenvolvimento: Agreste Setentrional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: caruaru
+  name: Caruaru
+  zone: z_agreste_central
+  municipality: caruaru
+  type: city
+  latitude: -8.2845
+  longitude: -35.9699
+  aliases:
+  - caruaru
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2604106
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: agrestina
+  name: Agrestina
+  zone: z_agreste_central
+  municipality: agrestina
+  type: city
+  latitude: -8.4597
+  longitude: -35.9447
+  aliases:
+  - agrestina
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2600302
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: alagoinha
+  name: Alagoinha
+  zone: z_agreste_central
+  municipality: alagoinha
+  type: city
+  latitude: -8.4665
+  longitude: -36.7788
+  aliases:
+  - alagoinha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2600609
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: altinho
+  name: Altinho
+  zone: z_agreste_central
+  municipality: altinho
+  type: city
+  latitude: -8.4848
+  longitude: -36.0644
+  aliases:
+  - altinho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2600807
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: barra_de_guabiraba
+  name: Barra de Guabiraba
+  zone: z_agreste_central
+  municipality: barra_de_guabiraba
+  type: city
+  latitude: -8.4207
+  longitude: -35.6585
+  aliases:
+  - barra de guabiraba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2601300
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: belo_jardim
+  name: Belo Jardim
+  zone: z_agreste_central
+  municipality: belo_jardim
+  type: city
+  latitude: -8.3313
+  longitude: -36.4258
+  aliases:
+  - belo jardim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2601706
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: bezerros
+  name: Bezerros
+  zone: z_agreste_central
+  municipality: bezerros
+  type: city
+  latitude: -8.2328
+  longitude: -35.796
+  aliases:
+  - bezerros
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2601904
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: bonito
+  name: Bonito
+  zone: z_agreste_central
+  municipality: bonito
+  type: city
+  latitude: -8.4716
+  longitude: -35.7292
+  aliases: []
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2602308
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: brejo_da_madre_de_deus
+  name: Brejo da Madre de Deus
+  zone: z_agreste_central
+  municipality: brejo_da_madre_de_deus
+  type: city
+  latitude: -8.1493
+  longitude: -36.3741
+  aliases:
+  - brejo da madre de deus
+  - brejo madre de deus
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2602605
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: cachoeirinha
+  name: Cachoeirinha
+  zone: z_agreste_central
+  municipality: cachoeirinha
+  type: city
+  latitude: -8.4867
+  longitude: -36.2402
+  aliases:
+  - cachoeirinha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603108
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: camocim_de_sao_felix
+  name: Camocim de São Félix
+  zone: z_agreste_central
+  municipality: camocim_de_sao_felix
+  type: city
+  latitude: -8.3587
+  longitude: -35.7653
+  aliases:
+  - camocim de sao felix
+  - camocim de são félix
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603504
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: cupira
+  name: Cupira
+  zone: z_agreste_central
+  municipality: cupira
+  type: city
+  latitude: -8.6243
+  longitude: -35.9518
+  aliases:
+  - cupira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2605004
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: gravata
+  name: Gravatá
+  zone: z_agreste_central
+  municipality: gravata
+  type: city
+  latitude: -8.2112
+  longitude: -35.5675
+  aliases:
+  - gravata
+  - gravatá
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2606408
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: ibirajuba
+  name: Ibirajuba
+  zone: z_agreste_central
+  municipality: ibirajuba
+  type: city
+  latitude: -8.5763
+  longitude: -36.1812
+  aliases:
+  - ibirajuba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2606705
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: jatauba
+  name: Jataúba
+  zone: z_agreste_central
+  municipality: jatauba
+  type: city
+  latitude: -7.9767
+  longitude: -36.4943
+  aliases:
+  - jatauba
+  - jataúba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608008
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: lagoa_dos_gatos
+  name: Lagoa dos Gatos
+  zone: z_agreste_central
+  municipality: lagoa_dos_gatos
+  type: city
+  latitude: -8.6602
+  longitude: -35.904
+  aliases:
+  - lagoa dos gatos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608701
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: panelas
+  name: Panelas
+  zone: z_agreste_central
+  municipality: panelas
+  type: city
+  latitude: -8.6612
+  longitude: -36.0125
+  aliases:
+  - panelas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2610202
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: pesqueira
+  name: Pesqueira
+  zone: z_agreste_central
+  municipality: pesqueira
+  type: city
+  latitude: -8.358
+  longitude: -36.6978
+  aliases:
+  - pesqueira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2610905
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: pocao
+  name: Poção
+  zone: z_agreste_central
+  municipality: pocao
+  type: city
+  latitude: -8.1873
+  longitude: -36.7111
+  aliases:
+  - pocao
+  - poção
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2611200
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: pombos
+  name: Pombos
+  zone: z_agreste_central
+  municipality: pombos
+  type: city
+  latitude: -8.1398
+  longitude: -35.3967
+  aliases:
+  - pombos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2611309
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: riacho_das_almas
+  name: Riacho das Almas
+  zone: z_agreste_central
+  municipality: riacho_das_almas
+  type: city
+  latitude: -8.1374
+  longitude: -35.8648
+  aliases:
+  - riacho das almas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2611705
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: saire
+  name: Sairé
+  zone: z_agreste_central
+  municipality: saire
+  type: city
+  latitude: -8.3286
+  longitude: -35.6967
+  aliases:
+  - saire
+  - sairé
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612000
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sanharo
+  name: Sanharó
+  zone: z_agreste_central
+  municipality: sanharo
+  type: city
+  latitude: -8.361
+  longitude: -36.5696
+  aliases:
+  - sanharo
+  - sanharó
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612406
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sao_bento_do_una
+  name: São Bento do Una
+  zone: z_agreste_central
+  municipality: sao_bento_do_una
+  type: city
+  latitude: -8.5264
+  longitude: -36.4465
+  aliases:
+  - sao bento do una
+  - são bento do una
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2613008
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sao_caetano
+  name: São Caetano
+  zone: z_agreste_central
+  municipality: sao_caetano
+  type: city
+  latitude: -8.3376
+  longitude: -36.2869
+  aliases:
+  - sao caetano
+  - sao caitano
+  - são caetano
+  - são caitano
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2613107
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sao_joaquim_do_monte
+  name: São Joaquim do Monte
+  zone: z_agreste_central
+  municipality: sao_joaquim_do_monte
+  type: city
+  latitude: -8.432
+  longitude: -35.8035
+  aliases:
+  - sao joaquim do monte
+  - são joaquim do monte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2613305
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: tacaimbo
+  name: Tacaimbó
+  zone: z_agreste_central
+  municipality: tacaimbo
+  type: city
+  latitude: -8.3087
+  longitude: -36.3
+  aliases:
+  - tacaimbo
+  - tacaimbó
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2614709
+  rd: RD08
+  regiao_desenvolvimento: Agreste Central
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: garanhuns
+  name: Garanhuns
+  zone: z_agreste_meridional
+  municipality: garanhuns
+  type: city
+  latitude: -8.8824
+  longitude: -36.4966
+  aliases:
+  - garanhuns
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2606002
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: aguas_belas
+  name: Águas Belas
+  zone: z_agreste_meridional
+  municipality: aguas_belas
+  type: city
+  latitude: -9.1113
+  longitude: -37.1226
+  aliases:
+  - aguas belas
+  - águas belas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2600500
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: angelim
+  name: Angelim
+  zone: z_agreste_meridional
+  municipality: angelim
+  type: city
+  latitude: -8.8843
+  longitude: -36.2902
+  aliases:
+  - angelim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2601003
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: bom_conselho
+  name: Bom Conselho
+  zone: z_agreste_meridional
+  municipality: bom_conselho
+  type: city
+  latitude: -9.1692
+  longitude: -36.6857
+  aliases:
+  - bom conselho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2602100
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: brejao
+  name: Brejão
+  zone: z_agreste_meridional
+  municipality: brejao
+  type: city
+  latitude: -9.0291
+  longitude: -36.566
+  aliases:
+  - brejao
+  - brejão
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2602407
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: buique
+  name: Buíque
+  zone: z_agreste_meridional
+  municipality: buique
+  type: city
+  latitude: -8.6195
+  longitude: -37.1606
+  aliases:
+  - buique
+  - buíque
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2602803
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: caetes
+  name: Caetés
+  zone: z_agreste_meridional
+  municipality: caetes
+  type: city
+  latitude: -8.7803
+  longitude: -36.6268
+  aliases:
+  - caetes
+  - caetés
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603207
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: calcado
+  name: Calçado
+  zone: z_agreste_meridional
+  municipality: calcado
+  type: city
+  latitude: -8.7311
+  longitude: -36.3366
+  aliases:
+  - calcado
+  - calçado
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603306
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: canhotinho
+  name: Canhotinho
+  zone: z_agreste_meridional
+  municipality: canhotinho
+  type: city
+  latitude: -8.8765
+  longitude: -36.1979
+  aliases:
+  - canhotinho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603702
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: capoeiras
+  name: Capoeiras
+  zone: z_agreste_meridional
+  municipality: capoeiras
+  type: city
+  latitude: -8.7342
+  longitude: -36.6306
+  aliases:
+  - capoeiras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603801
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: correntes
+  name: Correntes
+  zone: z_agreste_meridional
+  municipality: correntes
+  type: city
+  latitude: -9.1212
+  longitude: -36.3244
+  aliases:
+  - correntes
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2604700
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: iati
+  name: Iati
+  zone: z_agreste_meridional
+  municipality: iati
+  type: city
+  latitude: -9.0456
+  longitude: -36.8498
+  aliases:
+  - iati
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2606507
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: itaiba
+  name: Itaíba
+  zone: z_agreste_meridional
+  municipality: itaiba
+  type: city
+  latitude: -8.9457
+  longitude: -37.4173
+  aliases:
+  - itaiba
+  - itaíba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607505
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: jucati
+  name: Jucati
+  zone: z_agreste_meridional
+  municipality: jucati
+  type: city
+  latitude: -8.702
+  longitude: -36.4871
+  aliases:
+  - jucati
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608255
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: jupi
+  name: Jupi
+  zone: z_agreste_meridional
+  municipality: jupi
+  type: city
+  latitude: -8.709
+  longitude: -36.4126
+  aliases:
+  - jupi
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608305
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: jurema
+  name: Jurema
+  zone: z_agreste_meridional
+  municipality: jurema
+  type: city
+  latitude: -8.7071
+  longitude: -36.1347
+  aliases:
+  - jurema
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608404
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: lagoa_do_ouro
+  name: Lagoa do Ouro
+  zone: z_agreste_meridional
+  municipality: lagoa_do_ouro
+  type: city
+  latitude: -9.1257
+  longitude: -36.4584
+  aliases:
+  - lagoa do ouro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608602
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: lajedo
+  name: Lajedo
+  zone: z_agreste_meridional
+  municipality: lajedo
+  type: city
+  latitude: -8.6579
+  longitude: -36.3293
+  aliases:
+  - lajedo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608800
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: palmeirina
+  name: Palmeirina
+  zone: z_agreste_meridional
+  municipality: palmeirina
+  type: city
+  latitude: -9.0109
+  longitude: -36.3242
+  aliases:
+  - palmeirina
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2610103
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: paranatama
+  name: Paranatama
+  zone: z_agreste_meridional
+  municipality: paranatama
+  type: city
+  latitude: -8.9187
+  longitude: -36.6549
+  aliases:
+  - paranatama
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2610301
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: pedra
+  name: Pedra
+  zone: z_agreste_meridional
+  municipality: pedra
+  type: city
+  latitude: -8.4964
+  longitude: -36.94
+  aliases:
+  - pedra
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2610806
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: saloa
+  name: Saloá
+  zone: z_agreste_meridional
+  municipality: saloa
+  type: city
+  latitude: -8.9723
+  longitude: -36.691
+  aliases:
+  - saloa
+  - saloá
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612307
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: sao_joao
+  name: São João
+  zone: z_agreste_meridional
+  municipality: sao_joao
+  type: city
+  latitude: -8.8758
+  longitude: -36.3653
+  aliases:
+  - são joão
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2613206
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: terezinha
+  name: Terezinha
+  zone: z_agreste_meridional
+  municipality: terezinha
+  type: city
+  latitude: -9.0562
+  longitude: -36.6272
+  aliases:
+  - terezinha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2615102
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: tupanatinga
+  name: Tupanatinga
+  zone: z_agreste_meridional
+  municipality: tupanatinga
+  type: city
+  latitude: -8.748
+  longitude: -37.3445
+  aliases:
+  - tupanatinga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2615805
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: venturosa
+  name: Venturosa
+  zone: z_agreste_meridional
+  municipality: venturosa
+  type: city
+  latitude: -8.5788
+  longitude: -36.8742
+  aliases:
+  - venturosa
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2616001
+  rd: RD07
+  regiao_desenvolvimento: Agreste Meridional
+  timezone: America/Recife
+  litoral: interior
+  macro: agreste
+- id: arcoverde
+  name: Arcoverde
+  zone: z_sertao_do_moxoto
+  municipality: arcoverde
+  type: city
+  latitude: -8.4152
+  longitude: -37.0577
+  aliases:
+  - arcoverde
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2601201
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: betania
+  name: Betânia
+  zone: z_sertao_do_moxoto
+  municipality: betania
+  type: city
+  latitude: -8.2679
+  longitude: -38.0345
+  aliases:
+  - betania
+  - betânia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2601805
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: custodia
+  name: Custódia
+  zone: z_sertao_do_moxoto
+  municipality: custodia
+  type: city
+  latitude: -8.0855
+  longitude: -37.6443
+  aliases:
+  - custodia
+  - custódia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2605103
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: ibimirim
+  name: Ibimirim
+  zone: z_sertao_do_moxoto
+  municipality: ibimirim
+  type: city
+  latitude: -8.5403
+  longitude: -37.7032
+  aliases:
+  - ibimirim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2606606
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: inaja
+  name: Inajá
+  zone: z_sertao_do_moxoto
+  municipality: inaja
+  type: city
+  latitude: -8.9021
+  longitude: -37.8351
+  aliases:
+  - inaja
+  - inajá
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607000
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: manari
+  name: Manari
+  zone: z_sertao_do_moxoto
+  municipality: manari
+  type: city
+  latitude: -8.9649
+  longitude: -37.6313
+  aliases:
+  - manari
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2609154
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: sertania
+  name: Sertânia
+  zone: z_sertao_do_moxoto
+  municipality: sertania
+  type: city
+  latitude: -8.0685
+  longitude: -37.2684
+  aliases:
+  - sertania
+  - sertânia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2614105
+  rd: RD06
+  regiao_desenvolvimento: Sertão do Moxotó
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: serra_talhada
+  name: Serra Talhada
+  zone: z_sertao_do_pajeu
+  municipality: serra_talhada
+  type: city
+  latitude: -7.9818
+  longitude: -38.289
+  aliases:
+  - serra talhada
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2613909
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: afogados_da_ingazeira
+  name: Afogados da Ingazeira
+  zone: z_sertao_do_pajeu
+  municipality: afogados_da_ingazeira
+  type: city
+  latitude: -7.7431
+  longitude: -37.631
+  aliases:
+  - afogados
+  - afogados da ingazeira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2600104
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: brejinho
+  name: Brejinho
+  zone: z_sertao_do_pajeu
+  municipality: brejinho
+  type: city
+  latitude: -7.3469
+  longitude: -37.2865
+  aliases:
+  - brejinho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2602506
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: calumbi
+  name: Calumbi
+  zone: z_sertao_do_pajeu
+  municipality: calumbi
+  type: city
+  latitude: -7.9355
+  longitude: -38.1482
+  aliases:
+  - calumbi
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603405
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: carnaiba
+  name: Carnaíba
+  zone: z_sertao_do_pajeu
+  municipality: carnaiba
+  type: city
+  latitude: -7.7934
+  longitude: -37.7946
+  aliases:
+  - carnaiba
+  - carnaíba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603900
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: flores
+  name: Flores
+  zone: z_sertao_do_pajeu
+  municipality: flores
+  type: city
+  latitude: -7.8584
+  longitude: -37.9715
+  aliases:
+  - flores
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2605608
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: iguaracy
+  name: Iguaracy
+  zone: z_sertao_do_pajeu
+  municipality: iguaracy
+  type: city
+  latitude: -7.8322
+  longitude: -37.5082
+  aliases:
+  - iguaraci
+  - iguaracy
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2606903
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: ingazeira
+  name: Ingazeira
+  zone: z_sertao_do_pajeu
+  municipality: ingazeira
+  type: city
+  latitude: -7.6691
+  longitude: -37.4576
+  aliases:
+  - ingazeira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607109
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: itapetim
+  name: Itapetim
+  zone: z_sertao_do_pajeu
+  municipality: itapetim
+  type: city
+  latitude: -7.3718
+  longitude: -37.1863
+  aliases:
+  - itapetim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607703
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: quixaba
+  name: Quixaba
+  zone: z_sertao_do_pajeu
+  municipality: quixaba
+  type: city
+  latitude: -7.7073
+  longitude: -37.8446
+  aliases:
+  - quixaba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2611533
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: santa_cruz_da_baixa_verde
+  name: Santa Cruz da Baixa Verde
+  zone: z_sertao_do_pajeu
+  municipality: santa_cruz_da_baixa_verde
+  type: city
+  latitude: -7.8134
+  longitude: -38.1476
+  aliases:
+  - santa cruz da baixa verde
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612471
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: santa_terezinha
+  name: Santa Terezinha
+  zone: z_sertao_do_pajeu
+  municipality: santa_terezinha
+  type: city
+  latitude: -7.377
+  longitude: -37.4787
+  aliases:
+  - santa terezinha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612802
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: sao_jose_do_egito
+  name: São José do Egito
+  zone: z_sertao_do_pajeu
+  municipality: sao_jose_do_egito
+  type: city
+  latitude: -7.4695
+  longitude: -37.274
+  aliases:
+  - sao jose do egito
+  - sao jose egito
+  - são josé do egito
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2613602
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: solidao
+  name: Solidão
+  zone: z_sertao_do_pajeu
+  municipality: solidao
+  type: city
+  latitude: -7.5947
+  longitude: -37.6445
+  aliases:
+  - solidao
+  - solidão
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2614402
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: tabira
+  name: Tabira
+  zone: z_sertao_do_pajeu
+  municipality: tabira
+  type: city
+  latitude: -7.5837
+  longitude: -37.5377
+  aliases:
+  - tabira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2614600
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: triunfo
+  name: Triunfo
+  zone: z_sertao_do_pajeu
+  municipality: triunfo
+  type: city
+  latitude: -7.8327
+  longitude: -38.0978
+  aliases:
+  - triunfo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2615706
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: tuparetama
+  name: Tuparetama
+  zone: z_sertao_do_pajeu
+  municipality: tuparetama
+  type: city
+  latitude: -7.6003
+  longitude: -37.3165
+  aliases:
+  - tuparetama
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2615904
+  rd: RD05
+  regiao_desenvolvimento: Sertão do Pajeú
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: floresta
+  name: Floresta
+  zone: z_sertao_de_itaparica
+  municipality: floresta
+  type: city
+  latitude: -8.6031
+  longitude: -38.5687
+  aliases:
+  - floresta
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2605707
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: belem_do_sao_francisco
+  name: Belém do São Francisco
+  zone: z_sertao_de_itaparica
+  municipality: belem_do_sao_francisco
+  type: city
+  latitude: -8.7505
+  longitude: -38.9623
+  aliases:
+  - belem de sao francisco
+  - belem do sao francisco
+  - belém de são francisco
+  - belém do são francisco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2601607
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: carnaubeira_da_penha
+  name: Carnaubeira da Penha
+  zone: z_sertao_de_itaparica
+  municipality: carnaubeira_da_penha
+  type: city
+  latitude: -8.318
+  longitude: -38.7512
+  aliases:
+  - carnaubeira da penha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603926
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: itacuruba
+  name: Itacuruba
+  zone: z_sertao_de_itaparica
+  municipality: itacuruba
+  type: city
+  latitude: -8.8223
+  longitude: -38.6975
+  aliases:
+  - itacuruba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607406
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: jatoba
+  name: Jatobá
+  zone: z_sertao_de_itaparica
+  municipality: jatoba
+  type: city
+  latitude: -9.1748
+  longitude: -38.2607
+  aliases:
+  - jatoba
+  - jatobá
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608057
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: petrolandia
+  name: Petrolândia
+  zone: z_sertao_de_itaparica
+  municipality: petrolandia
+  type: city
+  latitude: -9.0686
+  longitude: -38.3027
+  aliases:
+  - petrolandia
+  - petrolândia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2611002
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: tacaratu
+  name: Tacaratu
+  zone: z_sertao_de_itaparica
+  municipality: tacaratu
+  type: city
+  latitude: -9.098
+  longitude: -38.1504
+  aliases:
+  - tacaratu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2614808
+  rd: RD01
+  regiao_desenvolvimento: Sertão de Itaparica
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: salgueiro
+  name: Salgueiro
+  zone: z_sertao_central
+  municipality: salgueiro
+  type: city
+  latitude: -8.0737
+  longitude: -39.1247
+  aliases:
+  - salgueiro
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2612208
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: cedro
+  name: Cedro
+  zone: z_sertao_central
+  municipality: cedro
+  type: city
+  latitude: -7.7118
+  longitude: -39.2367
+  aliases:
+  - cedro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2604304
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: mirandiba
+  name: Mirandiba
+  zone: z_sertao_central
+  municipality: mirandiba
+  type: city
+  latitude: -8.1211
+  longitude: -38.7388
+  aliases:
+  - mirandiba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2609303
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: parnamirim
+  name: Parnamirim
+  zone: z_sertao_central
+  municipality: parnamirim
+  type: city
+  latitude: -8.0873
+  longitude: -39.5795
+  aliases:
+  - parnamirim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2610400
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: sao_jose_do_belmonte
+  name: São José do Belmonte
+  zone: z_sertao_central
+  municipality: sao_jose_do_belmonte
+  type: city
+  latitude: -7.8572
+  longitude: -38.7577
+  aliases:
+  - sao jose do belmonte
+  - são josé do belmonte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2613503
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: serrita
+  name: Serrita
+  zone: z_sertao_central
+  municipality: serrita
+  type: city
+  latitude: -7.9404
+  longitude: -39.2951
+  aliases:
+  - serrita
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2614006
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: terra_nova
+  name: Terra Nova
+  zone: z_sertao_central
+  municipality: terra_nova
+  type: city
+  latitude: -8.2224
+  longitude: -39.3825
+  aliases: []
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2615201
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: verdejante
+  name: Verdejante
+  zone: z_sertao_central
+  municipality: verdejante
+  type: city
+  latitude: -7.9223
+  longitude: -38.9701
+  aliases:
+  - verdejante
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2616100
+  rd: RD04
+  regiao_desenvolvimento: Sertão Central
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: araripina
+  name: Araripina
+  zone: z_sertao_do_araripe
+  municipality: araripina
+  type: city
+  latitude: -7.5707
+  longitude: -40.494
+  aliases:
+  - araripina
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2601102
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: bodoco
+  name: Bodocó
+  zone: z_sertao_do_araripe
+  municipality: bodoco
+  type: city
+  latitude: -7.7776
+  longitude: -39.9338
+  aliases:
+  - bodoco
+  - bodocó
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2602001
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: exu
+  name: Exu
+  zone: z_sertao_do_araripe
+  municipality: exu
+  type: city
+  latitude: -7.5036
+  longitude: -39.7238
+  aliases:
+  - exu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2605301
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: granito
+  name: Granito
+  zone: z_sertao_do_araripe
+  municipality: granito
+  type: city
+  latitude: -7.7071
+  longitude: -39.615
+  aliases:
+  - granito
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2606309
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: ipubi
+  name: Ipubi
+  zone: z_sertao_do_araripe
+  municipality: ipubi
+  type: city
+  latitude: -7.6451
+  longitude: -40.1476
+  aliases:
+  - ipubi
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2607307
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: moreilandia
+  name: Moreilândia
+  zone: z_sertao_do_araripe
+  municipality: moreilandia
+  type: city
+  latitude: -7.6193
+  longitude: -39.546
+  aliases:
+  - moreilandia
+  - moreilândia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2614303
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: ouricuri
+  name: Ouricuri
+  zone: z_sertao_do_araripe
+  municipality: ouricuri
+  type: city
+  latitude: -7.8792
+  longitude: -40.08
+  aliases:
+  - ouricuri
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2609907
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: santa_cruz
+  name: Santa Cruz
+  zone: z_sertao_do_araripe
+  municipality: santa_cruz
+  type: city
+  latitude: -8.2415
+  longitude: -40.3434
+  aliases: []
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612455
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: santa_filomena
+  name: Santa Filomena
+  zone: z_sertao_do_araripe
+  municipality: santa_filomena
+  type: city
+  latitude: -8.1669
+  longitude: -40.6079
+  aliases:
+  - santa filomena
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612554
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: trindade
+  name: Trindade
+  zone: z_sertao_do_araripe
+  municipality: trindade
+  type: city
+  latitude: -7.759
+  longitude: -40.2647
+  aliases:
+  - trindade
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2615607
+  rd: RD03
+  regiao_desenvolvimento: Sertão do Araripe
+  timezone: America/Recife
+  litoral: interior
+  macro: sertao
+- id: petrolina
+  name: Petrolina
+  zone: z_sao_francisco
+  municipality: petrolina
+  type: city
+  latitude: -9.3887
+  longitude: -40.5027
+  aliases:
+  - petrolina
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2611101
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: afranio
+  name: Afrânio
+  zone: z_sao_francisco
+  municipality: afranio
+  type: city
+  latitude: -8.5114
+  longitude: -41.0095
+  aliases:
+  - afranio
+  - afrânio
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2600203
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: cabrobo
+  name: Cabrobó
+  zone: z_sao_francisco
+  municipality: cabrobo
+  type: city
+  latitude: -8.5055
+  longitude: -39.3094
+  aliases:
+  - cabrobo
+  - cabrobó
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2603009
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: dormentes
+  name: Dormentes
+  zone: z_sao_francisco
+  municipality: dormentes
+  type: city
+  latitude: -8.4412
+  longitude: -40.7662
+  aliases:
+  - dormentes
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2605152
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: oroco
+  name: Orocó
+  zone: z_sao_francisco
+  municipality: oroco
+  type: city
+  latitude: -8.6103
+  longitude: -39.6026
+  aliases:
+  - oroco
+  - orocó
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2609808
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: santa_maria_da_boa_vista
+  name: Santa Maria da Boa Vista
+  zone: z_sao_francisco
+  municipality: santa_maria_da_boa_vista
+  type: city
+  latitude: -8.7977
+  longitude: -39.8241
+  aliases:
+  - santa maria da boa vista
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2612604
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: lagoa_grande
+  name: Lagoa Grande
+  zone: z_sao_francisco
+  municipality: lagoa_grande
+  type: city
+  latitude: -8.9945
+  longitude: -40.2767
+  aliases:
+  - lagoa grande
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2608750
+  rd: RD02
+  regiao_desenvolvimento: Sertão do São Francisco
+  timezone: America/Recife
+  litoral: interior
+  macro: sao_francisco
+- id: fernando_de_noronha
+  name: Fernando de Noronha
+  zone: z_fernando_de_noronha
+  municipality: fernando_de_noronha
+  type: city
+  latitude: -3.8396
+  longitude: -32.4107
+  aliases:
+  - fernando de noronha
+  - fernando noronha
+  - ilha de noronha
+  - noronha
+  sample_tier: 1
+  spatial_fit: alto
+  ibge: 2605459
+  rd: RD12
+  regiao_desenvolvimento: Metropolitana
+  timezone: America/Noronha
+  litoral: defrontante_mar
+  macro: noronha
+points_of_interest:
+  beaches:
+  - id: porto_de_galinhas
+    name: Porto de Galinhas
+    location: ipojuca
+    municipality: ipojuca
+    latitude: -8.5008
+    longitude: -35.003
+    aliases:
+    - porto de galinhas
+    - porto galinhas
+    - galinhas
+    type: beach
+  - id: maracaipe
+    name: Maracaípe
+    location: ipojuca
+    municipality: ipojuca
+    latitude: -8.5258
+    longitude: -35.0071
+    aliases:
+    - maracaipe
+    - maracaípe
+    - praia de maracaipe
+    type: beach
+  - id: praia_dos_carneiros
+    name: Praia dos Carneiros
+    location: tamandare
+    municipality: tamandare
+    latitude: -8.7062
+    longitude: -35.0799
+    aliases:
+    - carneiros
+    - praia dos carneiros
+    type: beach
+  - id: boa_viagem
+    name: Boa Viagem
+    location: recife
+    municipality: recife
+    latitude: -8.1276
+    longitude: -34.8977
+    aliases:
+    - boa viagem
+    - praia de boa viagem
+    type: beach
+  - id: forte_orange
+    name: Forte Orange (Itamaracá)
+    location: ilha_de_itamaraca
+    municipality: ilha_de_itamaraca
+    latitude: -7.8104
+    longitude: -34.8387
+    aliases:
+    - forte orange
+    - praia do forte
+    type: beach
+  - id: maria_farinha
+    name: Maria Farinha
+    location: paulista
+    municipality: paulista
+    latitude: -7.855
+    longitude: -34.8395
+    aliases:
+    - maria farinha
+    type: beach
+ambiguous:
+  santa cruz:
+  - santa_cruz
+  - santa_cruz_do_capibaribe
+  - santa_cruz_da_baixa_verde
+  santa maria:
+  - santa_maria_da_boa_vista
+  - santa_maria_do_cambuca
+  sao jose:
+  - sao_jose_do_belmonte
+  - sao_jose_do_egito
+  - sao_jose_da_coroa_grande
+  lagoa:
+  - lagoa_grande
+  - lagoa_do_ouro
+  - lagoa_dos_gatos
+  - lagoa_do_carro
+  - lagoa_de_itaenga
+  bom jardim:
+  - bom_jardim
+  bonito:
+  - bonito
+  belem:
+  - belem_do_sao_francisco
+  - belem_de_maria
+  sao joao:
+  - sao_joao
+  terra nova:
+  - terra_nova
+  vertentes:
+  - vertentes
+  - vertente_do_lerio
+  agua preta:
+  - agua_preta

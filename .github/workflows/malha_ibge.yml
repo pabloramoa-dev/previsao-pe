@@ -1,0 +1,29 @@
+name: Malha do IBGE (mapas)
+
+# Baixa os limites oficiais dos 185 municípios de PE e das UFs vizinhas da API
+# de malhas do IBGE e grava assets/pe/malha.json (dado versionado, usado pelos
+# mapas). Roda quando o script muda ou à mão.
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/pe/malha_ibge.py', '.github/workflows/malha_ibge.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  malha:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests shapely PyYAML
+      - run: python -m scripts.pe.malha_ibge && python -m scripts.pe.malha_ibge --check
+      - name: Gravar
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pe/malha.json
+          git diff --cached --quiet || git commit -m "Malha do IBGE para os mapas de PE"
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"
