@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-07T18:14:34-03:00",
+ "coletado_em": "2026-12-08T03:44:09-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "Belém do São Francisco",
-  "mm": 3.7
+  "nome": "Garanhuns",
+  "mm": 5.9
  },
  "maior_maxima": {
-  "nome": "Petrolina",
-  "c": 34
+  "nome": "Floresta",
+  "c": 38
  },
  "menor_minima": {
-  "nome": "Poção",
-  "c": 19
+  "nome": "Triunfo",
+  "c": 18
  }
 }
