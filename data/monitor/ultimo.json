@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-08T16:56:18-03:00",
+ "coletado_em": "2026-12-09T01:40:33-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
   "nome": "Amaraji",
-  "mm": 0.6
+  "mm": 1.7
  },
  "maior_maxima": {
-  "nome": "Floresta",
-  "c": 37
+  "nome": "Carnaíba",
+  "c": 39
  },
  "menor_minima": {
-  "nome": "Garanhuns",
-  "c": 20
+  "nome": "Caetés",
+  "c": 18
  }
 }
