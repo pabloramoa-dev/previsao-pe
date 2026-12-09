@@ -1,1 +1,8 @@
-{"measurements": [], "status": "empty", "errors": [], "updated_at": null, "account": null}
+{
+  "measurements": [],
+  "status": "ok",
+  "errors": [],
+  "updated_at": "2026-12-09T01:19:18.042013+00:00",
+  "account": "previsaope",
+  "comparacao_semanal_ganchos": []
+}
