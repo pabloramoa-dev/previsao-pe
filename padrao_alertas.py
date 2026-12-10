@@ -14,6 +14,15 @@ ORDEM={"Extreme":3,"Severe":2,"Moderate":1,"Minor":0}
 CORES={"Extreme":"vermelho","Severe":"laranja","Moderate":"amarelo","Minor":"oficial"}
 TEMAS={"inundacao":"inundacao","alagamento":"inundacao","enxurrada":"inundacao","chuva":"chuva","temporal":"temporal","granizo":"granizo","vento":"vento","ciclone":"ciclone"}
 
+
+def _a_partir(t):
+    """'as 15h de hoje' -> 'A partir das 15h de hoje' (contração correta)."""
+    t = str(t)
+    for a, b in (("as ", "das "), ("a ", "da "), ("o ", "do "), ("dia ", "do dia ")):
+        if t.startswith(a):
+            return "A partir " + b + t[len(a):]
+    return "A partir de " + t
+
 def norm(s):
     return "".join(c for c in unicodedata.normalize("NFD",str(s)) if not unicodedata.combining(c)).casefold().strip()
 
@@ -79,7 +88,7 @@ def montar(avisos,local,canal,agora,tz=None):
         inis=sorted({datetime.fromisoformat(a["inicio"]) for a in aa})
         fim="Até "+quando_natural(fins[0],tz,agora) if len(fins)==1 else \
             "Validades até "+quando_natural(fins[0],tz,agora)+" e "+quando_natural(fins[-1],tz,agora)
-        janela=("A partir de "+quando_natural(inis[0],tz,agora)+". " if futuro else "")+fim
+        janela=(_a_partir(quando_natural(inis[0],tz,agora))+". " if futuro else "")+fim
         janelas.append(janela)
     comum=len(set(janelas))==1 and not any(k[2] for k,_ in ordenados)
     beats=[]; listas=[]; chave=[]; por_cidade=defaultdict(list); riscos=[]

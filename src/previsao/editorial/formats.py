@@ -412,8 +412,7 @@ def batida_resumo(locations, titulo, quando=''):
     return batida(fala_resumo(cidades, quando), 'resumo', cidades=cidades, titulo=titulo)
 
 
-FECHO_PREVISAO = ("Siga a Previsão Pernambuco. Digite aqui o nome da sua cidade "
-                  "que eu te falo a previsão atualizada.")
+FECHO_PREVISAO = "Comente sua cidade que a gente responde."   # CTA curto (10/12/2026)
 
 
 def fechar_previsao(beats):
