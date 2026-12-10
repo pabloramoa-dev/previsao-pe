@@ -1,8 +1,21 @@
 {
   "measurements": [],
-  "status": "ok",
-  "errors": [],
-  "updated_at": "2026-12-09T01:19:18.042013+00:00",
+  "status": "partial",
+  "errors": [
+    {
+      "media_id": "18234273916355521",
+      "error": "HTTPError"
+    },
+    {
+      "media_id": "18107945864023516",
+      "error": "HTTPError"
+    },
+    {
+      "media_id": "18059161160812742",
+      "error": "HTTPError"
+    }
+  ],
+  "updated_at": "2026-12-10T05:43:50.784998+00:00",
   "account": "previsaope",
   "comparacao_semanal_ganchos": []
 }
