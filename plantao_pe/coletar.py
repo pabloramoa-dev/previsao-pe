@@ -15,6 +15,7 @@ from zoneinfo import ZoneInfo
 import requests
 import yaml
 from urllib.parse import urljoin, urlparse
+from politica_alertas import filtrar_oficiais as _pol_oficiais, filtrar_modelos as _pol_modelos
 
 TZ = ZoneInfo("America/Recife")
 def locais():
@@ -258,6 +259,7 @@ def verificar():
     fontes["ICON + GFS"]={"status":"ok" if n==185 else "parcial" if n else "falha","cidades":n,"erros":erros}
     niveis={"Extreme":3,"Severe":2,"Moderate":1,"Minor":0,"Unknown":0}
     oficiais.sort(key=lambda a:(-niveis.get(a["severidade"],0),-PRIORIDADE[a["tipo"]]))
+    oficiais,_motivo_politica=_pol_oficiais(oficiais,agora)
     # Regra do titular (06/12/2026): só aviso oficial verificado vira vídeo.
     # Sinal de modelo fica no relatório, para quem monitora, e nunca é publicado.
     eventos=oficiais
