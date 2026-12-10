@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-09T19:58:25-03:00",
+ "coletado_em": "2026-12-10T05:48:48-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "Igarassu",
-  "mm": 1.1
+  "nome": "João Alfredo",
+  "mm": 10.7
  },
  "maior_maxima": {
-  "nome": "Petrolina",
-  "c": 34
+  "nome": "Floresta",
+  "c": 38
  },
  "menor_minima": {
-  "nome": "Caetés",
-  "c": 19
+  "nome": "Buíque",
+  "c": 18
  }
 }
