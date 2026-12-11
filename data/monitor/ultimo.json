@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-10T21:55:31-03:00",
+ "coletado_em": "2026-12-11T07:05:56-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "São José do Belmonte",
-  "mm": 1.5
+  "nome": "Taquaritinga do Norte",
+  "mm": 5.5
  },
  "maior_maxima": {
-  "nome": "Lagoa Grande",
-  "c": 32
+  "nome": "Floresta",
+  "c": 37
  },
  "menor_minima": {
-  "nome": "Taquaritinga do Norte",
+  "nome": "Caetés",
   "c": 20
  }
 }
