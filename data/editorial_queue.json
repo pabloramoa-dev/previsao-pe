@@ -9372,8 +9372,8 @@
     "character": "bira",
     "hook_key": "d2d1c4efbdc1a446987d",
     "dedupe_key": "ad98703699e256ee08cd671dea7550e2599e349f0d83ef10f598b3a34966d51d",
-    "created_at": "2026-12-12T05:37:24.565574-03:00",
-    "expires_at": "2026-12-12T07:37:16-03:00",
+    "created_at": "2026-12-12T08:02:26.187695-03:00",
+    "expires_at": "2026-12-12T10:02:16-03:00",
     "vetoes": [],
     "status": "ready",
     "confidence": 80.6,
@@ -9430,8 +9430,8 @@
     "character": "bira",
     "hook_key": "28ce61d224663c059709",
     "dedupe_key": "ffc1cfc92be0697dc1df3daf937876396fd7b28cc512f9cf1126767ded507f39",
-    "created_at": "2026-12-12T05:37:24.565574-03:00",
-    "expires_at": "2026-12-12T07:37:16-03:00",
+    "created_at": "2026-12-12T08:02:26.187695-03:00",
+    "expires_at": "2026-12-12T10:02:16-03:00",
     "vetoes": [],
     "status": "ready",
     "confidence": 80.6,
@@ -9610,8 +9610,8 @@
     "character": "bia",
     "hook_key": "cb8070e544a0de5dd7c9",
     "dedupe_key": "a2e4bd3c6a07babcde18a7cdf29a418c71582411cd292a00ecc6de58fb3b19c4",
-    "created_at": "2026-12-12T05:37:24.565574-03:00",
-    "expires_at": "2026-12-12T07:37:16-03:00",
+    "created_at": "2026-12-12T08:02:26.187695-03:00",
+    "expires_at": "2026-12-12T10:02:16-03:00",
     "vetoes": [],
     "status": "ready",
     "confidence": 80.6,
@@ -9707,7 +9707,7 @@
     "created_at": "2026-12-12T05:37:24.565574-03:00",
     "expires_at": "2026-12-12T07:37:16-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 80.6,
     "language": "forecast"
   },
@@ -9882,8 +9882,90 @@
     "character": "bira",
     "hook_key": "5af0568a528d3f280804",
     "dedupe_key": "e16f790e5f3fd3b69fad59b0f7f4d641af9d21e096bbc40be95b4ae66025fd77",
-    "created_at": "2026-12-12T05:37:24.565574-03:00",
-    "expires_at": "2026-12-12T07:37:16-03:00",
+    "created_at": "2026-12-12T08:02:26.187695-03:00",
+    "expires_at": "2026-12-12T10:02:16-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 80.6,
+    "language": "forecast"
+  },
+  {
+    "format": "chove_onde",
+    "topic": "janela_chuva",
+    "location_ids": [
+      "arcoverde",
+      "caruaru",
+      "fernando_de_noronha",
+      "garanhuns",
+      "goiana",
+      "buique",
+      "manari",
+      "nazare_da_mata",
+      "surubim"
+    ],
+    "facts": {
+      "arcoverde": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "caruaru": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "fernando_de_noronha": {
+        "max_c": 28,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "garanhuns": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "goiana": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "buique": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "manari": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "nazare_da_mata": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "surubim": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 4,
+      "urgency": 4,
+      "contrast": 0,
+      "shareability": 4,
+      "novelty": 5
+    },
+    "extra": {},
+    "total": 17,
+    "classification": "reel",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "90b1cf16994f5083a312",
+    "dedupe_key": "668d2d4a3d7ff09db55cbd48022c32d937ba4cadd543a0b21ef82b04cde170cf",
+    "created_at": "2026-12-12T08:02:26.187695-03:00",
+    "expires_at": "2026-12-12T10:02:16-03:00",
     "vetoes": [],
     "status": "ready",
     "confidence": 80.6,
