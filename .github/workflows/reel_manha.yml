@@ -371,7 +371,9 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/editorial_queue.json
-          git add data/rodizio_municipios.json data/stories_publicados.json data/trava_meta.json 2>/dev/null || true
+          for arquivo in data/rodizio_municipios.json data/stories_publicados.json data/trava_meta.json; do
+            if test -f "$arquivo"; then git add -- "$arquivo"; fi
+          done
           if git diff --cached --quiet; then
             echo "fila sem mudanca"
             exit 0
