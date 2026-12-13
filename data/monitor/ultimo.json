@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-12T20:33:19-03:00",
+ "coletado_em": "2026-12-13T05:28:50-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "Macaparana",
-  "mm": 0.5
+  "nome": "Exu",
+  "mm": 1.3
  },
  "maior_maxima": {
-  "nome": "Petrolina",
-  "c": 34
+  "nome": "Serra Talhada",
+  "c": 39
  },
  "menor_minima": {
-  "nome": "Taquaritinga do Norte",
-  "c": 20
+  "nome": "Caetés",
+  "c": 19
  }
 }
