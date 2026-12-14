@@ -1,1 +1,48 @@
-{"versao": 1, "municipios": {}}
+{
+ "atualizado_em": "2026-12-14T06:00:51-03:00",
+ "municipios": {
+  "garanhuns": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "goiana": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "gravata": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "limoeiro": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "olinda": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "palmares": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "recife": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  }
+ },
+ "versao": 1
+}
