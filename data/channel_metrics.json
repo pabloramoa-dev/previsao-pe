@@ -3,6 +3,10 @@
   "status": "partial",
   "errors": [
     {
+      "media_id": "18138894568747973",
+      "error": "HTTPError"
+    },
+    {
       "media_id": "18121551563597958",
       "error": "HTTPError"
     },
@@ -39,7 +43,7 @@
       "error": "HTTPError"
     }
   ],
-  "updated_at": "2026-12-13T05:58:47.792444+00:00",
+  "updated_at": "2026-12-14T05:41:48.879728+00:00",
   "account": "previsaope",
   "comparacao_semanal_ganchos": []
 }
