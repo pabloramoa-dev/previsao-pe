@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-13T20:23:05-03:00",
+ "coletado_em": "2026-12-14T05:58:36-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
   "nome": "Araripina",
-  "mm": 0.0
+  "mm": 0.5
  },
  "maior_maxima": {
-  "nome": "Petrolina",
-  "c": 34
+  "nome": "Floresta",
+  "c": 39
  },
  "menor_minima": {
   "nome": "Garanhuns",
-  "c": 20
+  "c": 19
  }
 }
