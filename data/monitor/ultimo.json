@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-15T11:59:37-03:00",
+ "coletado_em": "2026-12-16T00:22:47-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "Orobó",
-  "mm": 1.4
+  "nome": "Fernando de Noronha",
+  "mm": 3.0
  },
  "maior_maxima": {
-  "nome": "Salgueiro",
-  "c": 38
+  "nome": "Terra Nova",
+  "c": 39
  },
  "menor_minima": {
-  "nome": "Caetés",
-  "c": 19
+  "nome": "Buíque",
+  "c": 18
  }
 }
