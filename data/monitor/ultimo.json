@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-16T00:22:47-03:00",
+ "coletado_em": "2026-12-16T06:11:03-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "Fernando de Noronha",
-  "mm": 3.0
+  "nome": "Goiana",
+  "mm": 2.5
  },
  "maior_maxima": {
-  "nome": "Terra Nova",
+  "nome": "Salgueiro",
   "c": 39
  },
  "menor_minima": {
   "nome": "Buíque",
-  "c": 18
+  "c": 20
  }
 }
