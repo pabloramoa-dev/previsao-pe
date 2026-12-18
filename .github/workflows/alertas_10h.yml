@@ -1,4 +1,4 @@
-name: Alertas meteorológicos — 10h
+name: Resumo diário de alertas — 14h BRT
 
 # Monitoramento diário às 10h (America/Recife): avisos OFICIAIS vigentes do
 # INMET e da Defesa Civil (IDAP/CAP, que traz os avisos estaduais da Defesa
@@ -8,9 +8,7 @@ name: Alertas meteorológicos — 10h
 # Os antigos alertas das 11h e 14h NÃO existem neste canal.
 on:
   schedule:
-    - cron: '0 13 * * *'   # 10:00 em Recife
-  repository_dispatch:
-    types: [alertas]
+    - cron: '0 17 * * *' # 14h BRT
   workflow_dispatch:
     inputs:
       simular:
