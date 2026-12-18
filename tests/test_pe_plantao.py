@@ -36,7 +36,11 @@ def test_roteiro_de_simulacao_e_marcado_e_nunca_publica():
     falas = " ".join(f["fala"] for f in r["falas"])
     assert "recorte" not in falas.lower()
     assert "%" not in falas and "por cento" not in falas
-    assert "um nove nove" in falas and "um nove três" in falas
+    # Uma orientação telefônica na fala; os dois contatos ficam no painel.
+    assert falas.count("um, nove, nove") == 1
+    assert "um nove nove" not in falas
+    assert "um nove três" not in falas
+    assert "199" in str(r["falas"]) and "193" in str(r["falas"])
     agora = dt.datetime.now(dt.timezone.utc)
     assert not avaliar((agora - dt.timedelta(days=30)).isoformat(), agora, "autorizada", "1")[0]
 
