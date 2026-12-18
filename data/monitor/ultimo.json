@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-18T11:32:20-03:00",
+ "coletado_em": "2026-12-18T20:29:39-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "São João",
-  "mm": 7.4
+  "nome": "Sirinhaém",
+  "mm": 1.8
  },
  "maior_maxima": {
-  "nome": "Terra Nova",
-  "c": 40
+  "nome": "Lagoa Grande",
+  "c": 35
  },
  "menor_minima": {
-  "nome": "Garanhuns",
-  "c": 21
+  "nome": "Caetés",
+  "c": 20
  }
 }
