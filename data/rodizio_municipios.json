@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T06:00:50-03:00",
+ "atualizado_em": "2026-12-19T06:00:52-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
@@ -7,10 +7,28 @@
    "ultima": "2026-12-16",
    "vezes": 1
   },
+  "buenos_aires": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "cabo_de_santo_agostinho": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
   "caetes": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-16",
+   "vezes": 1
+  },
+  "calcado": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
    "vezes": 1
   },
   "camutanga": {
@@ -22,8 +40,8 @@
   "caruaru": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-15",
-   "vezes": 1
+   "ultima": "2026-12-19",
+   "vezes": 2
   },
   "casinhas": {
    "origem": "reel",
@@ -106,13 +124,19 @@
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 4
+   "ultima": "2026-12-19",
+   "vezes": 5
   },
   "tamandare": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-16",
+   "vezes": 1
+  },
+  "taquaritinga_do_norte": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
    "vezes": 1
   },
   "vertentes": {
@@ -125,6 +149,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-15",
+   "vezes": 1
+  },
+  "xexeu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
    "vezes": 1
   }
  },
