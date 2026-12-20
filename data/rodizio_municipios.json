@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T06:00:52-03:00",
+ "atualizado_em": "2026-12-20T06:01:22-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
@@ -31,6 +31,12 @@
    "ultima": "2026-12-19",
    "vezes": 1
   },
+  "camocim_de_sao_felix": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
   "camutanga": {
    "origem": "reel",
    "turno": "manha",
@@ -53,6 +59,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-15",
+   "vezes": 1
+  },
+  "correntes": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
    "vezes": 1
   },
   "feira_nova": {
@@ -85,6 +97,12 @@
    "ultima": "2026-12-16",
    "vezes": 1
   },
+  "itaquitinga": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
   "jaboatao_dos_guararapes": {
    "origem": "reel",
    "turno": "manha",
@@ -106,8 +124,8 @@
   "olinda": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-14",
-   "vezes": 1
+   "ultima": "2026-12-20",
+   "vezes": 2
   },
   "palmares": {
    "origem": "reel",
@@ -121,11 +139,17 @@
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "primavera": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 5
+   "ultima": "2026-12-20",
+   "vezes": 6
   },
   "tamandare": {
    "origem": "reel",
@@ -137,6 +161,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "toritama": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
    "vezes": 1
   },
   "vertentes": {
