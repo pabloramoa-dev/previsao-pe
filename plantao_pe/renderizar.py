@@ -30,7 +30,6 @@ def roteiro(rel, agora=None):
     (OUT / "LISTA_COMPLETA.txt").write_text(lista, encoding="utf-8")
     fim = min(a["fim"] for a in oficiais)
     fontes = sorted({a["fonte"] for a in oficiais})
-    legenda += "\n#PrevisaoPE #Pernambuco #AlertaPE #PrevisaoDoTempo"
     return dict(tipo="alerta", apresenta="bia", validade=fim,
                 titulo=beats[0]["dados"]["titulo"].upper(), etiquetas=["AVISO OFICIAL"],
                 selo="TESTE · SIMULAÇÃO" if rel.get("simulacao") else "ALERTA", ceu="tempestade", trilha=False, fonte=" / ".join(fontes),
