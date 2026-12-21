@@ -27192,7 +27192,7 @@
     "created_at": "2026-12-20T17:37:53.227261-03:00",
     "expires_at": "2026-12-20T19:37:07-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 80.6,
     "language": "forecast"
   },
@@ -27250,7 +27250,7 @@
     "created_at": "2026-12-20T17:37:53.227261-03:00",
     "expires_at": "2026-12-20T19:37:07-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 80.6,
     "language": "forecast"
   },
@@ -27619,8 +27619,1048 @@
     "created_at": "2026-12-20T17:37:53.227261-03:00",
     "expires_at": "2026-12-20T19:37:07-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 80.6,
+    "language": "forecast"
+  },
+  {
+    "format": "chove_onde",
+    "topic": "temperatura",
+    "location_ids": [
+      "fernando_de_noronha",
+      "floresta"
+    ],
+    "facts": {
+      "fernando_de_noronha": {
+        "max_c": 28,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "floresta": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 5,
+      "urgency": 4,
+      "contrast": 5,
+      "shareability": 3,
+      "novelty": 3
+    },
+    "extra": {
+      "contrast": {
+        "spread": 10.0,
+        "threshold": 4,
+        "relevant": true,
+        "crosses_gust_threshold": false,
+        "low": {
+          "id": "fernando_de_noronha",
+          "name": "Fernando de Noronha",
+          "value": 28.0
+        },
+        "high": {
+          "id": "floresta",
+          "name": "Floresta",
+          "value": 38.0
+        },
+        "available_locations": 28
+      }
+    },
+    "total": 20,
+    "classification": "reel_priority",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "fdc8b9e5641a4ff41281",
+    "dedupe_key": "2a18e9d679bf112b9d46f31bf0365e284cdf3c23f3cae3c1dacc7c24511698c5",
+    "created_at": "2026-12-21T05:38:29.137932-03:00",
+    "expires_at": "2026-12-21T07:37:43-03:00",
+    "vetoes": [],
+    "status": "published",
+    "confidence": 80.0,
+    "language": "forecast",
+    "claimed_at": "2026-12-21T06:00:08-03:00",
+    "published_at": "2026-12-21T06:00:43-03:00",
+    "media_id": "17872853748679639",
+    "retencao": {
+      "versao": "gancho_factual_v2",
+      "gancho": "Em Fernando de Noronha, máxima de 28 graus.",
+      "tema": "calor",
+      "cta": "Comente sua cidade que a gente responde.",
+      "duracao_s": 19.3,
+      "capa_s": 0.55
+    }
+  },
+  {
+    "format": "fim_de_semana",
+    "topic": "fim_de_semana",
+    "location_ids": [
+      "araripina",
+      "arcoverde",
+      "caruaru",
+      "fernando_de_noronha",
+      "floresta",
+      "garanhuns",
+      "goiana",
+      "olinda",
+      "palmares",
+      "petrolina",
+      "recife",
+      "salgueiro",
+      "santa_cruz_do_capibaribe",
+      "serra_talhada",
+      "belo_jardim",
+      "cabo_de_santo_agostinho",
+      "custodia",
+      "dormentes",
+      "escada",
+      "exu",
+      "itapetim",
+      "jaboatao_dos_guararapes",
+      "macaparana",
+      "pocao",
+      "salgadinho",
+      "santa_maria_do_cambuca",
+      "sao_joao",
+      "terra_nova"
+    ],
+    "facts": {
+      "araripina": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "arcoverde": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "caruaru": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "fernando_de_noronha": {
+        "max_c": 28,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "floresta": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "garanhuns": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "goiana": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "olinda": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "palmares": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "petrolina": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "recife": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "salgueiro": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "santa_cruz_do_capibaribe": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "serra_talhada": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "belo_jardim": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cabo_de_santo_agostinho": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "custodia": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "dormentes": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "escada": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "exu": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itapetim": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "jaboatao_dos_guararapes": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "macaparana": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pocao": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "salgadinho": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "santa_maria_do_cambuca": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_joao": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "terra_nova": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 4,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 5,
+      "novelty": 5
+    },
+    "extra": {
+      "dates": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "forecast": {
+        "2026-12-26": [
+          {
+            "id": "araripina",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "arcoverde",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "caruaru",
+            "max_c": 28,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "fernando_de_noronha",
+            "max_c": 28,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "floresta",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "garanhuns",
+            "max_c": 27,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "goiana",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "olinda",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "palmares",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "petrolina",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "recife",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "salgueiro",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "santa_cruz_do_capibaribe",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "serra_talhada",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "belo_jardim",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "cabo_de_santo_agostinho",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "custodia",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "dormentes",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "escada",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "exu",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itapetim",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "jaboatao_dos_guararapes",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "macaparana",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "pocao",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "salgadinho",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "santa_maria_do_cambuca",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sao_joao",
+            "max_c": 28,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "terra_nova",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          }
+        ],
+        "2026-12-27": [
+          {
+            "id": "araripina",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "arcoverde",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "caruaru",
+            "max_c": 28,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "fernando_de_noronha",
+            "max_c": 28,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "floresta",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "garanhuns",
+            "max_c": 28,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "goiana",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "olinda",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "palmares",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "petrolina",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "recife",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "salgueiro",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "santa_cruz_do_capibaribe",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "serra_talhada",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "belo_jardim",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "cabo_de_santo_agostinho",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "custodia",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "dormentes",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "escada",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "exu",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itapetim",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "jaboatao_dos_guararapes",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "macaparana",
+            "max_c": 30,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "pocao",
+            "max_c": 29,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "salgadinho",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "santa_maria_do_cambuca",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sao_joao",
+            "max_c": 26,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "terra_nova",
+            "max_c": 38,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          }
+        ]
+      }
+    },
+    "total": 20,
+    "classification": "reel_priority",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "dda193a2f5ac46e77a09",
+    "dedupe_key": "f26a4668967be2965fd8e30379f03b9ab7b016319202b47748fdc87d9a118daa",
+    "created_at": "2026-12-21T05:38:29.137932-03:00",
+    "expires_at": "2026-12-21T07:37:43-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 80.0,
+    "language": "forecast"
+  },
+  {
+    "format": "amanha_no_estado",
+    "topic": "amanha",
+    "location_ids": [
+      "araripina",
+      "arcoverde",
+      "caruaru",
+      "fernando_de_noronha",
+      "floresta",
+      "garanhuns",
+      "goiana",
+      "olinda",
+      "palmares",
+      "petrolina",
+      "recife",
+      "salgueiro",
+      "santa_cruz_do_capibaribe",
+      "serra_talhada",
+      "belo_jardim",
+      "cabo_de_santo_agostinho",
+      "custodia",
+      "dormentes",
+      "escada",
+      "exu",
+      "itapetim",
+      "jaboatao_dos_guararapes",
+      "macaparana",
+      "pocao",
+      "salgadinho",
+      "santa_maria_do_cambuca",
+      "sao_joao",
+      "terra_nova"
+    ],
+    "facts": {
+      "araripina": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "arcoverde": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "caruaru": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "fernando_de_noronha": {
+        "max_c": 28,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "floresta": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "garanhuns": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "goiana": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "olinda": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "palmares": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "petrolina": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "recife": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "salgueiro": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "santa_cruz_do_capibaribe": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "serra_talhada": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "belo_jardim": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cabo_de_santo_agostinho": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "custodia": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "dormentes": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "escada": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "exu": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itapetim": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "jaboatao_dos_guararapes": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "macaparana": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pocao": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "salgadinho": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "santa_maria_do_cambuca": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_joao": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "terra_nova": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 5,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 4,
+      "novelty": 3
+    },
+    "extra": {
+      "date": "2026-12-22"
+    },
+    "total": 18,
+    "classification": "reel",
+    "turno": "noite",
+    "character": "bia",
+    "hook_key": "5e3181d797e7e52ab463",
+    "dedupe_key": "a86cb36ce419a14e2e3e25f5fc077e0b46c4ff707a1c2320a52555ee4baf3049",
+    "created_at": "2026-12-21T05:38:29.137932-03:00",
+    "expires_at": "2026-12-21T07:37:43-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 80.0,
+    "language": "forecast"
+  },
+  {
+    "format": "chove_onde",
+    "topic": "janela_chuva",
+    "location_ids": [
+      "fernando_de_noronha"
+    ],
+    "facts": {
+      "fernando_de_noronha": {
+        "max_c": 28,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 4,
+      "urgency": 4,
+      "contrast": 0,
+      "shareability": 4,
+      "novelty": 5
+    },
+    "extra": {},
+    "total": 17,
+    "classification": "reel",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "119d802ec79815a2da31",
+    "dedupe_key": "a5dc4337cefa88ea1852449c6d916e5aa76075fe109e5851789da61d5e684cd9",
+    "created_at": "2026-12-21T05:38:29.137932-03:00",
+    "expires_at": "2026-12-21T07:37:43-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 80.0,
+    "language": "forecast"
+  },
+  {
+    "format": "antes_de_sair",
+    "topic": "resumo",
+    "location_ids": [
+      "araripina",
+      "arcoverde",
+      "caruaru",
+      "fernando_de_noronha",
+      "floresta",
+      "garanhuns",
+      "goiana",
+      "olinda",
+      "palmares",
+      "petrolina",
+      "recife",
+      "salgueiro",
+      "santa_cruz_do_capibaribe",
+      "serra_talhada",
+      "belo_jardim",
+      "cabo_de_santo_agostinho",
+      "custodia",
+      "dormentes",
+      "escada",
+      "exu",
+      "itapetim",
+      "jaboatao_dos_guararapes",
+      "macaparana",
+      "pocao",
+      "salgadinho",
+      "santa_maria_do_cambuca",
+      "sao_joao",
+      "terra_nova"
+    ],
+    "facts": {
+      "araripina": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "arcoverde": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "caruaru": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "fernando_de_noronha": {
+        "max_c": 28,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "floresta": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "garanhuns": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "goiana": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "olinda": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "palmares": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "petrolina": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "recife": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "salgueiro": {
+        "max_c": 38,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "santa_cruz_do_capibaribe": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "serra_talhada": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "belo_jardim": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cabo_de_santo_agostinho": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "custodia": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "dormentes": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "escada": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "exu": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itapetim": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "jaboatao_dos_guararapes": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "macaparana": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "pocao": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "salgadinho": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "santa_maria_do_cambuca": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_joao": {
+        "max_c": 30,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "terra_nova": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 3,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 3,
+      "novelty": 3
+    },
+    "extra": {},
+    "total": 15,
+    "classification": "reel",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "e9c8bc40d4aea967ab99",
+    "dedupe_key": "8a4eec276754dbfe23c5d47d6b7ccbd3ad82f01c12c49992de6fd35d2e08baac",
+    "created_at": "2026-12-21T05:38:29.137932-03:00",
+    "expires_at": "2026-12-21T07:37:43-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 80.0,
     "language": "forecast"
   }
 ]
