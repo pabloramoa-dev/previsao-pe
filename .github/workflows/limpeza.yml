@@ -18,12 +18,9 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
     steps:
-      - name: Releases de mídia com mais de 7 dias
-        run: |
-          LIMITE=$(date -u -d '7 days ago' +%Y-%m-%dT%H:%M:%SZ)
-          gh release list --repo "$REPO" --limit 200 --json tagName,createdAt \
-            --jq ".[] | select(.createdAt < \"$LIMITE\") | select(.tagName | test(\"^(reel|pilot)-\")) | .tagName" \
-          | while read -r T; do [ -n "$T" ] && gh release delete "$T" --repo "$REPO" --cleanup-tag --yes; done
+      - name: Retenção de Releases pela limpeza confirmada
+        run: echo "A limpeza de MP4s roda separadamente e exige recibo. Releases, tags e pendências preservadas."
+
       - name: Artifacts com mais de 5 dias
         run: |
           LIMITE=$(date -u -d '5 days ago' +%Y-%m-%dT%H:%M:%SZ)
