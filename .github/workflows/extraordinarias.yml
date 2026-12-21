@@ -66,7 +66,7 @@ jobs:
           name: extra-pe-${{ github.run_id }}
           path: output/extra/
           if-no-files-found: warn
-          retention-days: 7
+          retention-days: 3
       - name: Já publicado? (duplicidade)
         id: dup
         if: ${{ steps.consulta.outputs.gerar == 'true' && steps.consulta.outputs.simulacao != 'true' }}

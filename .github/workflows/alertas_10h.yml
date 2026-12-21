@@ -89,7 +89,7 @@ jobs:
           name: alerta-pe-${{ github.run_id }}
           path: output/plantao_pe/
           if-no-files-found: warn
-          retention-days: 7
+          retention-days: 3
       - name: Já publicado? (duplicidade)
         id: dup
         if: ${{ steps.consulta.outputs.publicar == 'true' && steps.consulta.outputs.simulacao != 'true' }}

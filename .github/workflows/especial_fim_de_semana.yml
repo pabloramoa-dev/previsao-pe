@@ -96,7 +96,7 @@ jobs:
         with:
           name: especial-fim_de_semana-${{ github.run_id }}
           path: output/especial/
-          retention-days: 14
+          retention-days: 3
       - name: Aguardar o horário (18:40)
         if: ${{ steps.trava.outputs.pular != 'sim' && steps.trava.outputs.publicar == 'true' && github.event_name != 'workflow_dispatch' }}
         run: python -m scripts.aguardar_horario publicar --alvo "$ALVO"

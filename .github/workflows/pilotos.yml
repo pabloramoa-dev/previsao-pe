@@ -54,7 +54,7 @@ jobs:
             output/*.quality.json
             output/LEGENDA_*.txt
             output/CAPA.jpg
-          retention-days: 14
+          retention-days: 3
 
   especial:
     strategy:
@@ -80,7 +80,7 @@ jobs:
         with:
           name: piloto-${{ matrix.modo == 'fim_de_semana' && '3-fim-de-semana' || '4-semana' }}
           path: output/especial/
-          retention-days: 14
+          retention-days: 3
 
   alerta:
     runs-on: ubuntu-latest
@@ -107,4 +107,4 @@ jobs:
         with:
           name: piloto-5-alerta
           path: output/plantao_pe/
-          retention-days: 14
+          retention-days: 3
