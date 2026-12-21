@@ -3,6 +3,18 @@
   "status": "partial",
   "errors": [
     {
+      "media_id": "18183798298451021",
+      "error": "HTTPError"
+    },
+    {
+      "media_id": "18161765911516843",
+      "error": "HTTPError"
+    },
+    {
+      "media_id": "17933875863183131",
+      "error": "HTTPError"
+    },
+    {
       "media_id": "18105837263408916",
       "error": "HTTPError"
     },
@@ -37,21 +49,9 @@
     {
       "media_id": "18137712670776832",
       "error": "HTTPError"
-    },
-    {
-      "media_id": "17958983211037567",
-      "error": "HTTPError"
-    },
-    {
-      "media_id": "18152133979575603",
-      "error": "HTTPError"
-    },
-    {
-      "media_id": "17913187908329760",
-      "error": "HTTPError"
     }
   ],
-  "updated_at": "2026-12-20T19:21:01.070567+00:00",
+  "updated_at": "2026-12-21T22:38:38.498171+00:00",
   "account": "previsaope",
   "comparacao_semanal_ganchos": []
 }
