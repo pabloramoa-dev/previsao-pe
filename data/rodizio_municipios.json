@@ -1,10 +1,22 @@
 {
- "atualizado_em": "2026-12-21T06:00:43-03:00",
+ "atualizado_em": "2026-12-22T06:00:52-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-16",
+   "vezes": 1
+  },
+  "aguas_belas": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "barreiros": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
    "vezes": 1
   },
   "belo_jardim": {
@@ -94,14 +106,14 @@
   "gravata": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 2
+   "ultima": "2026-12-22",
+   "vezes": 3
   },
   "ipojuca": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-16",
-   "vezes": 1
+   "ultima": "2026-12-22",
+   "vezes": 2
   },
   "itaquitinga": {
    "origem": "reel",
@@ -154,13 +166,19 @@
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 7
+   "ultima": "2026-12-22",
+   "vezes": 8
   },
   "salgadinho": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-21",
+   "vezes": 1
+  },
+  "santa_cruz_do_capibaribe": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
    "vezes": 1
   },
   "tamandare": {
@@ -185,6 +203,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-15",
+   "vezes": 1
+  },
+  "vicencia": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
    "vezes": 1
   },
   "vitoria_de_santo_antao": {
