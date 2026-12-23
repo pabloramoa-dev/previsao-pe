@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T06:00:52-03:00",
+ "atualizado_em": "2026-12-23T06:01:23-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
@@ -11,6 +11,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "alianca": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "barreiros": {
@@ -64,8 +70,8 @@
   "caruaru": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 2
+   "ultima": "2026-12-23",
+   "vezes": 3
   },
   "casinhas": {
    "origem": "reel",
@@ -83,6 +89,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "escada": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "feira_nova": {
@@ -114,6 +126,12 @@
    "turno": "manha",
    "ultima": "2026-12-22",
    "vezes": 2
+  },
+  "itapissuma": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
+   "vezes": 1
   },
   "itaquitinga": {
    "origem": "reel",
@@ -166,8 +184,8 @@
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 8
+   "ultima": "2026-12-23",
+   "vezes": 9
   },
   "salgadinho": {
    "origem": "reel",
@@ -179,6 +197,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "surubim": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "tamandare": {
@@ -197,6 +221,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "tupanatinga": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "vertentes": {
