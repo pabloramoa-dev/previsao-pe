@@ -159,7 +159,7 @@ def roteiro(modo: str, dados: dict) -> tuple[list[dict], str]:
         if v >= 1:
             cena(f'O maior acumulado previsto é {C.em(n)}: {C.mm(v).replace(" mm", " milímetros")} '
                  f'{quando_dia(dias[j])}.', 'bia', foco=n, j=j, painel='maior')
-    cena('Siga a Previsão Pernambuco. Digite aqui o nome da sua cidade que eu te falo a previsão atualizada.',
+    cena('Siga a Previsão Pernambuco. Digite o nome da sua cidade aqui embaixo que eu te envio a previsão atualizada.',
          'bira', foco=None, j=0, painel='fim')
     return cenas, ''
 
@@ -305,7 +305,7 @@ def desenhar_fn(dados, malha, cenas, limites, audio, base_cache, elenco, modo):
             C.txt(d, (42, y3 + 162), f'chuva {C.mm(dj["chuva"])}' + (f'  ·  vento {dj["vento"]} km/h' if dj['vento'] is not None else ''), 26, '#bde8ff')
         elif cn['painel'] == 'fim':
             C.txt(d, (42, y3 + 50), 'Siga @previsaope', 40)
-            C.txt(d, (42, y3 + 104), 'Comente sua cidade!', 34, '#ffdc85')
+            C.txt(d, (42, y3 + 104), 'Digite sua cidade!', 34, '#ffdc85')
         a = audio[max(0, int(t * C.SR) - 550): int(t * C.SR) + 550]
         for nome, x in (('bia', 650), ('bira', 860)):
             falando = quem == nome
@@ -330,6 +330,8 @@ def main() -> None:
     dias = datas(a.modo, hoje)
     dados = C.coletar(dias)
     cenas, _ = roteiro(a.modo, dados)
+    from fala_final import com_fala_final   # todo vídeo termina com a mesma fala
+    cenas[-1] = dict(cenas[-1], fala=com_fala_final(cenas[-1]['fala']))
     leg = legenda(a.modo, dados, cenas)
     (OUT / 'LEGENDA.txt').write_text(leg, encoding='utf-8')
     (OUT / 'roteiro.txt').write_text('\n'.join(f"[{c['quem']}] {c['fala']}" for c in cenas), encoding='utf-8')
