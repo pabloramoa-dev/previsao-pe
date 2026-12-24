@@ -325,7 +325,7 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
         from src.previsao.editorial.duracao import cortar_para_janela
         duracoes = [s['fim'] - s['ini'] for s in segs]
         restantes, cortadas = cortar_para_janela(
-            batidas, duracoes, teto=float(estado.carregar().get("duracao_max_s") or 38.0) + 3.0)
+            batidas, duracoes, teto=min(118.0, float(estado.carregar().get("duracao_max_s") or 38.0) + 3.0))
         if cortadas:
             print(f'[duracao] {sum(duracoes):.1f}s excede a janela; cortando {len(cortadas)} batida(s)')
             batidas = restantes

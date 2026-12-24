@@ -43,8 +43,8 @@ def test_datas():
 def test_roteiro_basico(modo, n):
     cenas, _ = E.roteiro(modo, _dados(n))
     falas = [c['fala'] for c in cenas]
-    assert falas[-1] == ('Siga a Previsão Pernambuco. Digite aqui o nome da sua cidade que eu '
-                         'te falo a previsão atualizada.')
+    assert falas[-1] == ('Siga a Previsão Pernambuco. Digite o nome da sua cidade aqui embaixo '
+                         'que eu te envio a previsão atualizada.')
     assert any('Noronha' in f for f in falas)
     assert any('maior acumulado' in f for f in falas)
     assert all('recorte' not in f.lower() for f in falas)
