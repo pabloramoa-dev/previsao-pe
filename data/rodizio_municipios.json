@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T06:01:04-03:00",
+ "atualizado_em": "2026-12-25T06:01:10-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
@@ -31,17 +31,29 @@
    "ultima": "2026-12-21",
    "vezes": 1
   },
+  "brejo_da_madre_de_deus": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 1
+  },
   "buenos_aires": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-19",
    "vezes": 1
   },
+  "buique": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 1
+  },
   "cabo_de_santo_agostinho": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "caetes": {
    "origem": "reel",
@@ -89,6 +101,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "cortes": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
    "vezes": 1
   },
   "escada": {
@@ -163,6 +181,12 @@
    "ultima": "2026-12-24",
    "vezes": 1
   },
+  "nazare_da_mata": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 1
+  },
   "olinda": {
    "origem": "reel",
    "turno": "manha",
@@ -190,8 +214,8 @@
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-24",
-   "vezes": 10
+   "ultima": "2026-12-25",
+   "vezes": 11
   },
   "salgadinho": {
    "origem": "reel",
@@ -209,6 +233,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-24",
+   "vezes": 1
+  },
+  "sao_vicente_ferrer": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
    "vezes": 1
   },
   "surubim": {
