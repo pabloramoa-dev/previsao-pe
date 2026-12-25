@@ -1,15 +1,15 @@
 {
- "coletado_em": "2026-12-25T12:23:30-03:00",
+ "coletado_em": "2026-12-25T20:50:35-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "Tuparetama",
-  "mm": 1.0
+  "nome": "Igarassu",
+  "mm": 0.7
  },
  "maior_maxima": {
   "nome": "Lagoa Grande",
-  "c": 38
+  "c": 34
  },
  "menor_minima": {
   "nome": "Garanhuns",
