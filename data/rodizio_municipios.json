@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T06:01:10-03:00",
+ "atualizado_em": "2026-12-26T06:00:49-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
@@ -29,6 +29,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-21",
+   "vezes": 1
+  },
+  "bom_conselho": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-26",
    "vezes": 1
   },
   "brejo_da_madre_de_deus": {
@@ -136,8 +142,8 @@
   "gravata": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 3
+   "ultima": "2026-12-26",
+   "vezes": 4
   },
   "ipojuca": {
    "origem": "reel",
@@ -175,6 +181,12 @@
    "ultima": "2026-12-14",
    "vezes": 1
   },
+  "macaparana": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 1
+  },
   "machados": {
    "origem": "reel",
    "turno": "manha",
@@ -190,14 +202,20 @@
   "olinda": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-20",
-   "vezes": 2
+   "ultima": "2026-12-26",
+   "vezes": 3
   },
   "palmares": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-24",
    "vezes": 4
+  },
+  "passira": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 1
   },
   "paulista": {
    "origem": "reel",
@@ -214,8 +232,8 @@
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 11
+   "ultima": "2026-12-26",
+   "vezes": 12
   },
   "salgadinho": {
    "origem": "reel",
@@ -239,6 +257,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-25",
+   "vezes": 1
+  },
+  "sirinhaem": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-26",
    "vezes": 1
   },
   "surubim": {
