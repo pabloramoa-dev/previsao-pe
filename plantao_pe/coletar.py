@@ -260,6 +260,8 @@ def verificar():
     niveis={"Extreme":3,"Severe":2,"Moderate":1,"Minor":0,"Unknown":0}
     oficiais.sort(key=lambda a:(-niveis.get(a["severidade"],0),-PRIORIDADE[a["tipo"]]))
     oficiais,_motivo_politica=_pol_oficiais(oficiais,agora)
+    from alerta_amanha import completar
+    oficiais=completar(oficiais,agora,cadastro)   # opcional: sem ele o alerta sai igual
     # Regra do titular (06/12/2026): só aviso oficial verificado vira vídeo.
     # Sinal de modelo fica no relatório, para quem monitora, e nunca é publicado.
     eventos=oficiais
