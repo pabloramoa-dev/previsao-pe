@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T06:01:20-03:00",
+ "atualizado_em": "2026-12-28T06:00:52-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
@@ -35,6 +35,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-26",
+   "vezes": 1
+  },
+  "bom_jardim": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
    "vezes": 1
   },
   "brejo_da_madre_de_deus": {
@@ -83,6 +89,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-16",
+   "vezes": 1
+  },
+  "canhotinho": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
    "vezes": 1
   },
   "caruaru": {
@@ -148,8 +160,14 @@
   "ipojuca": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 2
+   "ultima": "2026-12-28",
+   "vezes": 3
+  },
+  "itambe": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
   },
   "itapissuma": {
    "origem": "reel",
@@ -238,8 +256,14 @@
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 13
+   "ultima": "2026-12-28",
+   "vezes": 14
+  },
+  "ribeirao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
   },
   "salgadinho": {
    "origem": "reel",
@@ -251,6 +275,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "sao_caetano": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
    "vezes": 1
   },
   "sao_joaquim_do_monte": {
