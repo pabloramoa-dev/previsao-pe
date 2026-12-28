@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-27T20:38:14-03:00",
+ "coletado_em": "2026-12-28T15:21:56-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "Ibimirim",
-  "mm": 0.5
+  "nome": "Olinda",
+  "mm": 1.4
  },
  "maior_maxima": {
-  "nome": "Bodocó",
-  "c": 33
+  "nome": "Floresta",
+  "c": 38
  },
  "menor_minima": {
   "nome": "Caetés",
-  "c": 19
+  "c": 20
  }
 }
