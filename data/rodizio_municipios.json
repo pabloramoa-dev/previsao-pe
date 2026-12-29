@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T06:00:52-03:00",
+ "atualizado_em": "2026-12-29T06:00:59-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
@@ -41,6 +41,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "brejao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "brejo_da_madre_de_deus": {
@@ -95,6 +101,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "carpina": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "caruaru": {
@@ -199,6 +211,12 @@
    "ultima": "2026-12-15",
    "vezes": 1
   },
+  "lagoa_dos_gatos": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "limoeiro": {
    "origem": "reel",
    "turno": "manha",
@@ -215,6 +233,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-24",
+   "vezes": 1
+  },
+  "maraial": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "moreno": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "nazare_da_mata": {
@@ -256,8 +286,8 @@
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-28",
-   "vezes": 14
+   "ultima": "2026-12-29",
+   "vezes": 15
   },
   "ribeirao": {
    "origem": "reel",
@@ -329,6 +359,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "vertente_do_lerio": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "vertentes": {
