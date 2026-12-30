@@ -489,7 +489,6 @@ def cena_quadro(p, cena, bat):
  <div class="qd-painel{compacto}">
   <div class="qd-head"><span>AS {len(cidades)} REGIÕES</span><span class="qd-cols"><b>MÍN</b><b>MÁX</b><b class="qd-hcolchuva">CHUVA</b></span></div>
   {"".join(linhas)}
-  <div class="qd-dicas" data-qa-bounds="true">{esc(" · ".join(p.get("dicas_praticas", [])))}</div>
  </div>'''
     return _scene(cena, p, NAVY2, miolo)
 

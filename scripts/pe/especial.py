@@ -99,10 +99,9 @@ def roteiro(modo: str, dados: dict) -> tuple[list[dict], str]:
                                                  p['dias'][0]['vento'] or 0))
             j = 0 if melhor['dias'][0]['chuva'] <= melhor['dias'][1]['chuva'] else 1
             d = melhor['dias'][j]
-            uv = f' Índice ultravioleta pode chegar a {d["uv"]}; use protetor.' if d['uv'] and d['uv'] >= 6 else ''
+            uv = f' Índice ultravioleta pode chegar a {d["uv"]}.' if d['uv'] and d['uv'] >= 6 else ''
             cena(f'Praia? {melhor["nome"]} tem a menor chuva prevista {quando_dia(dias[j])}, '
-                 f'{C.mm(d["chuva"]).replace(" mm", " milímetros")}, vento até {d["vento"]} quilômetros por hora.{uv} '
-                 f'Confira os avisos da Marinha antes de entrar no mar.', 'bira', foco=melhor['nome'], j=j,
+                 f'{C.mm(d["chuva"]).replace(" mm", " milímetros")}, vento até {d["vento"]} quilômetros por hora.{uv}', 'bira', foco=melhor['nome'], j=j,
                  painel='praia', ponto=melhor['nome'])
     else:
         if not fortes:
