@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T06:00:59-03:00",
+ "atualizado_em": "2026-12-30T06:00:51-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
@@ -154,20 +154,20 @@
   "garanhuns": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 5
+   "ultima": "2026-12-30",
+   "vezes": 6
   },
   "goiana": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 5
+   "ultima": "2026-12-30",
+   "vezes": 6
   },
   "gravata": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 4
+   "ultima": "2026-12-30",
+   "vezes": 5
   },
   "ipojuca": {
    "origem": "reel",
@@ -259,11 +259,17 @@
    "ultima": "2026-12-26",
    "vezes": 3
   },
+  "orobo": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "palmares": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 5
+   "ultima": "2026-12-30",
+   "vezes": 6
   },
   "passira": {
    "origem": "reel",
@@ -274,8 +280,8 @@
   "paulista": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "primavera": {
    "origem": "reel",
@@ -286,8 +292,8 @@
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-29",
-   "vezes": 15
+   "ultima": "2026-12-30",
+   "vezes": 16
   },
   "ribeirao": {
    "origem": "reel",
