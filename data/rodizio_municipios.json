@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T06:00:51-03:00",
+ "atualizado_em": "2026-12-31T06:01:04-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
@@ -70,8 +70,8 @@
   "cabo_de_santo_agostinho": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "caetes": {
    "origem": "reel",
@@ -112,8 +112,8 @@
   "caruaru": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 4
+   "ultima": "2026-12-31",
+   "vezes": 5
   },
   "casinhas": {
    "origem": "reel",
@@ -137,6 +137,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-25",
+   "vezes": 1
+  },
+  "cumaru": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "escada": {
@@ -211,6 +217,12 @@
    "ultima": "2026-12-15",
    "vezes": 1
   },
+  "lagoa_do_carro": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "lagoa_dos_gatos": {
    "origem": "reel",
    "turno": "manha",
@@ -271,6 +283,12 @@
    "ultima": "2026-12-30",
    "vezes": 6
   },
+  "palmeirina": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "passira": {
    "origem": "reel",
    "turno": "manha",
@@ -289,11 +307,17 @@
    "ultima": "2026-12-20",
    "vezes": 1
   },
+  "quipapa": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-30",
-   "vezes": 16
+   "ultima": "2026-12-31",
+   "vezes": 17
   },
   "ribeirao": {
    "origem": "reel",
