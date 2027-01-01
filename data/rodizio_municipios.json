@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T06:01:04-03:00",
+ "atualizado_em": "2027-01-01T06:01:01-03:00",
  "municipios": {
   "agrestina": {
    "origem": "reel",
@@ -17,6 +17,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-23",
+   "vezes": 1
+  },
+  "amaraji": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "barreiros": {
@@ -229,6 +235,12 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "lajedo": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "limoeiro": {
    "origem": "reel",
    "turno": "manha",
@@ -268,8 +280,8 @@
   "olinda": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 3
+   "ultima": "2027-01-01",
+   "vezes": 4
   },
   "orobo": {
    "origem": "reel",
@@ -301,6 +313,12 @@
    "ultima": "2026-12-30",
    "vezes": 3
   },
+  "pocao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "primavera": {
    "origem": "reel",
    "turno": "manha",
@@ -316,8 +334,8 @@
   "recife": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-31",
-   "vezes": 17
+   "ultima": "2027-01-01",
+   "vezes": 18
   },
   "ribeirao": {
    "origem": "reel",
@@ -335,6 +353,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "santa_maria_do_cambuca": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "sao_caetano": {
@@ -383,6 +407,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "tracunhaem": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "tupanatinga": {
