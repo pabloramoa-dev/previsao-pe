@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-31T12:54:22-03:00",
+ "coletado_em": "2026-12-31T22:19:58-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "Paudalho",
-  "mm": 3.3
+  "nome": "Olinda",
+  "mm": 0.2
  },
  "maior_maxima": {
-  "nome": "Serra Talhada",
-  "c": 38
+  "nome": "Petrolina",
+  "c": 30
  },
  "menor_minima": {
-  "nome": "Garanhuns",
+  "nome": "Caetés",
   "c": 20
  }
 }
