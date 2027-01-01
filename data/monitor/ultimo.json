@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-31T22:19:58-03:00",
+ "coletado_em": "2027-01-01T13:16:03-03:00",
  "localidades_com_dado": 185,
  "total": 185,
  "sem_dado": [],
  "maior_chuva": {
-  "nome": "Olinda",
-  "mm": 0.2
+  "nome": "Cortês",
+  "mm": 5.0
  },
  "maior_maxima": {
-  "nome": "Petrolina",
-  "c": 30
+  "nome": "Salgueiro",
+  "c": 37
  },
  "menor_minima": {
-  "nome": "Caetés",
-  "c": 20
+  "nome": "Garanhuns",
+  "c": 21
  }
 }
